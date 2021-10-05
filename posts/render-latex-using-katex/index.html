@@ -16,22 +16,23 @@
     <meta property="og:title" content="Render LaTeX using KaTeX" />
 <meta property="og:description" content="Katex support demo" />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="/posts/render-latex-using-katex/" />
+<meta property="og:url" content="http://jakeasauter.github.io/posts/render-latex-using-katex/" /><meta property="article:section" content="posts" />
 <meta property="article:published_time" content="2019-03-20T00:00:00+00:00" />
 <meta property="article:modified_time" content="2019-03-20T00:00:00+00:00" />
 
 
 
 
+
     
-      <base href="/posts/render-latex-using-katex/">
+      <base href="http://jakeasauter.github.io/posts/render-latex-using-katex/">
     
     <title>
   Render LaTeX using KaTeX · Jake Sauter
 </title>
 
     
-      <link rel="canonical" href="/posts/render-latex-using-katex/">
+      <link rel="canonical" href="http://jakeasauter.github.io/posts/render-latex-using-katex/">
     
 
     <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700" rel="stylesheet">
@@ -41,7 +42,7 @@
     
       
       
-      <link rel="stylesheet" href="/css/coder.min.28d751104f30c16da1aa1bb04015cbe662cacfe0d1b01af4f2240ad58580069c.css" integrity="sha256-KNdREE8wwW2hqhuwQBXL5mLKz&#43;DRsBr08iQK1YWABpw=" crossorigin="anonymous" media="screen" />
+      <link rel="stylesheet" href="http://jakeasauter.github.io/css/coder.min.28d751104f30c16da1aa1bb04015cbe662cacfe0d1b01af4f2240ad58580069c.css" integrity="sha256-KNdREE8wwW2hqhuwQBXL5mLKz&#43;DRsBr08iQK1YWABpw=" crossorigin="anonymous" media="screen" />
     
 
     
@@ -52,17 +53,17 @@
 
     
     
-    <link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
-    <link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+    <link rel="icon" type="image/png" href="http://jakeasauter.github.io/images/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="http://jakeasauter.github.io/images/favicon-16x16.png" sizes="16x16">
 
-    <meta name="generator" content="Hugo 0.59.1" />
+    <meta name="generator" content="Hugo 0.88.1" />
   </head>
 
   <body class=" ">
     <main class="wrapper">
       <nav class="navigation">
   <section class="container">
-    <a class="navigation-title" href="/">
+    <a class="navigation-title" href="http://jakeasauter.github.io/">
       Jake Sauter
     </a>
     <input type="checkbox" id="menu-toggle" />
@@ -71,19 +72,19 @@
       
         
           <li class="navigation-item">
-            <a class="navigation-link" href="/about/">About</a>
+            <a class="navigation-link" href="http://jakeasauter.github.io/about/">About</a>
           </li>
         
           <li class="navigation-item">
-            <a class="navigation-link" href="/resume/">Resume</a>
+            <a class="navigation-link" href="http://jakeasauter.github.io/resume/">Resume</a>
           </li>
         
           <li class="navigation-item">
-            <a class="navigation-link" href="/projects/">Projects</a>
+            <a class="navigation-link" href="http://jakeasauter.github.io/projects/">Projects</a>
           </li>
         
           <li class="navigation-item">
-            <a class="navigation-link" href="/contact/">Contact me</a>
+            <a class="navigation-link" href="http://jakeasauter.github.io/contact/">Contact me</a>
           </li>
         
       
@@ -121,19 +122,18 @@
 
       <div>
         <p>Enable katex by adding <code>katex = &quot;true&quot;</code> to the <a href="https://gohugo.io/content-management/front-matter/">front matter</a></p>
-<div class="highlight"><pre style="color:#e5e5e5;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-toml" data-lang="toml"><span style="color:#f00">+++</span>
+<div class="highlight"><pre tabindex="0" style="color:#e5e5e5;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-toml" data-lang="toml"><span style="color:#f00">+++</span>
 katex = <span style="color:#0ff;font-weight:bold">&#34;true&#34;</span>
-<span style="color:#f00">+++</span></code></pre></div>
-<p>It&rsquo;s almost a dropin alternative to the mathjax solution,you should just choose one of them.</p>
-
+<span style="color:#f00">+++</span>
+</code></pre></div><p>It&rsquo;s almost a dropin alternative to the mathjax solution,you should just choose one of them.</p>
 <p>Inline math looks like this</p>
-<div class="highlight"><pre style="color:#e5e5e5;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-tex" data-lang="tex">This is text with inline math <span style="color:#0ff;font-weight:bold">$</span>\sum<span style="color:#fff;font-weight:bold">_{n</span>=<span style="color:#ff0;font-weight:bold">1</span><span style="color:#fff;font-weight:bold">}^{</span>\infty<span style="color:#fff;font-weight:bold">} </span><span style="color:#ff0;font-weight:bold">2</span><span style="color:#fff;font-weight:bold">^{</span>-<span style="color:#fff;font-weight:bold">n} </span>=<span style="color:#fff;font-weight:bold"> </span><span style="color:#ff0;font-weight:bold">1</span><span style="color:#0ff;font-weight:bold">$</span></code></pre></div>
-<p>This is text with inline math $\sum_{n=1}^{\infty} 2^{-n} = 1$<br />
+<div class="highlight"><pre tabindex="0" style="color:#e5e5e5;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-tex" data-lang="tex">This is text with inline math <span style="color:#0ff;font-weight:bold">$</span>\sum<span style="color:#fff;font-weight:bold">_{n</span>=<span style="color:#ff0;font-weight:bold">1</span><span style="color:#fff;font-weight:bold">}^{</span>\infty<span style="color:#fff;font-weight:bold">} </span><span style="color:#ff0;font-weight:bold">2</span><span style="color:#fff;font-weight:bold">^{</span>-<span style="color:#fff;font-weight:bold">n} </span>=<span style="color:#fff;font-weight:bold"> </span><span style="color:#ff0;font-weight:bold">1</span><span style="color:#0ff;font-weight:bold">$</span>
+</code></pre></div><p>This is text with inline math $\sum_{n=1}^{\infty} 2^{-n} = 1$<br>
 and with math blocks:</p>
-<div class="highlight"><pre style="color:#e5e5e5;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-tex" data-lang="tex"><span style="color:#0ff;font-weight:bold">$$</span><span style="color:#fff;font-weight:bold">
+<div class="highlight"><pre tabindex="0" style="color:#e5e5e5;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-tex" data-lang="tex"><span style="color:#0ff;font-weight:bold">$$</span><span style="color:#fff;font-weight:bold">
 </span><span style="color:#fff;font-weight:bold"></span>\sum<span style="color:#fff;font-weight:bold">_{n</span>=<span style="color:#ff0;font-weight:bold">1</span><span style="color:#fff;font-weight:bold">}^{</span>\infty<span style="color:#fff;font-weight:bold">} </span><span style="color:#ff0;font-weight:bold">2</span><span style="color:#fff;font-weight:bold">^{</span>-<span style="color:#fff;font-weight:bold">n} </span>=<span style="color:#fff;font-weight:bold"> </span><span style="color:#ff0;font-weight:bold">1</span><span style="color:#fff;font-weight:bold">
-</span><span style="color:#fff;font-weight:bold"></span><span style="color:#0ff;font-weight:bold">$$</span></code></pre></div>
-<p>$$
+</span><span style="color:#fff;font-weight:bold"></span><span style="color:#0ff;font-weight:bold">$$</span>
+</code></pre></div><p>$$
 \sum_{n=1}^{\infty} 2^{-n} = 1
 $$</p>
 
@@ -201,7 +201,7 @@ $$</p>
     
       <p>Curious and Driven.</p>
     
-     © 2019
+     © 2021
     
        · 
       Powered by <a href="https://gohugo.io/">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/">Coder</a>.
