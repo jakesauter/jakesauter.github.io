@@ -74,18 +74,28 @@
 .hm-tip{position:absolute;pointer-events:none;background:#fff;border:1px solid #ddd;border-radius:8px;padding:.5rem .7rem;font-size:.8rem;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none;min-width:170px;z-index:4}
 .hm-tip b{display:block;margin-bottom:.25rem}.hm-tip div{display:flex;justify-content:space-between;gap:.8rem}
 .hm-tip i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-right:.35rem}
+.hm .lbl{cursor:pointer;pointer-events:auto}.hm svg path{cursor:pointer}
+.hm-pop{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);width:min(92vw,440px);background:#fff;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.25);padding:1rem 1.1rem 1.1rem;z-index:50;display:none;border-top:6px solid #999}
+.hm-pop h3{margin:.1rem 2rem .1rem 0;font-size:1.2rem}.hm-pop .d{color:var(--t2);font-size:.85rem;margin:0 0 .5rem}.hm-pop p{margin:.3rem 0;line-height:1.45}
+.hm-pop .x{position:absolute;top:.5rem;right:.6rem;border:0;background:none;font-size:1.5rem;cursor:pointer;color:#555}
+.hm-pop .go{display:inline-block;margin-top:.6rem;padding:.5rem 1rem;border-radius:999px;background:#222;color:#fff;text-decoration:none;font-weight:600}
+.hm-ency h2{margin-top:2rem}.hm-ency h3{margin:1.4rem 0 .3rem}.hm-ency article{scroll-margin-top:8rem;padding:.2rem 0 .6rem;border-bottom:1px solid var(--grid)}
+.hm-ency article:target{background:#fff8e1}.hm-ency .d{color:var(--t2);font-size:.85rem}.hm-ency .back{font-size:.85rem}
 .hm details{margin:1.5rem 0}.hm table{border-collapse:collapse;font-size:.8rem;width:100%;display:block;overflow-x:auto}
 .hm th,.hm td{padding:.25rem .45rem;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}.hm th:first-child,.hm td:first-child{text-align:left}
 .hm .note{color:var(--t2);font-size:.85rem}
 </style>
 <div class="hm">
   <h1>A Map of World History</h1>
-  <p class="sub">4,000 years of who held the most power, drawn as rivers. The wider a region's stream, the bigger its share of the world's power at that time. Scroll down through time; tap or hover anywhere to see the numbers. Black dots mark turning points in history.</p>
+  <p class="sub">4,000 years of who held the most power, drawn as rivers. The wider a region's stream, the bigger its share of the world's power at that time. Scroll down through time; hover to see the numbers, and tap any name or area for a short story about it. Black dots mark turning points in history.</p>
   <div class="hm-legend" id="lg"></div>
   <div class="hm-wrap" id="wrap"><svg id="svg" role="img" aria-label="Stream chart of relative power of world regions from 2000 BC to 2025"></svg><div class="hm-tip" id="tip"></div></div>
+  <div class="hm-pop" id="pop" role="dialog" aria-modal="false"><button class="x" aria-label="Close" id="popx">&times;</button><div id="popc"></div></div>
   <details><summary>Show as a table</summary><div id="tbl"></div></details>
+  <section class="hm-ency" id="ency"></section>
   <p class="note">Inspired by John Sparks's 1931 <em>Histomap</em>. Widths are Jake's rough estimates blending population, wealth and military reach, so read them as a story, not as data. Sources: general histories and Angus Maddison's long-run population and GDP estimates.</p>
 </div>
+<script src="/histomap/notes.js"></script>
 <script>
 (function(){
 const R=[["Americas","#ec4647"],["Europe","#257de0"],["Africa","#f2a600"],["Middle East","#6a4ce2"],["Steppe nomads","#f47230"],["India","#00b894"],["China","#008a17"],["Japan · Korea · SE Asia","#ee7fac"]];
@@ -113,9 +123,28 @@ const tip=document.getElementById('tip'),wrap=document.getElementById('wrap');
 function show(e){const b=svg.getBoundingClientRect(),sc=b.width/W,cy=(e.clientY-b.top)/sc;let y=Math.round(yinv(cy)/10)*10;y=Math.max(Y0,Math.min(Y1,y));const v=at(y);line.setAttribute('y1',ys(y));line.setAttribute('y2',ys(y));line.setAttribute('visibility','visible');
  const ne=EV.filter(([ey])=>Math.abs(ey-y)<=(y<1500?40:15)).map(([ey,t])=>`<em style="display:block;color:#555;margin-bottom:.3rem">&#9679; ${ey<0?(-ey)+' BC':'AD '+ey}: ${t}</em>`).join('');tip.innerHTML='<b>'+(y<0?(-y)+' BC':'AD '+Math.max(1,y))+'</b>'+ne+R.map((r,j)=>[r,v[j]]).sort((a,c)=>c[1]-a[1]).map(([r,p])=>`<div><span><i style="background:${r[1]}"></i>${r[0]}</span><span>${Math.round(p*100)}%</span></div>`).join('');
  tip.style.display='block';const top=ys(y)*sc+12;tip.style.top=Math.min(top,b.height-tip.offsetHeight-4)+'px';const lx=(e.clientX-b.left);tip.style.left=(lx>b.width/2?Math.max(4,lx-tip.offsetWidth-14):Math.min(b.width-tip.offsetWidth-4,lx+14))+'px';}
-svg.addEventListener('pointermove',show);svg.addEventListener('pointerdown',show);svg.addEventListener('pointerleave',()=>{tip.style.display='none';line.setAttribute('visibility','hidden')});
+svg.addEventListener('pointermove',show);svg.addEventListener('pointerleave',()=>{tip.style.display='none';line.setAttribute('visibility','hidden')});
 document.getElementById('lg').innerHTML=R.map(r=>`<span><i style="background:${r[1]}"></i>${r[0]}</span>`).join('');
 document.getElementById('tbl').innerHTML='<table><tr><th>Year</th>'+R.map(r=>'<th>'+r[0]+'</th>').join('')+'</tr>'+K.map(k=>{const v=at(k[0]);return '<tr><td>'+(k[0]<0?(-k[0])+' BC':'AD '+Math.max(1,k[0]))+'</td>'+v.map(x=>'<td>'+Math.round(x*100)+'%</td>').join('')+'</tr>'}).join('')+'</table>';
+
+const N=window.HM_NOTES||{},RG=window.HM_REGIONS||{},slug=n=>'e-'+n.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const pop=document.getElementById('pop'),popc=document.getElementById('popc');
+function openPop(name,j,y){const n=N[name];const v=at(y);pop.style.borderTopColor=R[j][1];
+ popc.innerHTML=`<h3>${name}</h3><p class="d">${n?n[0]:''} · ${R[j][0]} · about ${Math.round(v[j]*100)}% of world power in ${y<0?(-y)+' BC':'AD '+Math.max(1,y)}</p><p>${n?n[1]:RG[R[j][0]]||''}</p><a class="go" href="#${slug(name)}">Read more &darr;</a>`;
+ pop.style.display='block';tip.style.display='none';}
+function closePop(){pop.style.display='none'}
+document.getElementById('popx').onclick=closePop;
+pop.addEventListener('click',e=>{if(e.target.classList.contains('go'))closePop()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop()});
+function regionAt(x,y){const v=at(y);let x0=PL;for(let j=0;j<R.length;j++){x0+=v[j]*pw;if(x<x0)return j}return R.length-1}
+function nearest(j,y){let best=null,bd=1e9;L.forEach(([k,ly,n])=>{if(k===j&&Math.abs(ly-y)<bd){bd=Math.abs(ly-y);best=[n,ly]}});return best}
+lab.forEach(([t],i)=>{t.addEventListener('click',e=>{e.stopPropagation();const [j,y,n]=L[i];openPop(n,j,y)})});
+svg.addEventListener('click',e=>{if(e.target.classList.contains('lbl'))return;const b=svg.getBoundingClientRect(),sc=b.width/W,x=(e.clientX-b.left)/sc,cy=(e.clientY-b.top)/sc;if(x<PL)return;const y=Math.round(yinv(cy));const j=regionAt(x,y);const nb=nearest(j,y);if(nb)openPop(nb[0],j,y)});
+// encyclopedia
+const seen=new Set();let H2='<h2>The empires, in more detail</h2><p class="d">Tap any name or area on the map to jump here.</p>';
+R.forEach((r,j)=>{H2+=`<h3 style="border-left:6px solid ${r[1]};padding-left:.5rem">${r[0]}</h3><p>${RG[r[0]]||''}</p>`;
+ L.filter(([k])=>k===j).sort((a,b)=>a[1]-b[1]).forEach(([k,y,n])=>{if(seen.has(n))return;seen.add(n);const d=N[n];if(!d)return;H2+=`<article id="${slug(n)}"><strong>${n}</strong> <span class="d">${d[0]}</span><p>${d[1]} ${d[2]}</p><a class="back" href="#wrap">&uarr; Back to the map</a></article>`})});
+document.getElementById('ency').innerHTML=H2;
 fit();addEventListener('resize',fit);
 })();
 </script>
