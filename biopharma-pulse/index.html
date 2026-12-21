@@ -34,6 +34,7 @@ h2 i{width:12px;height:12px;border-radius:3px;display:inline-block}
 .item a.t{font-weight:700;text-decoration:none;color:var(--ink)}
 .item a.t:hover{color:var(--acc);text-decoration:underline}
 .meta{font-size:.82rem;color:var(--mut);margin-top:2px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.why{font-size:.9rem;color:#333;margin-top:2px}
 .tag{font-size:.75rem;font-weight:700;color:var(--c)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
 .co{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
@@ -82,8 +83,8 @@ const CATS={"ai-drug":"AI drug discovery & protein design","singlecell":"Single-
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=d=>d?new Date(d+'T12:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}):'—';
 let items=[],active=null;
-function card(i){return `<div class="item" style="--c:var(--c-${i.cat})"><a class="t" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-<div class="meta">${i.author?`<span>${esc(i.author)}</span>`:''}<span>Saved ${fmt(i.added)}</span><span>Posted ${fmt(i.posted)}</span><span class="tag">${CATS[i.cat]}</span></div></div>`}
+function card(i){return `<div class="item" style="--c:var(--c-${i.cat})"><a class="t" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>${i.why?`<div class="why">${esc(i.why)}</div>`:''}
+<div class="meta">${i.author?`<span>${esc(i.author)}</span>`:''}<span>${i.src==='feed'?'Found in feed':'Saved'} ${fmt(i.added)}</span><span>Posted ${fmt(i.posted)}</span><span class="tag">${CATS[i.cat]}</span></div></div>`}
 function render(){
  const q=document.getElementById('q').value.toLowerCase(),v=document.getElementById('view').value;
  let f=items.filter(i=>(!active||i.cat===active)&&(!q||(i.title+' '+i.author).toLowerCase().includes(q)));
