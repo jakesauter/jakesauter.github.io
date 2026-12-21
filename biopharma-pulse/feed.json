@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-20",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/eric-kauderer-abrams-0ba5864a_today-were-launching-claude-conjectures-share-7539382840602509312-NiY4",
+  "title": "Claude Conjectures: hundreds of AI-agent-made biology hypotheses + $100M in grants",
+  "author": "Eric Kauderer-Abrams (Anthropic)",
+  "cat": "agents",
+  "why": "Catalog of candidate discoveries (new genetic codes, gene editors, a splicing mechanism tied to post-viral autoimmunity) open for labs to test.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-20",
+  "posted": "2026-12-19",
+  "url": "https://www.linkedin.com/posts/daniel-probst-803706144_state-of-the-art-atom-mapping-without-training-share-7540107159032762368-Hh_y",
+  "title": "Training-free atom mapping in 360 lines (Petri nets, no GPU)",
+  "author": "Daniel Probst",
+  "cat": "ai-drug",
+  "why": "Beats neural models at reaction atom mapping; plus a small MLP for mechanism prediction and reaction classification. Simple cheminformatics baseline worth knowing.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-20",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/sanghyun-jo-b61201238_accv2026-computervision-cellsegmentation-share-7539346762516496384-CSAw",
+  "title": "One click per cell type: training-free cell segmentation with SAM3 (ACCV 2026 oral)",
+  "author": "Sanghyun Jo",
+  "cat": "imaging",
+  "why": "Chain-of-Prompts cut clicks per image from 118 to ~3 across 11 datasets with no fine-tuning; useful for fast imaging/Cell Painting annotation.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-20",
+  "posted": "2026-12-08",
+  "url": "https://www.linkedin.com/posts/roxanagrunenwald_illumina-just-won-the-arc-institutes-2026-share-7536125498511466496-hhvA",
+  "title": "Illumina wins Arc Institute's 2026 Virtual Cell Challenge",
+  "author": "Roxana Grunenwald",
+  "cat": "singlecell",
+  "why": "Predicting knockdown effects in unseen cell lines: Illumina won with classical statistics on a 500M-cell atlas; public-data-only team came 2nd. Signals where virtual-cell models stand for target work.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-20",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/brian-minie-b9781357_bioinformatics-singlecell-spatialtranscriptomics-share-7539529359724908544-L1Dz",
+  "title": "seurat-cli adds Seurat v6, Xenium spatial and cluster-ready containers",
+  "author": "Brian Minie",
+  "cat": "singlecell",
+  "why": "Seurat vignettes as parameterized scripts with Snakemake/Nextflow on SLURM; new sample-level (scSLIDE) and imaging-spatial (Xenium) analyses.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-20",
   "posted": "2026-12-18",
   "url": "https://www.linkedin.com/posts/jameshyojaelee_im-sharing-a-free-open-source-alternative-share-7539687831590522880-_cg6",
   "title": "FlowCyto: free open-source alternative to FlowJo / FCS Express / OMIQ (flow, spectral & mass cytometry)",
