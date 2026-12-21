@@ -127,7 +127,16 @@
       .lp-specs{margin:0 0 .6rem;padding-left:1.1rem;font-size:.92rem}
       .lp-specs li{margin:.1rem 0;line-height:1.45}
       .lp-why{font-size:.95rem;margin:.2rem 0 .4rem;line-height:1.5}
-      .lp-note{font-size:.82rem;color:#6b5b00;background:#fff8dc;border-radius:8px;padding:.4rem .6rem;margin:.2rem 0 .6rem}
+      .lp-note{line-height:1.4;font-size:.82rem;color:#6b5b00;background:#fff8dc;border-radius:8px;padding:.4rem .6rem;margin:.2rem 0 .6rem}
+      .lp-buys{margin-top:auto;display:flex;flex-direction:column;gap:.45rem}
+      .lp-buy{font-size:.95rem;line-height:1.3;display:grid;grid-template-columns:1fr auto;grid-template-areas:'s p' 'r r';gap:.05rem .5rem;border:1px solid #1565c0;border-radius:10px;padding:.5rem .75rem;text-decoration:none;color:#0d47a1 !important}
+      .lp-buy:hover{background:#eef4fc}
+      .lp-store{grid-area:s;font-weight:700}
+      .lp-bp{grid-area:p;font-weight:700;color:#111}
+      .lp-bp s{color:#888;font-weight:400;margin-left:.3rem;font-size:.85rem}
+      .lp-ret{grid-area:r;font-size:.8rem;color:#555}
+      .lp-ret-tbl{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:.4rem}
+      .lp-ret-tbl td{padding:.3rem .4rem;border-top:1px solid #e3e5e8}
       .lp-btn{margin-top:auto;display:inline-block;text-align:center;background:#1565c0;color:#fff !important;border-radius:10px;padding:.55rem .8rem;font-weight:700;text-decoration:none}
       .lp-btn:hover{background:#0d47a1}
       .lp-foot{color:#666;font-size:.88rem;margin-top:2rem}
@@ -135,7 +144,7 @@
 
     <header class="lp-hero">
       <h1>Recommended Laptops</h1>
-      <p>My picks for an everyday home laptop: web browsing, email, video calls, online research and spreadsheets. No gaming or heavy video editing needed.</p>
+      <p>Affordable picks for an everyday home laptop: web browsing, email, video calls, online research and QuickBooks. No gaming or heavy video editing needed.</p>
       <span class="lp-checked"><i class="fas fa-check" aria-hidden="true"></i> Prices checked December 20, 2026</span>
     </header>
 
@@ -146,107 +155,201 @@
         <li><strong>512 GB of storage</strong> holds years of photos and documents. 256 GB is fine if most things live in the cloud.</li>
         <li><strong>13–14" screen</strong> for carrying around; 14" is easier for side-by-side windows.</li>
         <li><strong>Mac or Windows?</strong> If you have an iPhone, a MacBook is the easiest fit. Otherwise Dell XPS and Lenovo ThinkPad are the most reliable Windows choices.</li>
+        <li><strong>QuickBooks:</strong> QuickBooks Online works on any laptop. The QuickBooks Desktop app needs Windows (not a Mac, and best avoided on Snapdragon/Arm laptops).</li>
+        <li><strong>Renewed</strong> means professionally refurbished and tested, with a warranty. A great way to get a premium ThinkPad for the price of a basic new laptop.</li>
       </ul>
     </section>
-
-    <section class="lp-sec" aria-labelledby="under-700">
-      <h2 id="under-700">Under $700</h2>
-      <p class="lp-blurb">Fine for web browsing, email, video calls and looking at listings. The cheapest way into a well-built laptop.</p>
-      <div class="lp-grid">
-      <div class="lp-card">
-        <h3>MacBook Neo 13&quot;</h3>
-        <p class="lp-price">$699</p>
-        <ul class="lp-specs"><li>Apple A18 Pro chip</li><li>8 GB memory · 256 GB storage</li><li>13&quot; Liquid Retina screen</li><li>Up to 16 hrs battery · 2.7 lb</li></ul>
-        <p class="lp-why">Apple&#x27;s new budget MacBook. Best pick if you already have an iPhone: messages, photos and passwords just carry over.</p>
-        <a class="lp-btn" href="https://www.apple.com/shop/buy-mac/macbook-neo" rel="noopener" target="_blank">See it at Apple <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-      </div>
-      <div class="lp-card">
-        <h3>Dell XPS 13 (base)</h3>
-        <p class="lp-price">$599.99 <s>$749.99</s></p>
-        <ul class="lp-specs"><li>Intel Core 5 320</li><li>8 GB memory · 256 GB SSD</li><li>13.4&quot; 2.5K touchscreen</li><li>Up to 20 hrs streaming · 2.2 lb</li></ul>
-        <p class="lp-why">The new XPS 13: same thin aluminum body and sharp touchscreen as the pricier one, for $300 less.</p><p class="lp-note">8 GB is enough for browsing, but gets slow with dozens of tabs open. The $899 version below doubles it.</p>
-        <a class="lp-btn" href="https://www.dell.com/en-us/shop/laptop-computers/spd/xps13dx13260" rel="noopener" target="_blank">See it at Dell <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-      </div>
-      </div>
+    <section class="lp-tips" aria-labelledby="returns">
+      <h2 id="returns">Where to buy &amp; return policies</h2>
+      <table class="lp-ret-tbl">
+        <tr><td><strong>Costco</strong></td><td>90 days on computers, plus a 2-year warranty</td></tr>
+        <tr><td><strong>Amazon</strong></td><td>Holiday returns until Jan 31, 2027 (Apple products until Jan 15)</td></tr>
+        <tr><td><strong>Best Buy</strong></td><td>Holiday returns until Jan 15, 2027</td></tr>
+        <tr><td><strong>Apple</strong></td><td>Holiday returns until Jan 8, 2027</td></tr>
+        <tr><td><strong>Dell</strong></td><td>30 days from the invoice date</td></tr>
+        <tr><td><strong>Newegg</strong></td><td>30 or 90 days depending on the seller (shown on each laptop below)</td></tr>
+      </table>
     </section>
-    <section class="lp-sec" aria-labelledby="sweet-spot">
-      <h2 id="sweet-spot">$700 – $1,000 · the sweet spot</h2>
-      <p class="lp-blurb">Twice the memory (16 GB) and storage (512 GB). Stays fast for years, even with lots of tabs, spreadsheets and video calls open together.</p>
+
+    <section class="lp-sec" aria-labelledby="new-under-700">
+      <h2 id="new-under-700">New, under $700 · best value</h2>
+      <p class="lp-blurb">Brand new with the full warranty. All of these are plenty for web browsing, email, video calls and QuickBooks.</p>
       <div class="lp-grid">
       <div class="lp-card"><span class="lp-tag">Top pick</span>
-        <h3>Dell XPS 13</h3>
-        <p class="lp-price">$899.99 <s>$1,599.99</s></p>
-        <ul class="lp-specs"><li>Intel Core Ultra 7 355</li><li>16 GB memory · 512 GB SSD</li><li>13.4&quot; 2.5K touchscreen</li><li>Up to 20 hrs streaming · 2.2 lb</li></ul>
-        <p class="lp-why">Best overall value right now: $700 off a premium, very light laptop with excellent battery life.</p><p class="lp-note">Pick the 16 GB / 512 GB configuration on Dell&#x27;s page.</p>
-        <a class="lp-btn" href="https://www.dell.com/en-us/shop/laptop-computers/spd/xps13dx13260" rel="noopener" target="_blank">See it at Dell <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <h3>Dell XPS 13 (16 GB)</h3>
+        <p class="lp-price">$679.99</p>
+        <ul class="lp-specs"><li>Intel Core 5 320</li><li>16 GB memory · 512 GB SSD</li><li>13.4&quot; 3K touchscreen</li><li>2.2 lb aluminum body</li></ul>
+        <p class="lp-why">Best deal on the page: a premium, very thin XPS with the memory you want, $320 off at Best Buy.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.bestbuy.com/site/6683772.p?skuId=6683772" rel="noopener" target="_blank"><span class="lp-store">Best Buy</span><span class="lp-bp">$679.99 <s>$999.99</s></span><span class="lp-ret">returns until Jan 15</span></a>
+        </div>
       </div>
       <div class="lp-card">
-        <h3>Lenovo IdeaPad Slim 5i Ultra 14&quot;</h3>
-        <p class="lp-price">$749.99 <s>$1,099.99</s></p>
-        <ul class="lp-specs"><li>Intel Core Ultra 7 266V</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; touchscreen</li><li>Costco item 2041356</li></ul>
-        <p class="lp-why">Bigger 14&quot; screen for less. Costco adds a 2-year warranty and 90-day returns.</p><p class="lp-note">Costco membership needed. Price can vary by warehouse.</p>
-        <a class="lp-btn" href="https://www.costco.com/p/-/4201043563" rel="noopener" target="_blank">See it at Costco <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <h3>MacBook Neo 13&quot;</h3>
+        <p class="lp-price">$649</p>
+        <ul class="lp-specs"><li>Apple A18 Pro chip</li><li>8 GB memory · 256 GB storage</li><li>13&quot; Liquid Retina screen</li><li>Up to 16 hrs battery · 2.7 lb</li></ul>
+        <p class="lp-why">Apple&#x27;s budget MacBook. Reviewers love it for everyday use; the best fit if she has an iPhone.</p><p class="lp-note">Mac only: works with QuickBooks Online, not the Windows QuickBooks Desktop app.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.amazon.com/dp/B0GR6BVYS5" rel="noopener" target="_blank"><span class="lp-store">Amazon</span><span class="lp-bp">$649 <s>$699</s></span><span class="lp-ret">returns until Jan 15</span></a>
+          <a class="lp-buy" href="https://www.apple.com/shop/buy-mac/macbook-neo" rel="noopener" target="_blank"><span class="lp-store">Apple</span><span class="lp-bp">$699</span><span class="lp-ret">returns until Jan 8</span></a>
+        </div>
       </div>
       <div class="lp-card">
         <h3>MacBook Neo 13&quot; (512 GB)</h3>
-        <p class="lp-price">$799</p>
+        <p class="lp-price">$719</p>
         <ul class="lp-specs"><li>Apple A18 Pro chip</li><li>8 GB memory · 512 GB storage</li><li>Touch ID fingerprint unlock</li><li>Up to 16 hrs battery</li></ul>
-        <p class="lp-why">The Apple option with double the storage and fingerprint unlock.</p>
-        <a class="lp-btn" href="https://www.apple.com/shop/buy-mac/macbook-neo" rel="noopener" target="_blank">See it at Apple <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <p class="lp-why">Same MacBook Neo with double the storage and fingerprint unlock.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.amazon.com/dp/B0GR685V9X" rel="noopener" target="_blank"><span class="lp-store">Amazon</span><span class="lp-bp">$719 <s>$799</s></span><span class="lp-ret">returns until Jan 15</span></a>
+          <a class="lp-buy" href="https://www.apple.com/shop/buy-mac/macbook-neo" rel="noopener" target="_blank"><span class="lp-store">Apple</span><span class="lp-bp">$799</span><span class="lp-ret">returns until Jan 8</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>Dell XPS 13 (base)</h3>
+        <p class="lp-price">$599.99</p>
+        <ul class="lp-specs"><li>Intel Core 5 320</li><li>8 GB memory · 256 GB SSD</li><li>13.4&quot; 2.5K touchscreen</li><li>Up to 20 hrs streaming</li></ul>
+        <p class="lp-why">Cheapest way into an XPS, straight from Dell.</p><p class="lp-note">8 GB is enough for browsing but slows down with lots of tabs. The $679.99 Best Buy version above has 16 GB.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.dell.com/en-us/shop/laptop-computers/spd/xps13dx13260" rel="noopener" target="_blank"><span class="lp-store">Dell</span><span class="lp-bp">$599.99 <s>$749.99</s></span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>Dell 15.6&quot; Touchscreen Laptop</h3>
+        <p class="lp-price">$599.99</p>
+        <ul class="lp-specs"><li>Intel Core Ultra 5</li><li>16 GB memory · 512 GB SSD</li><li>15.6&quot; Full HD touchscreen</li><li>Costco item 2096676</li></ul>
+        <p class="lp-why">Big screen, 16 GB, and Costco&#x27;s 90-day returns plus a 2-year warranty.</p><p class="lp-note">Costco online price, Costco membership needed. Sale ends Dec 31.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.costco.com/p/-/4201038901" rel="noopener" target="_blank"><span class="lp-store">Costco</span><span class="lp-bp">$599.99 <s>$949.99</s></span><span class="lp-ret">90-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>HP OmniBook 5 16&quot; OLED</h3>
+        <p class="lp-price">$699.99</p>
+        <ul class="lp-specs"><li>Snapdragon X Plus</li><li>16 GB memory · 1 TB SSD</li><li>16&quot; 2K OLED touchscreen</li><li>Costco item 2055389</li></ul>
+        <p class="lp-why">Gorgeous big OLED screen and long battery life for the price.</p><p class="lp-note">Snapdragon (Arm) chip: great for web apps, but skip it if she needs Windows QuickBooks Desktop. Sale ends Dec 27.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.costco.com/p/-/4201002266" rel="noopener" target="_blank"><span class="lp-store">Costco</span><span class="lp-bp">$699.99 <s>$1,099.99</s></span><span class="lp-ret">90-day returns</span></a>
+        </div>
       </div>
       </div>
     </section>
-    <section class="lp-sec" aria-labelledby="premium">
-      <h2 id="premium">$1,000 – $1,500</h2>
-      <p class="lp-blurb">Bigger 14&quot; screens, the best keyboards and premium builds. Worth it if you&#x27;ll use it every day for years.</p>
+    <section class="lp-sec" aria-labelledby="renewed">
+      <h2 id="renewed">Renewed ThinkPads &amp; IdeaPads · Newegg</h2>
+      <p class="lp-blurb">Professionally refurbished business laptops with a 2-year warranty. ThinkPads are built to last and have the best keyboards. Sold by Newegg or top-rated Newegg sellers.</p>
       <div class="lp-grid">
-      <div class="lp-card">
-        <h3>Dell XPS 14</h3>
-        <p class="lp-price">$1,399.99 <s>$2,249.99</s></p>
-        <ul class="lp-specs"><li>Intel Core Ultra 7 355</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; FHD+ screen</li><li>Very long battery life</li></ul>
-        <p class="lp-why">The XPS 13&#x27;s bigger sibling: more screen for side-by-side listings and spreadsheets, $850 off.</p>
-        <a class="lp-btn" href="https://www.dell.com/en-us/shop/laptop-computers/spd/xps14da14260" rel="noopener" target="_blank">See it at Dell <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+      <div class="lp-card"><span class="lp-tag">Best renewed</span>
+        <h3>ThinkPad X1 Carbon Gen 11 (renewed)</h3>
+        <p class="lp-price">$649.99</p>
+        <ul class="lp-specs"><li>Intel Core i7-1365U (2023)</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; WUXGA touchscreen</li><li>2.5 lb carbon-fiber body</li></ul>
+        <p class="lp-why">Lenovo&#x27;s flagship: ultra-light and premium for a fraction of its $1,800+ new price.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1F3Z9?Item=9SIAKVUMC33159" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$649.99</span><span class="lp-ret">30-day returns</span></a>
+        </div>
       </div>
       <div class="lp-card">
-        <h3>Lenovo ThinkPad X9 14 Aura Edition</h3>
-        <p class="lp-price">$1,369 <s>$1,799</s></p>
-        <ul class="lp-specs"><li>Intel Core Ultra 5 226V</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; OLED screen</li><li>Sold and shipped by Lenovo</li></ul>
-        <p class="lp-why">The modern, slim ThinkPad with a gorgeous OLED screen and ThinkPad&#x27;s famous keyboard.</p>
-        <a class="lp-btn" href="https://www.newegg.com/p/1TS-000E-1CJ32" rel="noopener" target="_blank">See it at Newegg <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <h3>ThinkPad T14s Gen 4 (renewed)</h3>
+        <p class="lp-price">$639.99</p>
+        <ul class="lp-specs"><li>Intel Core i5-1345U (2023)</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; WUXGA screen</li><li>Thin and light business model</li></ul>
+        <p class="lp-why">Recent, slim ThinkPad with a long 90-day return window.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1ESG8?Item=9SIADUMM8J1528" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$639.99</span><span class="lp-ret">90-day returns</span></a>
+        </div>
       </div>
       <div class="lp-card">
-        <h3>Lenovo ThinkPad T14 Gen 7</h3>
-        <p class="lp-price">$1,459.99 <s>$1,819</s></p>
-        <ul class="lp-specs"><li>AMD Ryzen 5 PRO 230</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; screen, 5MP webcam</li><li>Upgradeable memory</li></ul>
-        <p class="lp-why">The classic ThinkPad workhorse: tough, easy to repair, great keyboard. Built to last a decade.</p>
-        <a class="lp-btn" href="https://www.lenovo.com/us/en/p/laptops/thinkpad/thinkpadt/lenovo-thinkpad-t14-gen-7-14-inch-amd/22al003jus" rel="noopener" target="_blank">See it at Lenovo <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-      </div>
-      </div>
-    </section>
-    <section class="lp-sec" aria-labelledby="refurb">
-      <h2 id="refurb">Refurbished · save money</h2>
-      <p class="lp-blurb">Professionally inspected, previously owned laptops with a warranty. Business ThinkPads and XPS models hold up well and refurbish very nicely.</p>
-      <div class="lp-grid">
-      <div class="lp-card"><span class="lp-tag">Best refurb</span>
-        <h3>Dell XPS 13 Plus (refurbished)</h3>
-        <p class="lp-price">$677.99 <s>$899.99</s></p>
-        <ul class="lp-specs"><li>Intel Core i7-1260P (2022)</li><li>16 GB memory · 512 GB SSD</li><li>13.4&quot; 3.5K OLED touchscreen</li><li>Sold by Newegg · 2-year warranty</li></ul>
-        <p class="lp-why">A high-end XPS with a stunning OLED screen for less than a new base model.</p>
-        <a class="lp-btn" href="https://www.newegg.com/p/1TS-000A-16792" rel="noopener" target="_blank">See it at Newegg <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <h3>Dell XPS 13 Plus OLED (renewed)</h3>
+        <p class="lp-price">$677.99</p>
+        <ul class="lp-specs"><li>Intel Core i7-1260P (2022)</li><li>16 GB memory · 512 GB SSD</li><li>13.4&quot; 3.5K OLED touchscreen</li><li>Sold by Newegg itself</li></ul>
+        <p class="lp-why">Stunning OLED screen and the sleekest design here.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000A-16792" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$677.99 <s>$899.99</s></span><span class="lp-ret">Newegg returns</span></a>
+        </div>
       </div>
       <div class="lp-card">
-        <h3>Lenovo ThinkPad T14 Gen 3 (refurbished)</h3>
+        <h3>IdeaPad Slim 5i 16&quot; (renewed)</h3>
+        <p class="lp-price">$669.99</p>
+        <ul class="lp-specs"><li>Intel Core Ultra 5 322 (2026)</li><li>16 GB memory · 512 GB SSD</li><li>16&quot; WUXGA touchscreen</li><li>Almost-new model</li></ul>
+        <p class="lp-why">A big-screen, current-generation Lenovo for less than new.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1EFS1?Item=9SIAKVUM520049" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$669.99</span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>ThinkPad X1 Yoga Gen 7 (renewed)</h3>
+        <p class="lp-price">$574.97</p>
+        <ul class="lp-specs"><li>Intel Core i7-1265U (2022)</li><li>16 GB memory · 256 GB SSD</li><li>14&quot; touchscreen, folds into a tablet</li><li>Premium aluminum 2-in-1</li></ul>
+        <p class="lp-why">Flagship ThinkPad that flips into a tablet.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1XV-0001-02UH0?Item=9SIA8HFMBP7027" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$574.97</span><span class="lp-ret">90-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>ThinkPad T14s Gen 3 (renewed)</h3>
+        <p class="lp-price">$499.00</p>
+        <ul class="lp-specs"><li>Intel Core i5-1245U (2022)</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; WUXGA screen</li><li>Slim, light, very durable</li></ul>
+        <p class="lp-why">Great all-rounder at a very good price.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1E4P3?Item=9SIA77GKW04394" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$499.00</span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>ThinkPad X1 Carbon Gen 9 (renewed)</h3>
+        <p class="lp-price">$499.00</p>
+        <ul class="lp-specs"><li>Intel Core i7-1165G7 (2021)</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; WUXGA screen</li><li>2.5 lb carbon-fiber body</li></ul>
+        <p class="lp-why">The premium X1 Carbon feel for under $500.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1BVX4?Item=9SIA60GKNA4151" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$499.00</span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>ThinkPad T14 Gen 3 (renewed)</h3>
         <p class="lp-price">$703.99</p>
-        <ul class="lp-specs"><li>Intel Core i5-1245U (2022)</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; FHD screen</li><li>Sold by Newegg · 2-year warranty</li></ul>
-        <p class="lp-why">A real business ThinkPad, sold and backed by Newegg itself.</p>
-        <a class="lp-btn" href="https://www.newegg.com/p/N82E16834840868" rel="noopener" target="_blank">See it at Newegg <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <ul class="lp-specs"><li>Intel Core i5-1245U (2022)</li><li>16 GB memory · 512 GB SSD</li><li>14&quot; Full HD screen</li><li>Sold by Newegg itself</li></ul>
+        <p class="lp-why">Classic ThinkPad workhorse, backed directly by Newegg.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/N82E16834840868" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$703.99</span><span class="lp-ret">Newegg returns</span></a>
+        </div>
       </div>
       <div class="lp-card">
-        <h3>Lenovo ThinkPad T14 Gen 2 (refurbished)</h3>
-        <p class="lp-price">$434.99</p>
-        <ul class="lp-specs"><li>Intel Core i7-1165G7 (2021)</li><li>16 GB memory · 256 GB SSD</li><li>14&quot; FHD screen</li><li>2-year warranty</li></ul>
-        <p class="lp-why">Cheapest solid option: plenty for browsing and research.</p><p class="lp-note">Sold by a Newegg marketplace seller (PremierBuys), not Newegg itself.</p>
-        <a class="lp-btn" href="https://www.newegg.com/p/1TS-000E-1EZM1" rel="noopener" target="_blank">See it at Newegg <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        <h3>ThinkPad X13 Yoga Gen 3 (renewed)</h3>
+        <p class="lp-price">$429.99</p>
+        <ul class="lp-specs"><li>Intel Core i5-1245U (2022)</li><li>16 GB memory · 256 GB SSD</li><li>13.3&quot; touchscreen, folds into a tablet</li><li>Small and light 2-in-1</li></ul>
+        <p class="lp-why">Compact 2-in-1 ThinkPad at a bargain price.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1EX20?Item=9SIAKVUM9W7942" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$429.99</span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>ThinkPad T14 Gen 2 (renewed)</h3>
+        <p class="lp-price">$414.99</p>
+        <ul class="lp-specs"><li>Intel Core i7-1165G7 (2021)</li><li>16 GB memory · 256 GB SSD</li><li>14&quot; Full HD screen</li><li>Durable business build</li></ul>
+        <p class="lp-why">The cheapest solid option: plenty for browsing and QuickBooks.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.newegg.com/p/1TS-000E-1EZM1" rel="noopener" target="_blank"><span class="lp-store">Newegg</span><span class="lp-bp">$414.99 <s>$434.99</s></span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      </div>
+    </section>
+    <section class="lp-sec" aria-labelledby="step-up">
+      <h2 id="step-up">Worth stretching for · $900 – $1,000</h2>
+      <p class="lp-blurb">If the budget allows: faster chips, more memory headroom and premium builds that will feel quick for years.</p>
+      <div class="lp-grid">
+      <div class="lp-card">
+        <h3>Dell XPS 13 (Core Ultra 7)</h3>
+        <p class="lp-price">$899.99</p>
+        <ul class="lp-specs"><li>Intel Core Ultra 7 355</li><li>16 GB memory · 512 GB SSD</li><li>13.4&quot; 2.5K touchscreen</li><li>Up to 20 hrs streaming</li></ul>
+        <p class="lp-why">The faster XPS 13, $700 off at Dell.</p><p class="lp-note">Pick the Core Ultra 7, 16 GB / 512 GB configuration on Dell&#x27;s page.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.dell.com/en-us/shop/laptop-computers/spd/xps13dx13260" rel="noopener" target="_blank"><span class="lp-store">Dell</span><span class="lp-bp">$899.99 <s>$1,599.99</s></span><span class="lp-ret">30-day returns</span></a>
+        </div>
+      </div>
+      <div class="lp-card">
+        <h3>MacBook Air 13&quot; (M5)</h3>
+        <p class="lp-price">$999</p>
+        <ul class="lp-specs"><li>Apple M5 chip</li><li>16 GB memory · 512 GB SSD</li><li>13.6&quot; Liquid Retina screen</li><li>Up to 18 hrs battery · 2.7 lb</li></ul>
+        <p class="lp-why">The best laptop for most people if the budget stretches. $300 off on Amazon.</p>
+        <div class="lp-buys">
+          <a class="lp-buy" href="https://www.amazon.com/dp/B0GR1493ZV" rel="noopener" target="_blank"><span class="lp-store">Amazon</span><span class="lp-bp">$999 <s>$1,299</s></span><span class="lp-ret">returns until Jan 15</span></a>
+        </div>
       </div>
       </div>
     </section>
