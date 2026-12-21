@@ -1,6 +1,15 @@
 [
  {
   "added": "2026-12-20",
+  "posted": "2026-12-08",
+  "url": "https://www.linkedin.com/posts/yuyangwang-1995_introducing-simplefold2-from-apple-mlr-share-7535898869235093505-Qd5U",
+  "title": "SimpleFold2 (Apple MLR): transformer-only biomolecular co-folding",
+  "author": "Yuyang Wang",
+  "cat": "ai-drug",
+  "why": "All-atom structures for proteins, DNA/RNA, ligands and glycans with plain transformers (no AlphaFold-style pair/triangle modules); 155M–3B open weights, runs on GPU or Apple silicon."
+ },
+ {
+  "added": "2026-12-20",
   "posted": "2026-12-17",
   "url": "https://www.linkedin.com/posts/eric-kauderer-abrams-0ba5864a_today-were-launching-claude-conjectures-share-7539382840602509312-NiY4",
   "title": "Claude Conjectures: hundreds of AI-agent-made biology hypotheses + $100M in grants",
