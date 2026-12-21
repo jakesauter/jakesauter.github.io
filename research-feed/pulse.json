@@ -1,0 +1,55 @@
+{
+ "updated": "2026-12-20",
+ "source": "Endpoints News Weekly emails (Nov 21 – Dec 19, 2026)",
+ "themes": [
+  {"t":"Big money is flowing into AI-for-biology","d":"Isomorphic Labs raised a record $5B, Boltz raised $110M (6 of the top 20 drugmakers use its software), Lilly signed an up-to-$5.9B binder-discovery deal with Stipple Bio, and Anthropic offered $100M in grants to test AI-made research ideas. Early discovery is where these tools land first."},
+  {"t":"Obesity drugs: the race moved to 'next generation'","d":"Novo's CagriSema (GLP-1 + amylin) got FDA approval; Lilly's triple agonist retatrutide beat its own Zepbound head-to-head; Structure is betting pills can match shots; AstraZeneca is paying $10.1B for Rhythm's rare-obesity drug."},
+  {"t":"Inflammation as a cause of neurodegeneration","d":"Roche is running a large trial of an NLRP3-inflammasome pill in Alzheimer's (results ~2029). The idea: amyloid triggers NLRP3, which drives toxic tau. Timing of the anti-inflammatory hit is the open question."},
+  {"t":"PD-1 × VEGF bispecifics challenge Keytruda","d":"Summit/Akeso's ivonescimab beat Keytruda in a global lung-cancer trial (progression-free survival 10.4 vs 6.4 months), but the FDA rejected it in a narrower setting over immune and VEGF-related side effects."},
+  {"t":"Pharma is pruning and buying","d":"Sanofi cut 16 of 77 pipeline assets right after its $41B Insmed deal; GSK has spent $13.75B on acquisitions this year (incl. Nuvalent for $10.6B) plus ~a dozen AI deals; Pfizer licensed in-vivo CAR-T from China's Starna (up to $2.6B)."},
+  {"t":"Policy noise","d":"The FDA nominee was withdrawn (Sara Brenner is acting head); 'most-favored-nation' pricing is now written into licensing contracts; China has become the global leader in clinical trial volume."}
+ ],
+ "companies": [
+  {"co":"Eli Lilly","trend":"up","items":["Retatrutide (triple agonist) beat Zepbound head-to-head in obesity","Psychedelic cheek film (from AtaiBeckley, bought for $2.8B) passed Phase 2; bigger trial in 2027","Up to $5.9B deal with Stipple Bio for AI-found binders in cancer","Setback: dopamine drug mevidalen failed Phase 2 in Alzheimer's"]},
+  {"co":"Novo Nordisk","trend":"mixed","items":["CagriSema (GLP-1 + amylin) approved by FDA; aggressive pricing + telehealth launch","May brand it as 'Wegovy Plus'; still chasing Lilly"]},
+  {"co":"Merck","trend":"mixed","items":["Keytruda lost a global head-to-head to ivonescimab on progression-free survival (overall survival not mature)","Merck/Moderna personalized cancer vaccine is working; the hurdle is making enough of it"]},
+  {"co":"Summit / Akeso","trend":"mixed","items":["Ivonescimab (PD-1×VEGF) beat Keytruda in a global Phase 3: 30% lower risk of progression or death","FDA rejected it in one narrow lung-cancer setting: modest benefit vs immune + VEGF toxicities"]},
+  {"co":"AstraZeneca","trend":"up","items":["Buying Rhythm Pharmaceuticals for $10.1B upfront (rare genetic obesity drug)","Target: $80B in sales by 2030"]},
+  {"co":"Sanofi","trend":"mixed","items":["$41B Insmed acquisition, negotiated in 6 weeks","New CEO cut 16 of 77 pipeline assets, pulling back from parts of oncology and neurology"]},
+  {"co":"Roche","trend":"watch","items":["NLRP3 inhibitor pill in Alzheimer's: a test of the inflammation hypothesis (readout ~2029)","Up to $1.45B for Progentos to grow its MS portfolio"]},
+  {"co":"GSK","trend":"up","items":["$13.75B of acquisitions in 2026 (Nuvalent $10.6B, lung cancer)","About a dozen AI/ML deals; sweet spot is $2–4B near-market drugs"]},
+  {"co":"Pfizer","trend":"down","items":["Eliquis patent loss: $12.5B revenue hit through 2028","Entering in-vivo CAR-T via Starna Therapeutics license (up to $2.6B)"]},
+  {"co":"Biogen","trend":"mixed","items":["Lupus drug failed two Phase 3s in systemic lupus, succeeded in skin lupus → will file with FDA"]},
+  {"co":"Isomorphic Labs","trend":"up","items":["Record $5B Series C (~$50B valuation); first human trial still pending"]},
+  {"co":"Boltz","trend":"up","items":["$110M Series A; open-source structure models, now selling Boltz Lab software"]},
+  {"co":"Capsida","trend":"down","items":["Patient death in a brain-targeted gene therapy trial raises questions about the approach"]},
+  {"co":"Denali","trend":"up","items":["Will seek accelerated approval for a rare-disease drug after a Phase 1/2 win"]}
+ ],
+ "weeks": [
+  {"date":"2026-12-19","title":"Anthropic launches Claude Conjectures; biopharma's winners and losers","points":[
+   ["Anthropic released hundreds of AI-generated research ideas ('Claude Conjectures') + up to $100M in grants to test them","https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/"],
+   ["Novo's CagriSema approved; pricing aggressively","https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/"],
+   ["David Baker's lab faces claims a study used made-up numbers (flagged by an AI audit)","https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab/"],
+   ["AstraZeneca buys Rhythm for $10.1B upfront","https://endpoints.news/astrazeneca-to-buy-rhythm-and-its-rare-obesity-drug-for-10-1b-upfront/"],
+   ["Merck and Moderna's cancer vaccine is working; manufacturing is the next hurdle","https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/"],
+   ["Endpoints' 2026 winners and losers list","https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/"]]},
+  {"date":"2026-12-12","title":"Sanofi's shakeup; Lilly's patent-cliff plans","points":[
+   ["Sanofi cuts 16 assets in an R&D overhaul","https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/"],
+   ["Lilly plans to 'out-innovate' its own patent cliff; investors back its buying spree","https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/"],
+   ["Retatrutide beats Zepbound head-to-head","https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/"],
+   ["Roche bets up to $1.5B on Progentos (MS)","https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/"],
+   ["Denali to seek accelerated approval after Phase 1/2 win","https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/"]]},
+  {"date":"2026-12-05","title":"Roche's Alzheimer's inflammation bet; pricing clauses in deals","points":[
+   ["Roche tests an NLRP3 inflammasome pill in Alzheimer's","https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/"],
+   ["Ivonescimab beats Keytruda in a global lung-cancer trial","https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/"],
+   ["Gene therapy trial death questions brain-targeting (Capsida)","https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/"],
+   ["How GSK's dealmaking works under CEO Luke Miels","https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/"],
+   ["China cements status as global leader in clinical trials","https://endpoints.news/china-cements-status-as-global-leader-in-clinical-trials/"]]},
+  {"date":"2026-11-21","title":"FDA nominee pulled; Isomorphic's record $5B","points":[
+   ["Isomorphic Labs' record $5B Series C: three thoughts","https://endpoints.news/analysis-3-thoughts-on-isomorphics-record-5b-series-c-for-ai-in-bio/"],
+   ["FDA rejects Summit/Akeso's ivonescimab in a narrow lung-cancer setting","https://endpoints.news/fda-rejects-summit-akesos-ivonescimab-in-narrow-lung-cancer-setting/"],
+   ["Lilly's up-to-$5.9B cancer deal with Stipple Bio","https://endpoints.news/lilly-strikes-up-to-5-9b-cancer-deal-with-stipple-bio/"],
+   ["AI bio startup Boltz raises $110M","https://endpoints.news/ai-bio-startup-boltz-raises-110m-series-a/"],
+   ["Pfizer gets into in-vivo CAR-T (Starna, up to $2.6B)","https://endpoints.news/pfizer-gets-into-in-vivo-car-t-through-licensing-deal-with-starna-therapeutics/"]]}
+ ]
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Research Feed · Jake Sauter</title>
+<link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2328;--mut:#5b6470;--line:#e4e7eb;--bg:#fafbfc;--card:#fff;--acc:#0b6e99;
+--c-ai-drug:#7b3fa0;--c-agents:#c0392b;--c-singlecell:#0b6e99;--c-cytometry:#1e8449;--c-imaging:#b9770e;--c-ml:#2c3e94;--c-tools:#5d6d7e;--c-industry:#a04000;--c-general:#7f8c8d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+a{color:var(--acc)}
+header .back{font-size:.9rem;text-decoration:none}
+h1{font-family:Merriweather,serif;font-weight:700;font-size:1.7rem;margin:.4em 0 .1em}
+.sub{color:var(--mut);margin:0 0 16px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.tabs button{border:0;background:none;padding:10px 14px;font:inherit;font-weight:700;color:var(--mut);cursor:pointer;border-bottom:3px solid transparent}
+.tabs button.on{color:var(--ink);border-color:var(--acc)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.bar input{flex:1 1 220px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;font:inherit}
+.bar select{padding:9px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font-size:.85rem;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip small{opacity:.7}
+h2{font-family:Merriweather,serif;font-size:1.15rem;margin:22px 0 8px;display:flex;align-items:center;gap:8px}
+h2 i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.list{display:grid;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:10px 12px}
+.item a.t{font-weight:700;text-decoration:none;color:var(--ink)}
+.item a.t:hover{color:var(--acc);text-decoration:underline}
+.meta{font-size:.82rem;color:var(--mut);margin-top:2px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.tag{font-size:.75rem;font-weight:700;color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.co{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.co h3{margin:0 0 6px;font-size:1rem;display:flex;justify-content:space-between;align-items:center}
+.co ul,.wk ul{margin:0;padding-left:18px;font-size:.9rem}
+.co li,.wk li{margin:3px 0}
+.pill{font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 8px}
+.up{background:#e3f4e8;color:#1e7a3a}.down{background:#fbe5e3;color:#a6281b}.mixed{background:#fff3d6;color:#8a5a00}.watch{background:#e5eef8;color:#1d5a8f}
+.theme{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.theme b{display:block;margin-bottom:2px}
+.theme p{margin:0;font-size:.92rem;color:#333}
+.wk{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.wk .d{font-size:.8rem;color:var(--mut)}
+.note{font-size:.85rem;color:var(--mut);background:#fff;border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin-top:22px}
+.empty{color:var(--mut);padding:20px 0}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.chip{white-space:nowrap;flex:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="back" href="/">← jakesauter.github.io</a>
+<h1>Research Feed</h1>
+<p class="sub">Bioinformatics research and tools I've saved, plus a plain-language digest of what's happening across biopharma.</p></header>
+<div class="tabs"><button data-tab="lib" class="on">Saved posts</button><button data-tab="pulse">Industry pulse</button></div>
+
+<section id="lib">
+ <div class="bar">
+  <input id="q" type="search" placeholder="Search title or author…">
+  <select id="view"><option value="cat">Group by category</option><option value="added">Newest saved first</option><option value="posted">Newest posted first</option></select>
+ </div>
+ <div class="chips" id="chips"></div>
+ <div id="out"></div>
+</section>
+
+<section id="pulse" hidden>
+ <p class="sub" id="psrc"></p>
+ <h2>Big themes</h2><div id="themes"></div>
+ <h2>Company scorecard</h2><div class="grid" id="cos"></div>
+ <h2>Week by week</h2><div id="weeks"></div>
+</section>
+<p class="note">"Saved" = the day I sent it to myself. "Posted" = when the original LinkedIn post went up (read from the post ID). LinkedIn links open best in the LinkedIn app or a signed-in browser.</p>
+</div>
+<script>
+const CATS={"ai-drug":"AI drug discovery & protein design","singlecell":"Single-cell, spatial & multi-omics","cytometry":"Flow & mass cytometry","imaging":"Imaging, Cell Painting & pathology","agents":"AI agents & LLMs","ml":"ML methods & statistics","tools":"R, Shiny, data viz & dev tools","industry":"Industry & events","general":"General research"};
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=d=>d?new Date(d+'T12:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}):'—';
+let items=[],active=null;
+function card(i){return `<div class="item" style="--c:var(--c-${i.cat})"><a class="t" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+<div class="meta">${i.author?`<span>${esc(i.author)}</span>`:''}<span>Saved ${fmt(i.added)}</span><span>Posted ${fmt(i.posted)}</span><span class="tag">${CATS[i.cat]}</span></div></div>`}
+function render(){
+ const q=document.getElementById('q').value.toLowerCase(),v=document.getElementById('view').value;
+ let f=items.filter(i=>(!active||i.cat===active)&&(!q||(i.title+' '+i.author).toLowerCase().includes(q)));
+ const o=document.getElementById('out');
+ if(!f.length){o.innerHTML='<p class="empty">Nothing matches.</p>';return}
+ if(v==='cat'){o.innerHTML=Object.keys(CATS).map(c=>{const g=f.filter(i=>i.cat===c).sort((a,b)=>b.added.localeCompare(a.added));return g.length?`<h2><i style="background:var(--c-${c})"></i>${CATS[c]} <small style="font-weight:300;color:var(--mut)">(${g.length})</small></h2><div class="list">${g.map(card).join('')}</div>`:''}).join('')}
+ else{const k=v;f.sort((a,b)=>(b[k]||'').localeCompare(a[k]||''));o.innerHTML=`<div class="list">${f.map(card).join('')}</div>`}
+}
+function chips(){const n={};items.forEach(i=>n[i.cat]=(n[i.cat]||0)+1);
+ document.getElementById('chips').innerHTML=`<button class="chip ${active?'':'on'}" data-c="">All <small>${items.length}</small></button>`+Object.keys(CATS).filter(c=>n[c]).map(c=>`<button class="chip ${active===c?'on':''}" data-c="${c}"><i style="background:var(--c-${c})"></i>${CATS[c]} <small>${n[c]}</small></button>`).join('')}
+document.getElementById('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;active=b.dataset.c||null;chips();render()};
+document.getElementById('q').oninput=render;document.getElementById('view').onchange=render;
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+ document.getElementById('lib').hidden=b.dataset.tab!=='lib';document.getElementById('pulse').hidden=b.dataset.tab!=='pulse';history.replaceState(null,'','#'+b.dataset.tab)};
+if(location.hash==='#pulse')document.querySelector('[data-tab=pulse]').click();
+fetch('feed.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{items=d;chips();render()});
+fetch('pulse.json',{cache:'no-cache'}).then(r=>r.json()).then(p=>{
+ const L={up:'Up',down:'Down',mixed:'Mixed',watch:'Watch'};
+ document.getElementById('psrc').textContent=`Synthesized from ${p.source}. Updated ${fmt(p.updated)}.`;
+ document.getElementById('themes').innerHTML=p.themes.map(t=>`<div class="theme"><b>${esc(t.t)}</b><p>${esc(t.d)}</p></div>`).join('');
+ document.getElementById('cos').innerHTML=p.companies.map(c=>`<div class="co"><h3>${esc(c.co)}<span class="pill ${c.trend}">${L[c.trend]}</span></h3><ul>${c.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+ document.getElementById('weeks').innerHTML=p.weeks.map(w=>`<div class="wk"><div class="d">Week ending ${fmt(w.date)}</div><b>${esc(w.title)}</b><ul>${w.points.map(([t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul></div>`).join('');
+});
+</script>
+</body>
+</html>
