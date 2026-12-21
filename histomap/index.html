@@ -79,6 +79,7 @@
 .hm-pop h3{margin:.1rem 2rem .1rem 0;font-size:1.2rem}.hm-pop .d{color:var(--t2);font-size:.85rem;margin:0 0 .5rem}.hm-pop p{margin:.3rem 0;line-height:1.45}
 .hm-pop .x{position:absolute;top:.5rem;right:.6rem;border:0;background:none;font-size:1.5rem;cursor:pointer;color:#555}
 .hm-pop .go{display:inline-block;margin-top:.6rem;padding:.5rem 1rem;border-radius:999px;background:#222;color:#fff;text-decoration:none;font-weight:600}
+.ev{cursor:pointer}
 .hm-ency h2{margin-top:2rem}.hm-ency h3{margin:1.4rem 0 .3rem}.hm-ency article{scroll-margin-top:8rem;padding:.2rem 0 .6rem;border-bottom:1px solid var(--grid)}
 .hm-ency article:target{background:#fff8e1}.hm-ency .d{color:var(--t2);font-size:.85rem}.hm-ency .back{font-size:.85rem}
 .hm details{margin:1.5rem 0}.hm table{border-collapse:collapse;font-size:.8rem;width:100%;display:block;overflow-x:auto}
@@ -110,13 +111,13 @@ const NS='http://www.w3.org/2000/svg',el=(t,a)=>{const e=document.createElementN
 const pw=W-PL-4;
 // grid
 for(let y=-2000;y<=2000;y+=100){const g=y%500===0||y>=1600;svg.appendChild(el('line',{x1:PL,x2:W,y1:ys(y),y2:ys(y),stroke:'#e6e6e6','stroke-width':g?1:.5}));if(g){const t=el('text',{x:PL-6,y:ys(y)+4,'text-anchor':'end',class:'yr'});t.textContent=y<0?(-y)+' BC':y===0?'AD 1':'AD '+y;svg.appendChild(t)}}
-EV.forEach(([y])=>svg.appendChild(el("circle",{cx:PL-3,cy:ys(y),r:4,fill:"#111",class:"ev"})));
+EV.forEach(([y],i)=>{const c=el("circle",{cx:PL-3,cy:ys(y),r:4,fill:"#111",class:"ev","data-i":i});svg.appendChild(c)});
 // streams
 const samp=[];for(let y=Y0;y<=Y1;y+=5)samp.push([y,at(y)]);
 R.forEach((r,j)=>{let L1='',L2='';samp.forEach(([y,v])=>{let x0=PL;for(let k=0;k<j;k++)x0+=v[k]*pw;L1+=(L1?'L':'M')+x0.toFixed(1)+','+ys(y).toFixed(1);L2=`L${(x0+v[j]*pw).toFixed(1)},${ys(y).toFixed(1)}`+L2});svg.appendChild(el('path',{d:L1+L2.replace(/^L/,'L')+'Z',fill:r[1],stroke:'#fff','stroke-width':2,'stroke-linejoin':'round'}))});
 // labels
 const lab=[];L.forEach(([j,y,n])=>{const v=at(y);let x0=PL;for(let k=0;k<j;k++)x0+=v[k]*pw;const w=v[j]*pw;const t=el('text',{x:x0+w/2,y:ys(y)+4,'text-anchor':'middle',class:'lbl'});t.textContent=n;svg.appendChild(t);lab.push([t,w])});
-function fit(){const sc=svg.getBoundingClientRect().width/W;svg.querySelectorAll('.ev').forEach(c=>c.setAttribute('r',4/sc));svg.querySelectorAll('.yr').forEach(t=>t.style.fontSize=(9/sc)+'px');lab.forEach(([t,w])=>{t.style.fontSize=(12/sc)+'px';const tw=t.getComputedTextLength();t.style.display=tw>w-4?'none':''})}
+function fit(){const sc=svg.getBoundingClientRect().width/W;svg.querySelectorAll('.ev').forEach(c=>c.setAttribute('r',Math.max(4,7/sc)));svg.querySelectorAll('.yr').forEach(t=>t.style.fontSize=(9/sc)+'px');lab.forEach(([t,w])=>{t.style.fontSize=(12/sc)+'px';const tw=t.getComputedTextLength();t.style.display=tw>w-4?'none':''})}
 // hover
 const line=el('line',{x1:PL,x2:W,stroke:'#111','stroke-width':1.5,visibility:'hidden'});svg.appendChild(line);
 const tip=document.getElementById('tip'),wrap=document.getElementById('wrap');
@@ -127,10 +128,13 @@ svg.addEventListener('pointermove',show);svg.addEventListener('pointerleave',()=
 document.getElementById('lg').innerHTML=R.map(r=>`<span><i style="background:${r[1]}"></i>${r[0]}</span>`).join('');
 document.getElementById('tbl').innerHTML='<table><tr><th>Year</th>'+R.map(r=>'<th>'+r[0]+'</th>').join('')+'</tr>'+K.map(k=>{const v=at(k[0]);return '<tr><td>'+(k[0]<0?(-k[0])+' BC':'AD '+Math.max(1,k[0]))+'</td>'+v.map(x=>'<td>'+Math.round(x*100)+'%</td>').join('')+'</tr>'}).join('')+'</table>';
 
-const N=window.HM_NOTES||{},RG=window.HM_REGIONS||{},slug=n=>'e-'+n.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const N=window.HM_NOTES||{},EN=window.HM_EVENTS||{},yl=y=>y<0?(-y)+' BC':'AD '+Math.max(1,y),RG=window.HM_REGIONS||{},slug=n=>'e-'+n.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const pop=document.getElementById('pop'),popc=document.getElementById('popc');
 function openPop(name,j,y){const n=N[name];const v=at(y);pop.style.borderTopColor=R[j][1];
  popc.innerHTML=`<h3>${name}</h3><p class="d">${n?n[0]:''} · ${R[j][0]} · about ${Math.round(v[j]*100)}% of world power in ${y<0?(-y)+' BC':'AD '+Math.max(1,y)}</p><p>${n?n[1]:RG[R[j][0]]||''}</p><a class="go" href="#${slug(name)}">Read more &darr;</a>`;
+ pop.style.display='block';tip.style.display='none';}
+function openEv(i){const [y,t]=EV[i],n=EN[String(y)];pop.style.borderTopColor='#111';
+ popc.innerHTML=`<h3>${t}</h3><p class="d">Turning point · ${yl(y)}</p><p>${n?n[1]:''}</p><a class="go" href="#ev-${i}">Read more &darr;</a>`;
  pop.style.display='block';tip.style.display='none';}
 function closePop(){pop.style.display='none'}
 document.getElementById('popx').onclick=closePop;
@@ -139,11 +143,13 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop()});
 function regionAt(x,y){const v=at(y);let x0=PL;for(let j=0;j<R.length;j++){x0+=v[j]*pw;if(x<x0)return j}return R.length-1}
 function nearest(j,y){let best=null,bd=1e9;L.forEach(([k,ly,n])=>{if(k===j&&Math.abs(ly-y)<bd){bd=Math.abs(ly-y);best=[n,ly]}});return best}
 lab.forEach(([t],i)=>{t.addEventListener('click',e=>{e.stopPropagation();const [j,y,n]=L[i];openPop(n,j,y)})});
-svg.addEventListener('click',e=>{if(e.target.classList.contains('lbl'))return;const b=svg.getBoundingClientRect(),sc=b.width/W,x=(e.clientX-b.left)/sc,cy=(e.clientY-b.top)/sc;if(x<PL)return;const y=Math.round(yinv(cy));const j=regionAt(x,y);const nb=nearest(j,y);if(nb)openPop(nb[0],j,y)});
+svg.addEventListener('click',e=>{if(e.target.classList.contains('lbl'))return;if(e.target.classList.contains('ev')){openEv(+e.target.dataset.i);return}const b=svg.getBoundingClientRect(),sc=b.width/W,x=(e.clientX-b.left)/sc,cy=(e.clientY-b.top)/sc;if(x<PL)return;const y=Math.round(yinv(cy));const j=regionAt(x,y);const nb=nearest(j,y);if(nb)openPop(nb[0],j,y)});
 // encyclopedia
 const seen=new Set();let H2='<h2>The empires, in more detail</h2><p class="d">Tap any name or area on the map to jump here.</p>';
 R.forEach((r,j)=>{H2+=`<h3 style="border-left:6px solid ${r[1]};padding-left:.5rem">${r[0]}</h3><p>${RG[r[0]]||''}</p>`;
  L.filter(([k])=>k===j).sort((a,b)=>a[1]-b[1]).forEach(([k,y,n])=>{if(seen.has(n))return;seen.add(n);const d=N[n];if(!d)return;H2+=`<article id="${slug(n)}"><strong>${n}</strong> <span class="d">${d[0]}</span><p>${d[1]} ${d[2]}</p><a class="back" href="#wrap">&uarr; Back to the map</a></article>`})});
+H2+='<h2 id="turning">Turning points</h2><p class="d">The black dots on the left edge of the map. Tap one to see it here.</p>';
+EV.forEach(([y,t],i)=>{const n=EN[String(y)];H2+=`<article id="ev-${i}"><strong>${t}</strong> <span class="d">${yl(y)}</span><p>${n?n[1]+' '+n[2]:''}</p><a class="back" href="#wrap">&uarr; Back to the map</a></article>`});
 document.getElementById('ency').innerHTML=H2;
 fit();addEventListener('resize',fit);
 })();
