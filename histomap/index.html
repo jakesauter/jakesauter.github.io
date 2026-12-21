@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Jake Sauter">
+    <meta name="description" content="Jake Sauter&#39;s personal website">
+    <meta name="keywords" content="Data Science, Machine Learning, Deep Learning">
+
+    <meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="A Map of World History"/>
+<meta name="twitter:description" content=""/>
+
+    <meta property="og:title" content="A Map of World History" />
+<meta property="og:description" content="4,000 years of world history as rivers of power, inspired by the 1931 Histomap." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://jakesauter.github.io/images/og-histomap.jpg" />
+<meta property="og:image:alt" content="A Map of World History" />
+<meta property="og:url" content="https://jakesauter.github.io/histomap/" /><meta property="article:section" content="" />
+
+
+
+
+
+    
+      <base href="/histomap/">
+    
+    <title>
+  A Map of World History · Jake Sauter
+</title>
+
+    
+      <link rel="canonical" href="/histomap/">
+    
+
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha256-l85OmPOjvil/SOvVt3HnSSjzF1TUMyT9eV0c2BzEGzU=" crossorigin="anonymous" />
+
+    
+      
+      
+      <link rel="stylesheet" href="/css/coder.min.28d751104f30c16da1aa1bb04015cbe662cacfe0d1b01af4f2240ad58580069c.css" integrity="sha256-KNdREE8wwW2hqhuwQBXL5mLKz&#43;DRsBr08iQK1YWABpw=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="/css/site-2026.css" />
+    
+
+    
+
+    
+
+    
+
+    
+    
+    <link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+    <meta name="generator" content="Hugo 0.88.1" />
+  </head>
+
+  <body class=" ">
+    <main class="wrapper">
+<style>
+.hm{padding:0 1rem;--s:#fff;--t1:#1f1f1f;--t2:#666;--grid:#e6e6e6;max-width:900px;margin:0 auto;color:var(--t1)}
+.hm h1{margin-bottom:.2rem}.hm .sub{color:var(--t2);margin:.2rem 0 1rem}
+.hm-legend{position:sticky;top:0;z-index:5;background:var(--s);display:flex;flex-wrap:wrap;gap:.3rem .9rem;padding:.6rem 0;border-bottom:1px solid var(--grid);font-size:.85rem}
+.hm-legend span{display:inline-flex;align-items:center;gap:.35rem}.hm-legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.hm-wrap{position:relative;margin-top:.5rem}
+.hm svg{display:block;width:100%;height:auto;font-family:inherit}
+.hm .lbl{font-size:12px;fill:#111;paint-order:stroke;stroke:rgba(255,255,255,.75);stroke-width:3px;font-weight:600;pointer-events:none}
+.hm .yr{font-size:11px;fill:var(--t2)}
+.hm-tip{position:absolute;pointer-events:none;background:#fff;border:1px solid #ddd;border-radius:8px;padding:.5rem .7rem;font-size:.8rem;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none;min-width:170px;z-index:4}
+.hm-tip b{display:block;margin-bottom:.25rem}.hm-tip div{display:flex;justify-content:space-between;gap:.8rem}
+.hm-tip i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-right:.35rem}
+.hm details{margin:1.5rem 0}.hm table{border-collapse:collapse;font-size:.8rem;width:100%;display:block;overflow-x:auto}
+.hm th,.hm td{padding:.25rem .45rem;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}.hm th:first-child,.hm td:first-child{text-align:left}
+.hm .note{color:var(--t2);font-size:.85rem}
+</style>
+<div class="hm">
+  <h1>A Map of World History</h1>
+  <p class="sub">4,000 years of who held the most power, drawn as rivers. The wider a region's stream, the bigger its share of the world's power at that time. Scroll down through time; tap or hover anywhere to see the numbers.</p>
+  <div class="hm-legend" id="lg"></div>
+  <div class="hm-wrap" id="wrap"><svg id="svg" role="img" aria-label="Stream chart of relative power of world regions from 2000 BC to 2025"></svg><div class="hm-tip" id="tip"></div></div>
+  <details><summary>Show as a table</summary><div id="tbl"></div></details>
+  <p class="note">Inspired by John Sparks's 1931 <em>Histomap</em>. Widths are Jake's rough estimates blending population, wealth and military reach, so read them as a story, not as data. Sources: general histories and Angus Maddison's long-run population and GDP estimates.</p>
+</div>
+<script>
+(function(){
+const R=[["Americas","#ec4647"],["Europe","#257de0"],["Africa","#f2a600"],["Middle East","#6a4ce2"],["Steppe nomads","#f47230"],["India","#00b894"],["China","#008a17"],["Japan · Korea · SE Asia","#ee7fac"]];
+const K=[[-2000,2,4,30,34,6,14,8,2],[-1500,2,8,32,28,8,8,12,2],[-1000,3,8,18,34,10,10,15,2],[-500,3,14,8,40,8,12,13,2],[-200,3,30,6,16,8,15,20,2],[1,3,34,5,12,6,12,26,2],[300,4,28,6,16,8,14,20,4],[500,5,14,6,18,10,14,26,7],[700,5,12,5,32,7,10,25,4],[900,5,15,6,28,6,10,24,6],[1100,5,18,6,22,8,10,25,6],[1250,4,14,6,12,32,8,18,6],[1400,6,16,8,16,8,10,28,8],[1550,4,24,5,22,4,16,20,5],[1700,6,30,4,14,3,15,22,6],[1800,8,40,3,8,2,8,25,6],[1900,16,56,2,4,1,3,8,10],[1950,34,30,3,4,1,6,10,12],[2000,34,28,4,6,1,6,12,9],[2025,30,22,5,7,1,10,18,7]];
+const L=[[2,-1900,"Middle Kingdom Egypt"],[2,-1400,"New Kingdom Egypt"],[2,-700,"Kush"],[2,300,"Aksum"],[2,1350,"Mali"],[3,-1900,"Babylon"],[3,-1300,"Hittites"],[3,-800,"Assyria"],[3,-450,"Persian Empire"],[3,100,"Parthia"],[3,450,"Sasanian Persia"],[3,720,"Umayyad Caliphate"],[3,900,"Abbasid Caliphate"],[3,1080,"Seljuks"],[3,1430,"Timurids"],[3,1600,"Ottoman Empire"],[1,-1300,"Mycenae"],[1,-450,"Greek city-states"],[1,-150,"Roman Republic"],[1,100,"Roman Empire"],[1,560,"Byzantium · Franks"],[1,850,"Carolingians"],[1,1150,"Holy Roman Empire"],[1,1550,"Spain · Habsburgs"],[1,1720,"France · Britain"],[1,1870,"British Empire"],[1,1960,"USSR · Europe"],[1,2015,"EU · Russia"],[4,-1100,"Indo-Iranian nomads"],[4,-200,"Xiongnu"],[4,420,"Huns"],[4,1250,"Mongol Empire"],[5,-1950,"Indus Valley"],[5,-1000,"Vedic kingdoms"],[5,-250,"Maurya"],[5,400,"Gupta"],[5,1050,"Cholas"],[5,1620,"Mughal Empire"],[5,2015,"India"],[6,-1450,"Shang"],[6,-800,"Zhou"],[6,-150,"Han"],[6,560,"Sui"],[6,750,"Tang"],[6,1100,"Song"],[6,1280,"Yuan"],[6,1450,"Ming"],[6,1750,"Qing"],[6,2010,"China"],[7,800,"Silla · Nara Japan"],[7,1200,"Khmer"],[7,1620,"Tokugawa Japan"],[7,1915,"Empire of Japan"],[0,-900,"Olmec"],[0,500,"Maya"],[0,1450,"Aztec · Inca"],[0,1720,"Colonial Americas"],[0,1880,"United States"],[0,1980,"United States"]];
+const Y0=-2000,Y1=2025,W=900,PL=110,PH=11,H=W*4.6;   // ~4.4 px per decade
+const wt=y=>y<1500?1:y<1800?2.2:3.5;const CUM=[];let acc=0;for(let y=Y0;y<=Y1;y++){CUM.push(acc);acc+=wt(y)}const ys=y=>8+CUM[Math.round(Math.max(Y0,Math.min(Y1,y)))-Y0]/acc*(H-16);const yinv=py=>{const t=(py-8)/(H-16)*acc;let lo=0,hi=CUM.length-1;while(lo<hi){const m=(lo+hi)>>1;CUM[m]<t?lo=m+1:hi=m}return Y0+lo};
+function at(y){let i=0;while(i<K.length-2&&K[i+1][0]<=y)i++;const a=K[i],b=K[i+1],f=Math.min(1,Math.max(0,(y-a[0])/(b[0]-a[0]))),g=(1-Math.cos(Math.PI*f))/2;const v=a.slice(1).map((x,j)=>x+(b[j+1]-x)*g);const s=v.reduce((p,c)=>p+c,0);return v.map(x=>x/s);}
+const svg=document.getElementById('svg');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+const NS='http://www.w3.org/2000/svg',el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const pw=W-PL-4;
+// grid
+for(let y=-2000;y<=2000;y+=100){const g=y%500===0||y>=1600;svg.appendChild(el('line',{x1:PL,x2:W,y1:ys(y),y2:ys(y),stroke:'#e6e6e6','stroke-width':g?1:.5}));if(g){const t=el('text',{x:PL-6,y:ys(y)+4,'text-anchor':'end',class:'yr'});t.textContent=y<0?(-y)+' BC':y===0?'AD 1':'AD '+y;svg.appendChild(t)}}
+// streams
+const samp=[];for(let y=Y0;y<=Y1;y+=5)samp.push([y,at(y)]);
+R.forEach((r,j)=>{let L1='',L2='';samp.forEach(([y,v])=>{let x0=PL;for(let k=0;k<j;k++)x0+=v[k]*pw;L1+=(L1?'L':'M')+x0.toFixed(1)+','+ys(y).toFixed(1);L2=`L${(x0+v[j]*pw).toFixed(1)},${ys(y).toFixed(1)}`+L2});svg.appendChild(el('path',{d:L1+L2.replace(/^L/,'L')+'Z',fill:r[1],stroke:'#fff','stroke-width':2,'stroke-linejoin':'round'}))});
+// labels
+const lab=[];L.forEach(([j,y,n])=>{const v=at(y);let x0=PL;for(let k=0;k<j;k++)x0+=v[k]*pw;const w=v[j]*pw;const t=el('text',{x:x0+w/2,y:ys(y)+4,'text-anchor':'middle',class:'lbl'});t.textContent=n;svg.appendChild(t);lab.push([t,w])});
+function fit(){const sc=svg.getBoundingClientRect().width/W;svg.querySelectorAll('.yr').forEach(t=>t.style.fontSize=(9/sc)+'px');lab.forEach(([t,w])=>{t.style.fontSize=(12/sc)+'px';const tw=t.getComputedTextLength();t.style.display=tw>w-4?'none':''})}
+// hover
+const line=el('line',{x1:PL,x2:W,stroke:'#111','stroke-width':1.5,visibility:'hidden'});svg.appendChild(line);
+const tip=document.getElementById('tip'),wrap=document.getElementById('wrap');
+function show(e){const b=svg.getBoundingClientRect(),sc=b.width/W,cy=(e.clientY-b.top)/sc;let y=Math.round(yinv(cy)/10)*10;y=Math.max(Y0,Math.min(Y1,y));const v=at(y);line.setAttribute('y1',ys(y));line.setAttribute('y2',ys(y));line.setAttribute('visibility','visible');
+ tip.innerHTML='<b>'+(y<0?(-y)+' BC':'AD '+Math.max(1,y))+'</b>'+R.map((r,j)=>[r,v[j]]).sort((a,c)=>c[1]-a[1]).map(([r,p])=>`<div><span><i style="background:${r[1]}"></i>${r[0]}</span><span>${Math.round(p*100)}%</span></div>`).join('');
+ tip.style.display='block';const top=ys(y)*sc+12;tip.style.top=Math.min(top,b.height-tip.offsetHeight-4)+'px';const lx=(e.clientX-b.left);tip.style.left=(lx>b.width/2?Math.max(4,lx-tip.offsetWidth-14):Math.min(b.width-tip.offsetWidth-4,lx+14))+'px';}
+svg.addEventListener('pointermove',show);svg.addEventListener('pointerdown',show);svg.addEventListener('pointerleave',()=>{tip.style.display='none';line.setAttribute('visibility','hidden')});
+document.getElementById('lg').innerHTML=R.map(r=>`<span><i style="background:${r[1]}"></i>${r[0]}</span>`).join('');
+document.getElementById('tbl').innerHTML='<table><tr><th>Year</th>'+R.map(r=>'<th>'+r[0]+'</th>').join('')+'</tr>'+K.map(k=>{const v=at(k[0]);return '<tr><td>'+(k[0]<0?(-k[0])+' BC':'AD '+Math.max(1,k[0]))+'</td>'+v.map(x=>'<td>'+Math.round(x*100)+'%</td>').join('')+'</tr>'}).join('')+'</table>';
+fit();addEventListener('resize',fit);
+})();
+</script>
+
+</main>
+
+    
+
+  </body>
+
+</html>
