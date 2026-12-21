@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Research Feed · Jake Sauter</title>
+<title>BioPharma Industry Pulse · Jake Sauter</title>
 <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1f2328;--mut:#5b6470;--line:#e4e7eb;--bg:#fafbfc;--card:#fff;--acc:#0b6e99;
@@ -55,11 +55,11 @@ h2 i{width:12px;height:12px;border-radius:3px;display:inline-block}
 <body>
 <div class="wrap">
 <header><a class="back" href="/">← jakesauter.github.io</a>
-<h1>Research Feed</h1>
-<p class="sub">Bioinformatics research and tools I've saved, plus a plain-language digest of what's happening across biopharma.</p></header>
-<div class="tabs"><button data-tab="lib" class="on">Saved posts</button><button data-tab="pulse">BioPharma Industry Pulse</button></div>
+<h1>BioPharma Industry Pulse</h1>
+<p class="sub">What's happening to biopharma's drugs, deals and trials, in plain language, plus the bioinformatics tools and research I'm following.</p></header>
+<div class="tabs"><button data-tab="pulse" class="on">Industry Pulse</button><button data-tab="lib">Bioinformatics Tools &amp; Research</button></div>
 
-<section id="lib">
+<section id="lib" hidden>
  <div class="bar">
   <input id="q" type="search" placeholder="Search title or author…">
   <select id="view"><option value="cat">Group by category</option><option value="added">Newest saved first</option><option value="posted">Newest posted first</option></select>
@@ -68,8 +68,8 @@ h2 i{width:12px;height:12px;border-radius:3px;display:inline-block}
  <div id="out"></div>
 </section>
 
-<section id="pulse" hidden>
- <h2 style="margin-top:4px">BioPharma Industry Pulse: drugs, deals &amp; trial results</h2>
+<section id="pulse">
+ <h2 style="margin-top:4px">Industry Pulse: drugs, deals &amp; trial results</h2>
  <p class="sub" id="psrc"></p>
  <h2>Big themes</h2><div id="themes"></div>
  <h2>Company scorecard</h2><div class="grid" id="cos"></div>
@@ -98,7 +98,7 @@ document.getElementById('chips').onclick=e=>{const b=e.target.closest('.chip');i
 document.getElementById('q').oninput=render;document.getElementById('view').onchange=render;
 document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
  document.getElementById('lib').hidden=b.dataset.tab!=='lib';document.getElementById('pulse').hidden=b.dataset.tab!=='pulse';history.replaceState(null,'','#'+b.dataset.tab)};
-if(location.hash==='#pulse')document.querySelector('[data-tab=pulse]').click();
+if(location.hash==='#lib')document.querySelector('[data-tab=lib]').click();
 fetch('feed.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{items=d;chips();render()});
 fetch('pulse.json',{cache:'no-cache'}).then(r=>r.json()).then(p=>{
  const L={up:'Up',down:'Down',mixed:'Mixed',watch:'Watch'};
