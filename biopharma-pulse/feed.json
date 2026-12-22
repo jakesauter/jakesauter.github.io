@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/alfonso-saera-vila_population-aware-variant-calling-in-single-share-7541152420106637312-SLHf/",
+  "title": "scDeepVariant: calling genetic variants straight from single-cell RNA-seq",
+  "author": "Alfonso Saera Vila",
+  "cat": "singlecell",
+  "why": "A DeepVariant-based model, helped by population allele frequencies, finds germline variants in scRNA-seq/snRNA-seq reads (F1 up to ~0.90), so donor genotypes can come from the same single-cell data; code and weights are open (NAR Genomics and Bioinformatics).",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541182289742053377/",
+  "title": "Schmidt Center liver-cell perturbation ML challenge opens ($50K, Broad tests winners)",
+  "author": "Eric and Wendy Schmidt Center",
+  "cat": "imaging",
+  "why": "Teams predict how liver cells respond to genetic perturbations from microscopy images, generate images for unseen perturbations and nominate rescue genes; a hands-on image-based virtual-cell benchmark close to Cell Painting work.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/machadodj_datavisualization-opensource-python-share-7541156506449260544-tnme/",
+  "title": "phylopalettes: 107 colour-blind-tested plot palettes for R and Python",
+  "author": "Denis Jacob Machado",
+  "cat": "tools",
+  "why": "Two small open-source packages of frog-inspired colour palettes, each scored for how many colours stay distinct under colour blindness, with continuous scales for ggplot and matplotlib figures.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/aditya-deshpande-854353a2_thank-you-matija-snuderl-for-an-amazing-summation-share-7541144744752590848-VHPL/",
+  "title": "NYU COMPASS: one CSF liquid biopsy for brain-tumour mutations, methylation and ecDNA",
+  "author": "Matija Snuderl (shared by Aditya Deshpande)",
+  "cat": "general",
+  "why": "Bisulfite-free TAPS+ whole-genome sequencing of spinal-fluid cell-free DNA gives mutations, copy number, fusions, methylation class and extrachromosomal DNA from one assay (134 samples, 113 patients), a strong example of multi-layer genomics from one small sample.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/a-handful-of-ai-companies-decide-which-scientists-ugcPost-7541190681374003200-VV-p/",
+  "title": "Mistral launches Mistral Discovery: open-weight AI for science",
+  "author": "Mistral",
+  "cat": "agents",
+  "why": "A new open research team built on open-weight Mistral 5 Flash/Nano, pitched as strong at science and cheap enough to run on a laptop, which matters for running science agents locally on private data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
   "posted": "2026-12-21",
   "url": "https://www.linkedin.com/posts/michael-david-langer_i-am-an-incredibly-proud-brother-and-seed-share-7540786422044299264-qgVD/",
   "title": "Amgen and Soufflé Therapeutics sign siRNA delivery deal worth up to $7.1 billion",
