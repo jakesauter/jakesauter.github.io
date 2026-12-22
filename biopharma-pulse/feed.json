@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-21",
+  "posted": "2026-12-01",
+  "url": "https://www.linkedin.com/posts/seantbresnahan_im-tired-of-the-ai-evangelism-around-this-share-7533631995587780608-QhQe",
+  "title": "DESeq2 shrinkage issue: which RNA-seq results it can affect, and the opt-in fix",
+  "author": "Sean Bresnahan",
+  "cat": "ml",
+  "why": "With 7+ replicates, apeglm or normal shrinkage can distort or flip the fold change of outlier genes; check counts and unshrunken estimates before backing a target.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/gabriele-scalia_excited-to-share-new-work-from-our-team-share-7539536216052908032-4Bj_",
+  "title": "BRIDGE: multimodal LLM trained on CRISPR, imaging and drug-screen experiments (Genentech)",
+  "author": "Gabriele Scalia",
+  "cat": "ai-drug",
+  "why": "Predicts results of experiments not yet run; the authors report it beats untuned frontier LLMs and transfers between chemical and genetic perturbations. Paper and models are linked.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-15",
+  "url": "https://www.linkedin.com/posts/glennislogsdon_im-excited-to-announce-the-release-of-a-share-7538636728161595392-Bt-7",
+  "title": "T2T-HAP1: near-complete genome of the HAP1 screening cell line, with matched CRISPR guides",
+  "author": "Glennis Logsdon",
+  "cat": "general",
+  "why": "HAP1 is widely used for genetic screens; a cell-line-specific genome, annotations and guide libraries should make guide design and read mapping more precise.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/josephine-yates_aiforbiology-spatialbiology-foundationmodels-share-7538990946101772290-vARj",
+  "title": "SCOUT: consortium building \"virtual tissue\" models from histology, spatial and perturbation data (Broad)",
+  "author": "Josephine Yates",
+  "cat": "singlecell",
+  "why": "Aims for a causal foundation model that predicts how tissues respond to treatment; an announcement, not a released model yet.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/hongkui-zeng-1a14329_studybrain-share-7539018495892635648-B6gB",
+  "title": "BRAIN Initiative: open mouse brain maps of wiring, neuron shape and cell types (Nature)",
+  "author": "Hongkui Zeng",
+  "cat": "singlecell",
+  "why": "A coordinated set of papers on common atlases, with about ten times more reconstructed single neurons, all openly available for reuse.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
   "posted": "2026-12-11",
   "url": "https://www.linkedin.com/posts/renedreos_singlecell-functionalgenomics-perturbseq-share-7537133036950384641-aHTG",
   "title": "RNA fingerprinting: match cells to the perturbation that best explains them (Cell)",
