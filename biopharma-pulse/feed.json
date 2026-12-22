@@ -1,5 +1,45 @@
 [
  {
+  "added": "2026-12-22",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/michael-david-langer_i-am-an-incredibly-proud-brother-and-seed-share-7540786422044299264-qgVD/",
+  "title": "Amgen and Soufflé Therapeutics sign siRNA delivery deal worth up to $7.1 billion",
+  "author": "Michael Langer",
+  "cat": "industry",
+  "why": "Amgen pays $500M upfront for Soufflé's technology that carries gene-silencing siRNA into chosen cells beyond the liver, a sign of how much targeted delivery is now worth at the discovery stage (posted by a Soufflé investor).",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/scikit-learn-110-is-out-a-big-shoutout-share-7539318744905355264-QyW_/",
+  "title": "scikit-learn 1.10: random forests take categories directly, faster boosting and nearest neighbors",
+  "author": "scikit-learn",
+  "cat": "ml",
+  "why": "No encoding step for categorical columns and up to 15x faster gradient boosting on many-core machines; check old scripts, because LogisticRegression's C setting is now deprecated in favor of alpha.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/mickaelcanouil_quarto-quartopub-opensource-share-7540733089858232320-YydC/",
+  "title": "The Quarto ecosystem in December 2026: 413 extensions, and Quarto 2 is close",
+  "author": "Mickaël Canouil",
+  "cat": "tools",
+  "why": "A map of the editors, extensions and AI-agent skills around Quarto; Quarto 2 may arrive as soon as January 2027 and is reported to be about 50 times faster, which would speed up analysis reports.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/arthurliberzon_peerreview-aiml-share-7539484155097554944-XzhA/",
+  "title": "AI screen of 1M+ open-access papers flags data that looks like random number generator output",
+  "author": "Arthur Liberzon",
+  "cat": "general",
+  "why": "The authors report hundreds of papers whose values appear to come from a random number generator instead of experiments, a useful warning before reusing public supplementary data.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-21",
   "posted": "2026-12-21",
   "url": "https://www.linkedin.com/posts/michael-greicius-108358257_another-compelling-reminder-that-removal-share-7540927841685737472-M_-G/",
