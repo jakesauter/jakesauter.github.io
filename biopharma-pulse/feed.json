@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-21",
+  "posted": "2026-12-11",
+  "url": "https://www.linkedin.com/posts/renedreos_singlecell-functionalgenomics-perturbseq-share-7537133036950384641-aHTG",
+  "title": "RNA fingerprinting: match cells to the perturbation that best explains them (Cell)",
+  "author": "Rene Dreos",
+  "cat": "singlecell",
+  "why": "Uses Perturb-seq screens as a lookup dictionary, at single-cell resolution, to read a drug's mechanism and off-target effects from expression data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/large-scale-quantitative-assessment-of-tissue-share-7539714566528827392-dYga",
+  "title": "Best FFPE staining conditions for multiplexed imaging, tested across 8 labs (Nature Methods)",
+  "author": "Broad Institute",
+  "cat": "imaging",
+  "why": "Of 24 combinations on 11 tissue types and 5 platforms, Tris-EDTA retrieval plus overnight staining at 4 °C did best; a practical default for spatial proteomics.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-15",
+  "url": "https://www.linkedin.com/posts/srijitseal_18-industry-and-non-profit-organizations-share-7538613159297908737-HVr9",
+  "title": "JUMP Cell Painting: 115,796 compounds, 1.53 billion single-cell profiles, updated preprint",
+  "author": "Srijit Seal",
+  "cat": "imaging",
+  "why": "Free reference dataset for image-based profiling; over 15% of compounds show a significant effect, and compounds sharing a target often look alike.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/suk-h-980979163_proximitylabeling-proteindesign-molecularglue-share-7539044186797551617-Y-J8",
+  "title": "FlexID: computationally designed enzyme that tags proteins by direct contact (Nature)",
+  "author": "Suk H.",
+  "cat": "ai-drug",
+  "why": "Protein language models guided the design; it labels in 5 minutes without using biotin, and a flow cytometry readout can screen glue degraders without mass spec.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-08",
+  "url": "https://www.linkedin.com/posts/zhavoronkov_amazing-progress-at-lilly-share-7536266546361327616-jwTj",
+  "title": "Lilly: AI antibody design cuts time to confirmed binders from six months to three",
+  "author": "Alex Zhavoronkov (sharing Deployed)",
+  "cat": "ai-drug",
+  "why": "Lilly reports about 5% of tested designs bind on average (30% for its best targets) from roughly 100 made per target; a useful industry benchmark.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
   "posted": "2026-12-08",
   "url": "https://www.linkedin.com/posts/thehumanborch_amazing-resource-share-7536119496227520512-fXkD",
   "title": "Healthy blood immune atlas: 12.3M PBMCs from 2,609 people (Immunity)",
