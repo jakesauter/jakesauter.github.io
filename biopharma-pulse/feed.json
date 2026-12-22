@@ -1,6 +1,46 @@
 [
  {
   "added": "2026-12-21",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/michael-greicius-108358257_another-compelling-reminder-that-removal-share-7540927841685737472-M_-G/",
+  "title": "Acumen's anti-amyloid antibody sabirnetug fails phase 2 despite clearing plaques",
+  "author": "Michael Greicius",
+  "cat": "industry",
+  "why": "Plaque removal matched lecanemab and donanemab but patients did not benefit, a strong signal that amyloid clearance alone is the wrong target in Alzheimer's.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/robertaboukhalil_we-just-expanded-biowasm-to-support-running-share-7539032801803935744-uG-I/",
+  "title": "biowasm: ~100 bioinformatics tools (samtools, salmon, seqkit) run in the browser",
+  "author": "Robert Aboukhalil",
+  "cat": "tools",
+  "why": "The original tools compiled to WebAssembly, so a Shiny or React app can run real analyses client-side with no server or install.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-13",
+  "url": "https://www.linkedin.com/posts/jacob-marcus-ambat-8461311a_bioinformatics-genomics-ngs-share-7537946842341412865-JdN4/",
+  "title": "FIBRA+: FASTQ compressor you can search without decompressing (Bioinformatics)",
+  "author": "Jacob Marcus Ambat",
+  "cat": "tools",
+  "why": "Files shrink to ~17% and exact sequence lookups run straight on the compressed data, faster than zgrep, which saves storage and time on big sequencing runs.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-09",
+  "url": "https://www.linkedin.com/posts/peter-cimermancic-57791a11_more-than-44000-proteomics-datasets-are-share-7536495280809172992-z1VU/",
+  "title": "AI agents plus human curators clean up metadata for 44,000 public proteomics datasets",
+  "author": "Peter Cimermancic",
+  "cat": "agents",
+  "why": "Messy study metadata is what blocks reuse of public omics data; agent-pulled, human-checked annotation is a practical pattern for building multi-omics training sets.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
   "posted": "2026-12-01",
   "url": "https://www.linkedin.com/posts/seantbresnahan_im-tired-of-the-ai-evangelism-around-this-share-7533631995587780608-QhQe",
   "title": "DESeq2 shrinkage issue: which RNA-seq results it can affect, and the opt-in fix",
