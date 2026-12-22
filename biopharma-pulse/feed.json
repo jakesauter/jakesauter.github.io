@@ -1,5 +1,55 @@
 [
  {
+  "added": "2026-12-21",
+  "posted": "2026-12-08",
+  "url": "https://www.linkedin.com/posts/thehumanborch_amazing-resource-share-7536119496227520512-fXkD",
+  "title": "Healthy blood immune atlas: 12.3M PBMCs from 2,609 people (Immunity)",
+  "author": "Nick Borcherding (sharing Maxim Artyomov)",
+  "cat": "singlecell",
+  "why": "Eight merged cohorts with annotations and matrices to download, plus age, sex and ancestry effects; a ready reference for annotating PBMC single-cell data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/moritz-onken_working-across-biomolecular-models-is-still-ugcPost-7540892672727851008-beLb",
+  "title": "µfold: one open-source JAX library and command line for 16 biomolecular models",
+  "author": "Moritz Onken",
+  "cat": "ai-drug",
+  "why": "Prototype on Apple silicon, then run the same code at scale on a GPU; saves setting up each protein model separately.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/francesca-grisoni-8a5a47100_drugdiscovery-moleculardynamics-machinelearning-share-7540782376491143168-4Kht",
+  "title": "STRIPES: molecular dynamics written as text to design new drug molecules",
+  "author": "Francesca Grisoni",
+  "cat": "ai-drug",
+  "why": "Six of 8 synthesized designs inhibited the kinase PIM1, five of them below 150 nM; lab-tested evidence for generative design that uses protein motion.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/ulf-schmitz_naturemethods-longreadsequencing-rnasequencing-share-7539463316574842881-P93E",
+  "title": "LongBench: long-read RNA-seq compared across Nanopore, PacBio and Illumina (Nature Methods commentary)",
+  "author": "Ulf Schmitz",
+  "cat": "singlecell",
+  "why": "Covers bulk, single-cell and single-nucleus data and asks how reproducible the biology is; useful when choosing a platform for isoform work.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-21",
+  "posted": "2026-12-19",
+  "url": "https://www.linkedin.com/posts/abraham-jon-moller-258a8928_biorender-share-7539947080488873984-DL-e",
+  "title": "BioSketcher: free, open-source BioRender alternative",
+  "author": "Abraham Moller (sharing Stephen Turner)",
+  "cat": "tools",
+  "why": "Scientific figure editor with 5,000+ icons that runs in the browser with no account, and your data stays on your machine.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-20",
   "posted": "2026-12-08",
   "url": "https://www.linkedin.com/posts/yuyangwang-1995_introducing-simplefold2-from-apple-mlr-share-7535898869235093505-Qd5U",
