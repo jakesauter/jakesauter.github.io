@@ -84,6 +84,8 @@
 .hm-ency .vid{margin:0 .8rem 0 0}
 .hm-ency h2{margin-top:2rem}.hm-ency h3{margin:1.4rem 0 .3rem}.hm-ency article{scroll-margin-top:8rem;padding:.2rem 0 .6rem;border-bottom:1px solid var(--grid)}
 .hm-ency article:target{background:#fff8e1}.hm-ency .d{color:var(--t2);font-size:.85rem}.hm-ency .back{font-size:.85rem}
+.hm-ency .more h4{margin:1.6rem 0 .2rem;font-size:1.25em}.hm-ency .more p,.hm-ency .more ul{margin:.2rem 0}.hm-ency .more ul{padding-left:2.4rem;margin-left:0}.hm-ency .more li{margin:.25rem 0}
+.hm-ency .see{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 .6rem}.hm-ency .see a{padding:.35rem .75rem;border:1px solid #ccc;border-radius:999px;font-size:.85rem;text-decoration:none}
 .hm details{margin:1.5rem 0}.hm table{border-collapse:collapse;font-size:.8rem;width:100%;display:block;overflow-x:auto}
 .hm th,.hm td{padding:.25rem .45rem;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}.hm th:first-child,.hm td:first-child{text-align:left}
 .hm .note{color:var(--t2);font-size:.85rem}
@@ -98,7 +100,7 @@
   <section class="hm-ency" id="ency"></section>
   <p class="note">Inspired by John Sparks's 1931 <em>Histomap</em>. Widths are Jake's rough estimates blending population, wealth and military reach, so read them as a story, not as data. Sources: general histories and Angus Maddison's long-run population and GDP estimates.</p>
 </div>
-<script src="/histomap/notes.js"></script>
+<script src="/histomap/notes.js?v=20261222"></script>
 <script>
 (function(){
 const R=[["Americas","#ec4647"],["Europe","#257de0"],["Africa","#f2a600"],["Middle East","#6a4ce2"],["Steppe nomads","#f47230"],["India","#00b894"],["China","#008a17"],["Japan · Korea · SE Asia","#ee7fac"]];
@@ -147,9 +149,13 @@ function nearest(j,y){let best=null,bd=1e9;L.forEach(([k,ly,n])=>{if(k===j&&Math
 lab.forEach(([t],i)=>{t.addEventListener('click',e=>{e.stopPropagation();const [j,y,n]=L[i];openPop(n,j,y)})});
 svg.addEventListener('click',e=>{if(e.target.classList.contains('lbl'))return;if(e.target.classList.contains('ev')){openEv(+e.target.dataset.i);return}const b=svg.getBoundingClientRect(),sc=b.width/W,x=(e.clientX-b.left)/sc,cy=(e.clientY-b.top)/sc;if(x<PL)return;const y=Math.round(yinv(cy));const j=regionAt(x,y);const nb=nearest(j,y);if(nb)openPop(nb[0],j,y)});
 // encyclopedia
+const M=window.HM_MORE||{};
+function more(n){const m=M[n];if(!m)return '';const sec=(h,t)=>t?`<h4>${h}</h4><p>${t}</p>`:'';
+ const see=(m.see||[]).map(s=>{if(typeof s==='number'){const i=EV.findIndex(e=>e[0]===s);return i<0?'':`<a href="#ev-${i}">&#9679; ${EV[i][1]}</a>`}return N[s]?`<a href="#${slug(s)}">${s}</a>`:''}).join('');
+ return '<div class="more">'+(m.rulers?'<h4>Key rulers</h4><ul>'+m.rulers.map(([a,b])=>`<li><strong>${a}</strong>: ${b}</li>`).join('')+'</ul>':'')+sec('What they built',m.built)+sec('Why it rose',m.rise)+sec('Why it fell',m.fall)+(see?`<h4>Related</h4><div class="see">${see}</div>`:'')+'</div>'}
 const seen=new Set();let H2='<h2>The empires, in more detail</h2><p class="d">Tap any name or area on the map to jump here.</p>';
 R.forEach((r,j)=>{H2+=`<h3 style="border-left:6px solid ${r[1]};padding-left:.5rem">${r[0]}</h3><p>${RG[r[0]]||''}</p>`;
- L.filter(([k])=>k===j).sort((a,b)=>a[1]-b[1]).forEach(([k,y,n])=>{if(seen.has(n))return;seen.add(n);const d=N[n];if(!d)return;H2+=`<article id="${slug(n)}"><strong>${n}</strong> <span class="d">${d[0]}</span><p>${d[1]} ${d[2]}</p><a class="back" href="#wrap">&uarr; Back to the map</a></article>`})});
+ L.filter(([k])=>k===j).sort((a,b)=>a[1]-b[1]).forEach(([k,y,n])=>{if(seen.has(n))return;seen.add(n);const d=N[n];if(!d)return;H2+=`<article id="${slug(n)}"><strong>${n}</strong> <span class="d">${d[0]}</span><p>${d[1]} ${d[2]}</p>${more(n)}<a class="back" href="#wrap">&uarr; Back to the map</a></article>`})});
 H2+='<h2 id="turning">Turning points</h2><p class="d">The black dots on the left edge of the map. Tap one to see it here.</p>';
 EV.forEach(([y,t],i)=>{const n=EN[String(y)];H2+=`<article id="ev-${i}"><strong>${t}</strong> <span class="d">${yl(y)}</span><p>${n?n[1]+' '+n[2]:''}</p>${n&&n[3]?`<a class="vid" href="${n[3]}" target="_blank" rel="noopener">&#9654; Watch the video</a>`:''} <a class="back" href="#wrap">&uarr; Back to the map</a></article>`});
 document.getElementById('ency').innerHTML=H2;
