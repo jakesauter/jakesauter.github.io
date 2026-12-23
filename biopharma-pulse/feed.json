@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/mlotfollahi_spatialtranscriptomics-computationalpathology-ugcPost-7541517593375862784-zJau/",
+  "title": "SIGMMA: H&E foundation model that predicts single-cell spatial states",
+  "author": "Mo Lotfollahi",
+  "cat": "imaging",
+  "why": "A Cambridge preprint model trained on 141 million cells of paired H&E and spatial transcriptomics across 17 tissues; from a routine slide it predicts gene expression, cell niches and nuclei, with about 3x better image-to-molecule retrieval than earlier methods.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/alfonso-saera-vila_quality-aware-spatial-transcriptomics-share-7541538764934864896-3na_/",
+  "title": "SegTraQ: quality checks for spatial transcriptomics cell segmentation",
+  "author": "Alfonso Saera Vila",
+  "cat": "singlecell",
+  "why": "A Python toolbox from the Huber lab (bioRxiv) that scores segmentation and transcript assignment on SpatialData objects for Xenium, CosMx and Visium HD, catching over/under-segmentation and transcript leakage; useful for picking a segmentation method.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-14",
+  "url": "https://www.linkedin.com/posts/we-can-sequence-millions-of-immune-cells-share-7538328889220083712-opL8/",
+  "title": "CLASP-seq: many T-cell receptors against many targets in one experiment",
+  "author": "Biohub",
+  "cat": "singlecell",
+  "why": "A Biohub / UChicago preprint method that varies receptor, peptide and MHC together using common lab equipment, producing the large TCR-specificity datasets that AI models of T-cell recognition and cross-reactivity need.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541315289905504256/",
+  "title": "Benchmark for coding agents doing clinico-genomic analyses",
+  "author": "Ken Kehl",
+  "cat": "agents",
+  "why": "A Dana-Farber medRxiv benchmark of AI coding agents on oncology clinical-plus-genomic data tasks; agents code well-specified plans fine but often miss when a plan is underspecified, a useful reality check for analysis agents.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/joanna-sadowska-phd_breaking-news-fda-approves-a-next-generation-share-7541234810028044289-DETZ/",
+  "title": "FDA approves Gilead/Kite anito-cel CAR-T for multiple myeloma",
+  "author": "Joanna Sadowska",
+  "cat": "industry",
+  "why": "A new BCMA CAR-T (anitocabtagene autoleucel) approved for relapsed myeloma after three prior lines, based on the iMMagine-1 trial; its compact D-Domain binder aims for high CAR expression without unwanted activation.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
   "posted": "2026-11-29",
   "url": "https://www.facebook.com/reel/1158501953527350/",
   "title": "World models: AI that simulates the physical world (Facebook reel)",
