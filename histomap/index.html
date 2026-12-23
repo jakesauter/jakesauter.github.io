@@ -100,7 +100,7 @@
   <section class="hm-ency" id="ency"></section>
   <p class="note">Inspired by John Sparks's 1931 <em>Histomap</em>. Widths are Jake's rough estimates blending population, wealth and military reach, so read them as a story, not as data. Sources: general histories and Angus Maddison's long-run population and GDP estimates.</p>
 </div>
-<script src="/histomap/notes.js?v=20261222"></script>
+<script src="/histomap/notes.js?v=20261223"></script>
 <script>
 (function(){
 const R=[["Americas","#ec4647"],["Europe","#257de0"],["Africa","#f2a600"],["Middle East","#6a4ce2"],["Steppe nomads","#f47230"],["India","#00b894"],["China","#008a17"],["Japan · Korea · SE Asia","#ee7fac"]];
@@ -152,7 +152,7 @@ svg.addEventListener('click',e=>{if(e.target.classList.contains('lbl'))return;if
 const M=window.HM_MORE||{};
 function more(n){const m=M[n];if(!m)return '';const sec=(h,t)=>t?`<h4>${h}</h4><p>${t}</p>`:'';
  const see=(m.see||[]).map(s=>{if(typeof s==='number'){const i=EV.findIndex(e=>e[0]===s);return i<0?'':`<a href="#ev-${i}">&#9679; ${EV[i][1]}</a>`}return N[s]?`<a href="#${slug(s)}">${s}</a>`:''}).join('');
- return '<div class="more">'+(m.rulers?'<h4>Key rulers</h4><ul>'+m.rulers.map(([a,b])=>`<li><strong>${a}</strong>: ${b}</li>`).join('')+'</ul>':'')+sec('What they built',m.built)+sec('Why it rose',m.rise)+sec('Why it fell',m.fall)+(see?`<h4>Related</h4><div class="see">${see}</div>`:'')+'</div>'}
+ return '<div class="more">'+(m.rulers?'<h4>Key leaders</h4><ul>'+m.rulers.map(([a,b])=>`<li><strong>${a}</strong>: ${b}</li>`).join('')+'</ul>':'')+sec('What they built',m.built)+sec('Why it rose',m.rise)+sec('Why it fell',m.fall)+sec('Where it stands today',m.now)+(see?`<h4>Related</h4><div class="see">${see}</div>`:'')+'</div>'}
 const seen=new Set();let H2='<h2>The empires, in more detail</h2><p class="d">Tap any name or area on the map to jump here.</p>';
 R.forEach((r,j)=>{H2+=`<h3 style="border-left:6px solid ${r[1]};padding-left:.5rem">${r[0]}</h3><p>${RG[r[0]]||''}</p>`;
  L.filter(([k])=>k===j).sort((a,b)=>a[1]-b[1]).forEach(([k,y,n])=>{if(seen.has(n))return;seen.add(n);const d=N[n];if(!d)return;H2+=`<article id="${slug(n)}"><strong>${n}</strong> <span class="d">${d[0]}</span><p>${d[1]} ${d[2]}</p>${more(n)}<a class="back" href="#wrap">&uarr; Back to the map</a></article>`})});

@@ -127,7 +127,7 @@ window.HM_EVENTS = {
   "2008": ["Global financial crisis", "A US housing and banking crash spread worldwide.", "It caused the worst recession since the 1930s. China's quick recovery sped up the shift of economic weight toward Asia."]
 };
 
-// Full sections for "Read more": name -> {rulers:[[name, what they did]], built, rise, fall, see:[label names, or years from HM_EVENTS]}.
+// Full sections for "Read more": name -> {rulers:[[name, what they did]], built, rise, fall, now (for countries still here), see:[label names, or years from HM_EVENTS]}.
 // Every field is optional. Entries without one here just show their short note.
 window.HM_MORE = {
   "New Kingdom Egypt": {
@@ -213,5 +213,75 @@ window.HM_MORE = {
     rise: "Britain industrialised first, so it had cheap goods to sell and steamships to carry them. After Napoleon's defeat no other navy could match it. Earlier wealth had also come from sugar and the slave trade, which Britain banned in 1807; slavery itself ended in most colonies in the 1830s.",
     fall: "Two world wars left Britain deep in debt while independence movements grew. India left in 1947 and most of Africa in the 1950s and 1960s. Hong Kong was handed back to China in 1997. The empire's record includes famines and violent crackdowns as well as railways and schools.",
     see: ["France · Britain", "Mughal Empire", "United States", 1839, 1914, 1947]
+  },
+  "Greek city-states": {
+    rulers: [["Solon (c. 594 BC)", "Athenian lawmaker who cancelled debts and ended the enslaving of citizens who could not pay."], ["Cleisthenes (c. 508 BC)", "reorganised Athens so that ordinary citizens shared power; often called the father of its democracy."], ["Leonidas of Sparta (died 480 BC)", "held the pass at Thermopylae against the Persian army until he and his men were killed."], ["Pericles (leading c. 461–429 BC)", "guided Athens at its height and backed the building of the Parthenon."]],
+    built: "The Parthenon in Athens, the sanctuaries of Olympia and Delphi, and open-air theatres like the one at Epidaurus. Greek cities were also planted from Spain to the Black Sea, including Marseille, Naples and Syracuse.",
+    rise: "Mountains and islands kept the cities separate, so each tried its own way of governing. Sea trade made many of them rich, and the alphabet, adapted from the Phoenicians, spread reading and writing. They worked together just long enough to beat Persia in 490 and 480–479 BC.",
+    fall: "Athens and Sparta fought the long Peloponnesian War (431–404 BC), which wore out both sides. Philip II of Macedon beat Athens and Thebes at Chaeronea in 338 BC. His son Alexander then led the Greeks east. Even in Athens, women, slaves and foreigners had no vote.",
+    see: ["Mycenae", "Phoenicia · Israel", "Persian Empire", "Roman Republic", -776, -334]
+  },
+  "Roman Republic": {
+    rulers: [["Scipio Africanus (236–183 BC)", "beat Hannibal at Zama in 202 BC and ended the Second Punic War."], ["Gaius Marius (c. 157–86 BC)", "held the top office of consul seven times and opened the army to men without land."], ["Sulla (138–78 BC)", "marched his own army on Rome and made himself dictator, then stepped down."], ["Julius Caesar (100–44 BC)", "conquered Gaul, won a civil war and was made dictator for life. Senators stabbed him to death on 15 March 44 BC."]],
+    built: "The Appian Way, begun in 312 BC, early aqueducts, and the temples and law courts of the Roman Forum. Its system of elected offices, with limits on each one, later inspired the founders of the United States.",
+    rise: "Rome turned beaten Italian neighbours into allies who had to send soldiers. That gave it more men than any rival, so it could lose terrible battles, such as Cannae in 216 BC, and still win the war.",
+    fall: "Conquest brought in wealth and slaves, and the gap between rich and poor grew. Soldiers came to trust their generals more than the Senate. A century of political killings and civil wars ended with Caesar's heir Octavian in sole control.",
+    see: ["Etruscans · Celts", "Carthage", "Greek city-states", "Roman Empire", -509, -27]
+  },
+  "Babylon": {
+    rulers: [["Hammurabi (c. 1792–1750 BC)", "turned a small city into the capital of Mesopotamia and had his laws carved in stone."], ["Nabopolassar (626–605 BC)", "broke free of Assyria and helped to destroy it."], ["Nebuchadnezzar II (605–562 BC)", "rebuilt the city, captured Jerusalem and sent many Jews into exile."], ["Nabonidus (556–539 BC)", "the last king; he spent about ten years away in Arabia."]],
+    built: "The blue-glazed Ishtar Gate, huge double walls, and a stepped temple tower that may lie behind the story of the Tower of Babel. The famous Hanging Gardens have never been found, and may not have been in Babylon at all.",
+    rise: "It sat on the Euphrates, amid rich irrigated farmland and busy trade routes. Its priests and scribes tracked the sky for centuries, and their maths, based on 60, gave us the 60-minute hour.",
+    fall: "Babylon fell more than once. The Hittites raided it around 1595 BC, and Kassite kings then ruled it for some 400 years. Its second empire lasted less than a century before Cyrus of Persia took the city in 539 BC.",
+    see: ["Hittites", "Assyria", "Persian Empire", "Phoenicia · Israel", -1750]
+  },
+  "Assyria": {
+    rulers: [["Ashurnasirpal II (883–859 BC)", "made Nimrud his capital and boasted in stone of his cruelty to rebels."], ["Tiglath-Pileser III (745–727 BC)", "built a standing army and turned conquered lands into provinces."], ["Sennacherib (705–681 BC)", "made Nineveh a grand capital, besieged Jerusalem and destroyed Babylon."], ["Ashurbanipal (c. 669–631 BC)", "gathered a library of tens of thousands of clay tablets and fragments."]],
+    built: "Palaces at Nimrud, Khorsabad and Nineveh, lined with carved stone scenes of war and lion hunts and guarded by giant winged bulls. Sennacherib's canals carried water to Nineveh from the hills, partly over a stone aqueduct.",
+    rise: "Iron weapons, cavalry, siege towers and battering rams made its army the best of its time. Roads and messengers kept the king in touch with his governors. Fear was used on purpose, and whole peoples were moved to break resistance.",
+    fall: "It had stretched too far and was widely hated. After Ashurbanipal, rivals fought for the throne. Babylon and the Medes joined forces and destroyed Nineveh in 612 BC, and the last Assyrian army was beaten within a few years.",
+    see: ["Hittites", "Babylon", "Kush", "Phoenicia · Israel", "Persian Empire"]
+  },
+  "Mali": {
+    rulers: [["Sundiata Keita (c. 1235–1255)", "founder of the empire and hero of the Epic of Sundiata, still performed by West African storytellers called griots."], ["Mansa Musa (c. 1312–1337)", "travelled to Mecca in 1324 and gave away so much gold in Cairo that its price there dropped."], ["Mansa Sulayman (c. 1341–1360)", "Musa's brother; he ruled when the traveller Ibn Battuta visited and praised how safe the roads were."]],
+    built: "The Djinguereber Mosque in Timbuktu, built of mud brick, along with schools and libraries. Families in Timbuktu still look after large collections of old handwritten books.",
+    rise: "Mali controlled land near the gold fields and the southern end of the Sahara camel routes. Gold went north, salt came south, and the rulers taxed both. The Niger River tied it all together with food and boats.",
+    fall: "Fights over the throne weakened the centre in the late 1300s. Tuareg nomads took Timbuktu in the 1430s, and Songhai then took over the main trade cities. Mali shrank to a small kingdom and broke up in the 1600s.",
+    see: ["Ghana Empire", "Songhai", "Mamluks"]
+  },
+  "Gupta": {
+    rulers: [["Chandragupta I (c. 320–335)", "started the empire's rise on the Ganges plain, helped by marriage into the powerful Licchavi family."], ["Samudragupta (c. 335–375)", "a great conqueror who also appears on his coins playing a stringed instrument."], ["Chandragupta II (c. 375–415)", "took western India and its sea ports. His reign is seen as the high point."], ["Skandagupta (c. 455–467)", "fought off the first big Huna attacks."]],
+    built: "Early free-standing Hindu temples such as the one at Deogarh, fine Buddha statues at Sarnath, and the great monastery and school at Nalanda. Many of the painted caves at Ajanta were made in the same period under the neighbouring Vakatakas. The iron pillar in Delhi has stood for some 1,600 years with very little rust.",
+    rise: "The Guptas held the rich Ganges plain, made alliances by marriage, and often let beaten kings stay on if they paid tribute. Peace and trade paid for scholars such as the astronomer Aryabhata, who explained that the Earth spins.",
+    fall: "Wars with the Hunas, invaders from Central Asia, drained the treasury, and the gold coins had less and less gold in them. Local governors became kings in their own right, and the empire was gone by about 550.",
+    see: ["Maurya", "Huns", "Cholas", "Sasanian Persia"]
+  },
+  "Song": {
+    rulers: [["Taizu (960–976)", "a general put on the throne by his troops. He persuaded his fellow commanders to retire, so none could do the same to him."], ["Shenzong (1067–1085)", "backed the minister Wang Anshi's bold and much-disputed reforms of tax, farm loans and the army."], ["Huizong (1100–1126)", "a gifted painter but a poor ruler. He was captured by the Jurchens."], ["Gaozong (1127–1162)", "escaped south and carried on the dynasty from Hangzhou."]],
+    built: "The busy capitals of Kaifeng and Hangzhou, large sea-going ships with compasses, and a famous water-powered clock tower designed by Su Song. Bi Sheng invented movable type in the 1040s, about 400 years before Gutenberg.",
+    rise: "New fast-growing rice fed a larger population. Merchants used the first government-issued paper money, and exams brought more men into government on merit. Tea, silk and porcelain were sold across Asia.",
+    fall: "The Song kept its generals weak and often paid its northern neighbours for peace. The Jurchens took the north in 1127. The south held out against the Mongols for more than 40 years, until its last fleet was destroyed at Yamen in 1279.",
+    see: ["Tang", "Yuan", "Mongol Empire", 1206]
+  },
+  "Ming": {
+    rulers: [["Hongwu (1368–1398)", "born into a poor farming family, he drove out the Mongols and ruled with an iron hand."], ["Yongle (1402–1424)", "took the throne from his nephew, moved the capital to Beijing and sent out Zheng He's fleets."], ["Wanli (1572–1620)", "began well but later refused for years to meet his ministers."], ["Chongzhen (1627–1644)", "the last Ming emperor to rule from Beijing. He took his own life as rebels entered the city."]],
+    built: "The Forbidden City, the Temple of Heaven, most of the brick and stone Great Wall seen today, and the Ming Tombs. The Yongle Encyclopedia ran to more than 11,000 volumes, all copied by hand.",
+    rise: "Years of famine and revolt had broken Mongol rule. The Ming resettled empty land, repaired canals and planted huge numbers of trees. Later, silver from Japan and Spanish America poured in to pay for silk and porcelain.",
+    fall: "Cold weather, bad harvests and disease struck in the 1600s while taxes rose to pay for war with the Manchus. The rebel Li Zicheng took Beijing in 1644. A Ming general then let the Manchus through the Great Wall, and they stayed.",
+    see: ["Yuan", "Qing", "Timurids", "Spain · Habsburgs"]
+  },
+  "Qing": {
+    rulers: [["Kangxi (1661–1722)", "reigned 61 years, longer than any other Chinese emperor. He crushed a major revolt and took Taiwan."], ["Yongzheng (1722–1735)", "a hard-working ruler who cleaned up taxes and tightened control."], ["Qianlong (1735–1796)", "pushed the empire to its largest size, including Xinjiang, at a terrible cost to the Dzungar people."], ["Empress Dowager Cixi (in power c. 1861–1908)", "ruled from behind the throne for most of the last half-century."]],
+    built: "The Summer Palace outside Beijing, the mountain resort at Chengde, and the Old Summer Palace, which British and French troops looted and burned in 1860. Qianlong's scholars copied out a library of about 3,500 works, while books seen as anti-Manchu were destroyed.",
+    rise: "The Manchus had a disciplined army organised into groups called banners. They kept the Chinese exam system and officials, while forcing Chinese men to wear the queue, a long braid. Peace and new crops such as maize and sweet potatoes helped the population grow to around 400 million.",
+    fall: "Britain won the Opium Wars and forced China to open its ports. The Taiping Rebellion (1850–1864) killed 20 million people or more. Defeat by Japan in 1895 and the Boxer crisis of 1900 made reform urgent, but it came too late. A revolution began in 1911, and the last emperor, six-year-old Puyi, gave up the throne in February 1912.",
+    see: ["Ming", "China", "British Empire", "Empire of Japan", 1839]
+  },
+  "United States": {
+    rulers: [["George Washington (president 1789–1797)", "led the army to independence, then gave up power after two terms."], ["Abraham Lincoln (1861–1865)", "held the country together in the Civil War and moved to end slavery."], ["Franklin D. Roosevelt (1933–1945)", "led the country through the Great Depression and most of World War II. He is the only president elected four times."], ["Lyndon B. Johnson (1963–1969)", "signed the Civil Rights Act and the Voting Rights Act, and sent large numbers of troops to Vietnam."]],
+    built: "The first railway across the continent (1869), the Panama Canal (1914), the interstate highways, and the rockets that put people on the Moon in 1969. The internet grew out of a US government research network.",
+    rise: "It had huge farmland, coal and oil, two oceans for protection, and millions of immigrants. Much of the land was taken from Native Americans, and enslaved people grew the cotton that drove early exports. The world wars wrecked its rivals but not its own factories.",
+    now: "It is still the largest economy at market prices and the biggest military spender. China has closed much of the gap since 1980, and by some measures, which adjust for local prices, its economy is already larger.",
+    see: ["Colonial Americas", "British Empire", "USSR · Europe", "China", 1776, 1939, 1991, 2008]
   }
 };
