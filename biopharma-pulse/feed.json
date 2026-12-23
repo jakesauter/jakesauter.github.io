@@ -1,6 +1,15 @@
 [
  {
   "added": "2026-12-23",
+  "posted": "2026-11-29",
+  "url": "https://www.facebook.com/reel/1158501953527350/",
+  "title": "World models: AI that simulates the physical world (Facebook reel)",
+  "author": "Creator Studio",
+  "cat": "ml",
+  "why": "Short interview on world models and simulation as the next step past chatbots: AI that solves physics equations and runs virtual experiments so engineers can test designs before building them. Same idea behind in-silico experiments and virtual cells in drug discovery."
+ },
+ {
+  "added": "2026-12-23",
   "posted": "2026-12-23",
   "url": "https://www.linkedin.com/posts/james-zou-2123a4133_excited-about-sequora-as-a-new-way-to-annotate-share-7541376672781090817-hvrb/",
   "title": "Sequora: an AI agent that annotates genes and proteins",
