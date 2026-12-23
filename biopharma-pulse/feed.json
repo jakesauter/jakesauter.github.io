@@ -1,5 +1,55 @@
 [
  {
+  "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/james-zou-2123a4133_excited-about-sequora-as-a-new-way-to-annotate-share-7541376672781090817-hvrb/",
+  "title": "Sequora: an AI agent that annotates genes and proteins",
+  "author": "James Zou",
+  "cat": "agents",
+  "why": "A Stanford agent that runs 75 bioinformatics tools (homology, structure, databases, literature) on any DNA, RNA or protein sequence and gives each claim a confidence score; it scored 98% on GeneTuring versus 53% for a general chatbot, with code and a demo at sequora.bio.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/francois-rozet_santa-came-early-this-year-apparently-share-7540719777510633472-I6uW/",
+  "title": "InverseFlow: faster inverse folding than LigandMPNN",
+  "author": "François Rozet",
+  "cat": "ai-drug",
+  "why": "A new open-source model that designs protein sequences for a backbone (optionally with ligands, ions or DNA nearby); on 1,172 FoldBench complexes it beat LigandMPNN on sequence recovery and refolding while using about a third of the GPU time.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541432138009583617/",
+  "title": "FLEXIDD: ligand design that lets the protein pocket move",
+  "author": "Yanjun Li",
+  "cat": "ai-drug",
+  "why": "An ICLR 2027 generative model that designs small molecules while modelling how the whole protein flexes, working from apo or holo structures without paired training data, a step past rigid-pocket structure-based design.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/amandasway_edison-scientific-and-eli-lilly-and-company-share-7539400388370874368-ND20/",
+  "title": "Lilly signs multi-year deal with Edison Scientific for AI science agents",
+  "author": "Amanda Way",
+  "cat": "industry",
+  "why": "Lilly joins Incyte and Pfizer in using Edison's Kosmos AI scientist across discovery to clinic, more evidence that big pharma is buying end-to-end research agents, not single-step tools.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/sean-hackett-53852aaa_neuroscience-drugdiscovery-neurodegeneration-share-7541218469162385408-Ljhg/",
+  "title": "Verge Labs maps shared gene programs across 23 brain cohorts",
+  "author": "Sean Hackett",
+  "cat": "ml",
+  "why": "Expression programs across aging, Alzheimer's, ALS, FTD, Parkinson's and schizophrenia show that 177 of 185 disease programs are shared with another disease (e.g. one microglial program), a worked example of mechanism-based patient groups from bulk transcriptomics.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-22",
   "posted": "2026-12-22",
   "url": "https://www.linkedin.com/posts/sina-jamalzadegan-phd-618129192_cellbiology-microscopy-imageanalysis-share-7541271655868850176-TFpF/",
