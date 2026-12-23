@@ -2,6 +2,56 @@
  {
   "added": "2026-12-22",
   "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/sina-jamalzadegan-phd-618129192_cellbiology-microscopy-imageanalysis-share-7541271655868850176-TFpF/",
+  "title": "Cellpose4: cell outlines now beat a second human annotator",
+  "author": "Sina Jamalzadegan",
+  "cat": "imaging",
+  "why": "In Nature Methods, the new Cellpose4 model (CellposeDINO) missed or added 16% of cells on crowded microscope images versus 26% for a second person and 29% for Cellpose3, a direct upgrade for imaging and Cell Painting segmentation.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/sanjaycnagi_a-few-years-ago-after-too-much-time-spent-share-7541197803683917824-ObuP/",
+  "title": "Ginkgo: a pure-Python workflow engine for data-dependent pipelines",
+  "author": "Sanjay Curtis Nagi",
+  "cat": "tools",
+  "why": "An open-source alternative to Snakemake and Nextflow whose job graph can grow at run time and that coding agents can write, run or sit inside as a step; worth a look for pipelines whose shape depends on the data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/p-koo_ai-coding-agents-are-changing-how-we-do-science-share-7541165792818606080-cZnk/",
+  "title": "EvoLoop: free framework for coding agents that evolve models",
+  "author": "Peter Koo (CSHL)",
+  "cat": "agents",
+  "why": "Runs many coding agents in parallel with a genetic algorithm to explore, refine and combine modelling ideas; across 14 regulatory-genomics campaigns it built and distilled better DNA-to-activity models, now freely available.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/aiforgood-aiforhealth-machinelearningsolutions-share-7541193980928225280-Qij3/",
+  "title": "Boltz-1 open structure model now peer-reviewed in Nature Methods",
+  "author": "MIT Jameel Clinic",
+  "cat": "ai-drug",
+  "why": "The open-source AlphaFold 3 alternative passed peer review, which helps pharma trust it; Boltz-2 (affinity) and BoltzGen (design) follow, and Boltz-2 is being used to study how T cells recognise tumour antigens.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/xinhez_iclr27-iclr2027-computationalpathology-share-7540997004827508736-KhLc/",
+  "title": "PaCE: what 21 pathology foundation models actually learn",
+  "author": "Xinhe Z.",
+  "cat": "imaging",
+  "why": "An ICLR 2027 benchmark of 21 pathology foundation models on 23 morphology concepts finds that how well a model encodes a concept says little about whether its predictions use it; the 8,656-pair concept dataset is public.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-22",
+  "posted": "2026-12-22",
   "url": "https://www.linkedin.com/posts/alfonso-saera-vila_population-aware-variant-calling-in-single-share-7541152420106637312-SLHf/",
   "title": "scDeepVariant: calling genetic variants straight from single-cell RNA-seq",
   "author": "Alfonso Saera Vila",
