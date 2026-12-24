@@ -1,5 +1,55 @@
 [
  {
+  "added": "2026-12-24",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/afiliot_ihc-often-determines-who-is-eligible-for-share-7539356457268592640--hmt/",
+  "title": "Sepia: open benchmark of 22 pathology foundation models on IHC",
+  "author": "Alexandre Filiot",
+  "cat": "imaging",
+  "why": "A new open benchmark (17 public datasets, 33 markers, 11 organs) tests pathology foundation models on IHC stains instead of only H&E; models trained on both did best, and switching scanners flipped about 8% of HER2 calls, a useful warning for anyone building image models.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-10",
+  "url": "https://www.linkedin.com/posts/gpt-62-astra-wrote-its-own-software-to-analyze-ugcPost-7536894923384688642-ngic/",
+  "title": "CryoAnalysisBench: AI agent turns raw cryo-EM images into protein maps",
+  "author": "OpenAI",
+  "cat": "ai-drug",
+  "why": "OpenAI and Ligo Biosciences released a 100-task benchmark for AI on cryo-EM structure work, and say their model wrote its own pipeline to go from raw micrographs to a 3D map in hours instead of weeks.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-10",
+  "url": "https://www.linkedin.com/posts/nlarusstone_i-feel-like-theres-an-ongoing-narrative-share-7536822488698159106-cymL/",
+  "title": "BenchBench-NanobodyDesign: wet-lab test of open protein design models",
+  "author": "Nicholas Larus-Stone",
+  "cat": "ai-drug",
+  "why": "Benchling and Divergence Labs tested open-source nanobody design methods head to head in the lab with matched targets and compute; only 1–14% of designs bound, and success depended heavily on the target, so protein design is far from solved.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-12",
+  "url": "https://www.linkedin.com/posts/tuhulab_i-distilled-years-of-bioinformatics-experience-share-7537610431943725056-09qf/",
+  "title": "tstack: bioinformatics rules pack for AI coding agents",
+  "author": "Tu Hu",
+  "cat": "agents",
+  "why": "A free skill pack that makes coding agents follow bioinformatics good practice (study design, checking numbers, statistical tests, project layout); directly usable with the owner's Claude Code setup.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/kalin-nonchev_spatialtranscriptomics-deepspotm-computationalpathology-share-7541440670826168320-wcDQ/",
+  "title": "DeepSpot-M: predicting spatial gene expression from H&E slides",
+  "author": "Kalin Nonchev",
+  "cat": "singlecell",
+  "why": "ETH Zurich's DeepSpot predicts spatial transcriptomics from ordinary pathology slides; they released DeepSpot-M, a 28,664-slide TCGA atlas and a kidney disease atlas, already used in lung, breast and melanoma studies.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-23",
   "posted": "2026-12-07",
   "url": "https://www.linkedin.com/posts/gregfinak_everyone-wants-an-ai-agent-that-can-analyze-share-7535787713921232896-7G_i/",
