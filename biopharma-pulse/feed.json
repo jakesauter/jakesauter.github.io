@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-23",
+  "posted": "2026-12-07",
+  "url": "https://www.linkedin.com/posts/gregfinak_everyone-wants-an-ai-agent-that-can-analyze-share-7535787713921232896-7G_i/",
+  "title": "Ozette: AI agent analyzes structured flow cytometry data",
+  "author": "Greg Finak",
+  "cat": "cytometry",
+  "why": "Ozette shows an agent working on standardized, consistently gated flow data reproduced published findings in a tuberculosis-resister cohort and found a new one; the point is that agents need structured cytometry output, not raw FCS files and a gating strategy in one person's head.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/abhishekkoladiya_ash26-cytometry-flowcytometry-share-7541661375304200192-Y1T6/",
+  "title": "ASH 2026 cytometry trends: multiomics MRD markers and cytometry foundation models",
+  "author": "Abhishek Koladiya",
+  "cat": "cytometry",
+  "why": "A Stanford postdoc's roundup from ASH: single-cell multiomics used to pick new flow MRD markers in AML, spectral flow tracking T-cell states in CLL, cytometry foundation models like CytoBERT (50M+ cells) and imaging flow for cell morphology, with abstract links.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/albhenry_genomics-singlecell-humangenetics-share-7541548273132740608-Pu_R/",
+  "title": "TenK10K: cell-type-specific effector genes for 100 traits, Nature Genetics",
+  "author": "Albert Henry",
+  "cat": "singlecell",
+  "why": "Single-cell eQTLs from 5M+ immune cells in 1,925 people, combined with GWAS by Mendelian randomization, give 400K gene, cell-type and trait links with direction of effect; targets with this support were 2.2x more likely to reach approval, a useful target-validation resource.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-17",
+  "url": "https://www.linkedin.com/posts/our-paper-on-proteinmoe-the-protein-encoder-share-7539328409420595200-qrlP/",
+  "title": "ProteinMoE: 16B mixture-of-experts protein model, Nature Methods",
+  "author": "GenBio AI",
+  "cat": "ai-drug",
+  "why": "A protein language model that uses only 4.6B of its 16B parameters per residue (about 3x faster), with the best single-sequence zero-shot score on ProteinGym's clinical variant benchmark; it is the protein encoder of GenBio's AIDO Cell model.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/today-we-announce-an-ai-system-for-nmr-structure-share-7541525461722472450-n88i/",
+  "title": "Google Research: AI agents that solve structures from NMR spectra",
+  "author": "Google Research",
+  "cat": "agents",
+  "why": "Google combines chemistry rules, physics simulation and collaborating agents to work out small-molecule structures from NMR data, reporting 95% exact top-1 and 100% top-3 matches; could speed up compound identity checks in med chem.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-23",
   "posted": "2026-12-23",
   "url": "https://www.linkedin.com/posts/mlotfollahi_spatialtranscriptomics-computationalpathology-ugcPost-7541517593375862784-zJau/",
   "title": "SIGMMA: H&E foundation model that predicts single-cell spatial states",
