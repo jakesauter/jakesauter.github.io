@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-24",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/patrick-martin-92511094_guangzheng-back-at-it-again-with-another-share-7541720655466205184-TeAN/",
+  "title": "BoundCell: how many donors a single-cell perturbation study needs",
+  "author": "Kyoung-Jae Won (shared by Patrick Martin)",
+  "cat": "singlecell",
+  "why": "A bioRxiv preprint surveyed 87 paired single-cell studies (median 3 donors) and offers a method that gives a guaranteed minimum share of responding cells; the authors report that more donors matter more than more cells per donor, useful when planning a study.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/jameshyojaelee_have-you-ever-used-a-hemocytometer-counting-ugcPost-7541891585060429824-ng5j/",
+  "title": "CytoCount: free phone-based hemocytometer cell counter",
+  "author": "James Lee",
+  "cat": "tools",
+  "why": "A free, open-source browser tool that counts cells from a phone photo taken through the microscope eyepiece, all on the device; its author reports it matches manual counts and a $4,000 Countess 3 FL, including percent fluorescent cells.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/romain-francois_r-in-jupyter-has-a-new-home-for-share-7541882072060162048-Bs9f/",
+  "title": "xeus-r and hera 1.0.0: R in Jupyter notebooks",
+  "author": "Romain François",
+  "cat": "tools",
+  "why": "xeus-r runs R code in Jupyter, and hera lets R packages control how their objects display and react there; both are on conda-forge and can be tried in the browser, handy for mixed R and Python analysis.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/jishnu-das_out-today-in-nature-methods-excited-to-share-share-7541674214693580800-VNJq/",
+  "title": "Structural map of 10,000+ human–virus protein interactions",
+  "author": "Jishnu Das",
+  "cat": "ai-drug",
+  "why": "A Nature Methods paper and open resource with modeled structures for over 10,000 human–virus protein interactions across 33 viral families, a starting point for finding antiviral targets and binding sites.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-14",
+  "url": "https://www.linkedin.com/posts/yin-shen-6516b515_i-am-pleased-to-share-grit-seq-a-scalable-share-7538405072284692480-UX76/",
+  "title": "GRIT-seq: linking genetic variants to expression in single cells",
+  "author": "Yin Shen",
+  "cat": "singlecell",
+  "why": "A UCSF bioRxiv preprint describes a lower-cost single-cell assay that reads a cell's genotype and gene expression together; with pooled prime editing it showed cell-type-specific effects of schizophrenia variants, useful for target validation.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
   "posted": "2026-12-17",
   "url": "https://www.linkedin.com/posts/afiliot_ihc-often-determines-who-is-eligible-for-share-7539356457268592640--hmt/",
   "title": "Sepia: open benchmark of 22 pathology foundation models on IHC",
