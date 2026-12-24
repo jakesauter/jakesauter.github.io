@@ -283,5 +283,89 @@ window.HM_MORE = {
     rise: "It had huge farmland, coal and oil, two oceans for protection, and millions of immigrants. Much of the land was taken from Native Americans, and enslaved people grew the cotton that drove early exports. The world wars wrecked its rivals but not its own factories.",
     now: "It is still the largest economy at market prices and the biggest military spender. China has closed much of the gap since 1980, and by some measures, which adjust for local prices, its economy is already larger.",
     see: ["Colonial Americas", "British Empire", "USSR · Europe", "China", 1776, 1939, 1991, 2008]
+  },
+  "Carthage": {
+    rulers: [["Dido (legend)", "a princess of Tyre said to have founded the city. There is no firm proof that she existed."], ["Hamilcar Barca (died c. 228 BC)", "fought Rome in Sicily, then built a new power base in Spain."], ["Hannibal (247–c. 183 BC)", "Hamilcar's son. He crossed the Alps in 218 BC and crushed a Roman army at Cannae, but could not take Rome itself."]],
+    built: "A busy port with a round inner harbour for warships, tall city blocks and strong walls. Carthage also ran a chain of trading towns in North Africa, Sicily, Sardinia and Spain. Little is left, because Rome destroyed the city and later built its own on top.",
+    rise: "It sat at the narrow middle of the Mediterranean, where trade routes met. Skilled sailors, rich farmland and Spanish silver paid for its fleets and for hired soldiers. Two judges chosen each year and a council of leading families ran the state.",
+    fall: "Rome won three wars against it. The first cost Carthage Sicily, and the second cost it Spain and its navy. In the third, Rome besieged the city for about three years, burned it in 146 BC and sold the survivors into slavery.",
+    see: ["Phoenicia · Israel", "Roman Republic", "Greek city-states", -509]
+  },
+  "Kush": {
+    rulers: [["Piye (c. 747–716 BC)", "marched north and conquered Egypt, then went home to Napata."], ["Taharqa (690–664 BC)", "ruled Kush and Egypt together and built widely in both, until Assyria drove him out of the north."], ["Amanirenas (late 1st century BC)", "a ruling queen, or kandake, whose armies fought the Romans in Egypt."]],
+    built: "More than 200 pyramids, smaller and steeper than Egypt's, most of them at Meroë and near Napata. Kush also built temples to the god Amun at Jebel Barkal, and created its own script. We can sound out Meroitic writing but still understand only part of it.",
+    rise: "When Egypt's New Kingdom broke up, its former colony became free. Kush controlled gold and the trade in ivory and other goods from further south. By the 700s BC Egypt was divided and easy to take.",
+    fall: "Assyria pushed Kush out of Egypt in the 660s and 650s BC, but the kingdom lived on in the south for about another thousand years. Trade later shifted to the Red Sea and helped its rival Aksum. By about AD 350 Meroë had collapsed.",
+    see: ["New Kingdom Egypt", "Assyria", "Aksum", "Roman Empire"]
+  },
+  "Songhai": {
+    rulers: [["Sonni Ali (c. 1464–1492)", "a tireless war leader who took Timbuktu and Djenné and controlled the Niger with a river fleet."], ["Askia Muhammad (1493–1528)", "seized the throne, made a grand pilgrimage to Mecca, and organised the empire into provinces with appointed officials."], ["Askia Daoud (1549–1582)", "ruled over the last long period of wealth and supported scholars and libraries."]],
+    built: "The Tomb of Askia, a pyramid-shaped mud-brick monument that still stands at Gao. Timbuktu, already famous, reached its height as a centre of Islamic learning, and many thousands of old manuscripts are still kept by its families and libraries.",
+    rise: "Mali was weakening, and Songhai's boats and cavalry could move quickly along the Niger. The empire taxed the trade in gold, salt and enslaved people that crossed the Sahara.",
+    fall: "Sons of the royal family fought over the throne. In 1591 a Moroccan army crossed the desert and won the battle of Tondibi with guns, which Songhai's soldiers did not have. The empire broke up, though a smaller Songhai state held on in the south.",
+    see: ["Mali", "Ghana Empire", "Ottoman Empire"]
+  },
+  "Sasanian Persia": {
+    rulers: [["Ardashir I (224–242)", "overthrew the Parthians and founded the dynasty."], ["Shapur I (c. 240–270)", "claimed victory over three Roman emperors, and captured one of them, Valerian, in 260."], ["Khosrow I (531–579)", "reformed taxes and the army, and welcomed Greek and Indian scholars."], ["Khosrow II (590–628)", "took Jerusalem and Egypt from Byzantium, then lost it all again."]],
+    built: "The palace at Ctesiphon, near modern Baghdad, whose huge brick arch still stands. They also cut giant royal scenes into cliffs, dug canals across Iraq, and supported a famous centre of medicine at Gundeshapur.",
+    rise: "The Sasanians ran a tighter state than the Parthians, with stronger central control and Zoroastrianism as the favoured religion. Heavily armoured cavalry made them Rome's equal, and they earned well from the silk trade.",
+    fall: "A last great war with Byzantium, from 602 to 628, drained both sides. Plague and a string of short-lived rulers followed. Arab armies won at al-Qadisiyyah and Nahavand, and the last king, Yazdegerd III, was killed in 651.",
+    see: ["Parthia", "Roman Empire", "Byzantium · Franks", "Umayyad Caliphate", 622]
+  },
+  "Umayyad Caliphate": {
+    rulers: [["Mu'awiya I (661–680)", "founded the dynasty after a civil war and made Damascus the capital."], ["Abd al-Malik (685–705)", "won a second civil war, made Arabic the language of government, and issued the first purely Islamic coins."], ["Al-Walid I (705–715)", "ruled as armies reached Spain in the west and Sindh, in today's Pakistan, in the east."], ["Umar II (717–720)", "remembered as a fair ruler who eased the taxes on converts to Islam."]],
+    built: "The Dome of the Rock in Jerusalem, the Great Mosque of Damascus, and country palaces in the desert such as Qusayr Amra, with its painted walls.",
+    rise: "Byzantium and Persia had worn each other out, so the early caliphs took over rich lands quickly. The Umayyads kept many local officials in place, then slowly built one system with a shared language and coinage.",
+    fall: "Non-Arab Muslims resented being treated as second-class, and many believed the caliph should come from the Prophet's own family. A revolt that began in eastern Iran brought the Abbasids to power in 750. One prince, Abd al-Rahman, escaped and founded a state at Córdoba in Spain.",
+    see: ["Sasanian Persia", "Abbasid Caliphate", "Byzantium · Franks", 622]
+  },
+  "Carolingians": {
+    rulers: [["Charles Martel (in power 718–741)", "the family's strongman before it held the crown. He defeated a Muslim army from Spain near Tours in 732."], ["Pepin the Short (751–768)", "became king with the Pope's support."], ["Charlemagne (768–814)", "doubled the size of the kingdom and was crowned emperor in 800."], ["Louis the Pious (814–840)", "held the empire together, but his sons fought him and each other."]],
+    built: "Charlemagne's palace chapel at Aachen, which is now part of the cathedral. Monks copied so many old books that much of the Latin literature we have survives through their work. Their clear handwriting is the ancestor of our lowercase letters.",
+    rise: "The family first ran the kingdom as chief ministers to weak kings. Armoured horsemen, grants of land to loyal followers, and a close alliance with the Pope did the rest. Charlemagne's long war against the Saxons was brutal and forced them to become Christian.",
+    fall: "The custom was to divide lands among sons. The Treaty of Verdun split the empire into three in 843, and Viking, Magyar and Muslim raids made local lords more useful than distant kings. The last Carolingian king of France died in 987.",
+    see: ["Byzantium · Franks", "Holy Roman Empire", "Vikings · Kievan Rus", "Abbasid Caliphate", 800]
+  },
+  "Spain · Habsburgs": {
+    rulers: [["Ferdinand and Isabella (1474–1516)", "their marriage joined Aragon and Castile. In 1492 they took Granada, expelled Spain's Jews and paid for Columbus's voyage."], ["Charles V (1516–1556)", "inherited Spain, the Netherlands, Austria and much of Italy, and was elected Holy Roman Emperor."], ["Philip II (1556–1598)", "ruled from Madrid, became king of Portugal as well, and sent the failed Armada against England in 1588."], ["Philip IV (1621–1665)", "the patron of the painter Velázquez. He lost Portugal and accepted Dutch independence."]],
+    built: "The Escorial palace and monastery near Madrid, and hundreds of cities in the Americas laid out around a central square. These years were also Spain's golden age of art and writing, with Cervantes, El Greco and Velázquez.",
+    rise: "Lucky marriages brought the Habsburgs one crown after another. Conquest of the Aztec and Inca empires then opened up silver mines such as Potosí, worked largely by forced Native labour. Spain's infantry was the best in Europe for more than a century.",
+    fall: "Spain fought the Dutch, the French, the English and the Ottomans, often at the same time. The crown failed to pay its debts again and again, and the flood of silver pushed up prices. By 1659 France had taken over as the leading power.",
+    see: ["Holy Roman Empire", "Aztec · Inca", "Colonial Americas", "France · Britain", 1492, 1517, 1648]
+  },
+  "France · Britain": {
+    rulers: [["Louis XIV of France (1643–1715)", "the Sun King. He reigned for 72 years and drew the nobles to his court at Versailles."], ["William III and Mary II of England (from 1689)", "accepted a Bill of Rights that put Parliament above the crown."], ["William Pitt the Elder (in office 1756–1761)", "directed the war that won Canada and broke French power in India."], ["Napoleon Bonaparte (in power 1799–1815)", "took over after the Revolution, conquered much of Europe, and gave France a legal code still in use."]],
+    built: "The Palace of Versailles, St Paul's Cathedral in London, and France's Canal du Midi. The first practical steam engines and factories appeared in Britain. In France, Diderot's great Encyclopédie gathered the ideas of the Enlightenment.",
+    rise: "France had the largest population in western Europe and a strong central state. Britain had the better navy and could borrow money cheaply through the Bank of England. Both grew rich on colonies, and on sugar grown by enslaved Africans.",
+    fall: "Helping the American colonies win independence left France deep in debt, which helped set off its Revolution in 1789. Napoleon lost a vast army in Russia in 1812 and was finally beaten at Waterloo in 1815. Britain came out as the leading world power.",
+    see: ["Spain · Habsburgs", "Colonial Americas", "British Empire", 1776, 1789]
+  },
+  "Khmer": {
+    rulers: [["Jayavarman II (802–c. 835)", "declared himself universal ruler, the traditional start of the empire."], ["Suryavarman II (1113–c. 1150)", "built Angkor Wat."], ["Jayavarman VII (1181–c. 1218)", "drove out the Cham, who had sacked the capital, then built more than any other Khmer king, including roads and hospitals."]],
+    built: "Angkor Wat, one of the largest religious monuments in the world, and the Bayon temple with its giant carved faces. Around them lay a spread-out city with canals and huge reservoirs. The largest, the West Baray, is about 8 km long.",
+    rise: "The great lake of Tonlé Sap gave fish, and its yearly floods gave rich rice land. Storing and moving water helped feed hundreds of thousands of people. Kings linked themselves to the Hindu gods and later to Buddhism.",
+    fall: "Long droughts broken by violent floods damaged the water system in the 1300s and 1400s. The Thai kingdom of Ayutthaya attacked, and by tradition took Angkor in 1431. The court moved south towards Phnom Penh, closer to sea trade. Angkor Wat itself was never fully abandoned.",
+    see: ["Cholas", "Song", "Yuan"]
+  },
+  "Tokugawa Japan": {
+    rulers: [["Tokugawa Ieyasu (shogun 1603–1605)", "won the battle of Sekigahara in 1600, ended a century of civil war, and kept real power until he died in 1616."], ["Tokugawa Iemitsu (1623–1651)", "made lords spend every other year in Edo, banned Christianity harshly, and closed most of the country to foreigners."], ["Tokugawa Yoshimune (1716–1745)", "cut spending, encouraged new crops and allowed in Western books on practical subjects."], ["Tokugawa Yoshinobu (1866–1867)", "the last shogun. He handed power back to the emperor."]],
+    built: "Edo, now Tokyo, which grew to about a million people and was one of the largest cities in the world. The shoguns also built the richly carved shrine at Nikko and the Tokaido road from Edo to Kyoto. Kabuki theatre, haiku and woodblock prints such as Hokusai's Great Wave all flourished.",
+    rise: "Ieyasu gave the best land to allies and kept possible enemies far from the capital. Making lords leave their families in Edo kept them loyal and short of money. Peace let farming, trade and schooling grow.",
+    fall: "Rice taxes no longer covered the bills, and many samurai fell into debt. In 1853 American warships under Commodore Perry demanded that Japan open its ports. The shogunate looked weak, and lords from Satsuma and Choshu overthrew it in 1868.",
+    see: ["Silla · Nara Japan", "Empire of Japan", "Ming", 1868]
+  },
+  "China": {
+    rulers: [["Mao Zedong (in power 1949–1976)", "founded the People's Republic. His Great Leap Forward led to a famine that killed tens of millions, and his Cultural Revolution brought ten years of turmoil."], ["Deng Xiaoping (leading figure 1978–c. 1992)", "opened the economy to markets and foreign trade. He also ordered the army to crush the Tiananmen Square protests in 1989."], ["Xi Jinping (since 2012)", "has gathered more personal power than any leader since Mao. The two-term limit for presidents was removed in 2018."]],
+    built: "The Three Gorges Dam, the world's largest power station, and the world's longest high-speed rail network. Shenzhen went from a small border town to a city of more than 17 million people in about 40 years. China landed a probe on the far side of the Moon in 2019, the first country to do so.",
+    rise: "Reforms let farmers sell their own crops and let coastal cities welcome foreign factories. A huge, increasingly educated workforce and high savings paid for roads, ports and power. Joining the World Trade Organization in 2001 sped up exports. Hundreds of millions of people rose out of extreme poverty.",
+    now: "It is the second-largest economy at market prices and the largest maker of goods. Its population has begun to shrink, its property market has slumped, and it competes with the United States over trade, technology and Taiwan. The Communist Party allows no organised opposition.",
+    see: ["Qing", "United States", "India", 1949, 2008]
+  },
+  "India": {
+    rulers: [["Jawaharlal Nehru (prime minister 1947–1964)", "set up a secular democracy, built up heavy industry and stayed out of the Cold War blocs."], ["Indira Gandhi (1966–1977 and 1980–1984)", "won the 1971 war that created Bangladesh, but suspended civil rights during the Emergency of 1975–1977."], ["P. V. Narasimha Rao (1991–1996)", "opened up the economy with his finance minister, Manmohan Singh."], ["Narendra Modi (since 2014)", "leads the Hindu nationalist BJP. He has pushed new roads and digital payments, and critics say minorities and the press are under more pressure."]],
+    built: "The world's longest written national constitution, in force since 1950, and the Bhakra Dam. A space programme landed a craft near the Moon's south pole in 2023. A digital ID and phone payment system is used by hundreds of millions of people.",
+    rise: "Better seeds and irrigation in the 1960s and 1970s, called the Green Revolution, ended the fear of famine. Reforms in 1991 cut back the permits that had held business down. Software and services then grew fast, helped by many English-speaking engineers.",
+    now: "It passed China as the most populous country in 2023, and it is among the fastest-growing large economies. Average incomes are still low, and good jobs for its many young people are hard to find. Relations with Pakistan remain tense, and both countries have nuclear weapons.",
+    see: ["Mughal Empire", "British Empire", "China", 1947]
   }
 };
