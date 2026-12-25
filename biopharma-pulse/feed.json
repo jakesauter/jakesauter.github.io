@@ -2,6 +2,56 @@
  {
   "added": "2026-12-25",
   "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/david-walker-13096a2_107-ai-derived-drug-candidates-in-phase-share-7539699918345699328-uZMa/",
+  "title": "Audit of 107 AI-derived drug candidates: no phase 2 advantage so far",
+  "author": "David Walker (CytoReason)",
+  "cat": "ai-drug",
+  "why": "A published audit counts 71% phase 1 success (35 of 49, against a 54% industry median, a marginal edge after correction) but only 28% in phase 2 (7 of 25, against 32%), which suggests picking the right target still matters more than designing a better molecule.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/simonjhoggphd_a-big-congratulations-to-hillary-layden-share-7541660969157152768-KSpB/",
+  "title": "Risdiplam targets splicing of cancer-driving transcription factors (Cancer Research)",
+  "author": "Simon J. Hogg (AbbVie)",
+  "cat": "ai-drug",
+  "why": "An AbbVie postdoc's paper reports anti-tumor activity from risdiplam, the approved spinal muscular atrophy drug, by changing how oncogenic transcription factors are spliced; a possible small-molecule route to targets that are hard to drug directly.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/mathiashilfiker_are-your-ligand-charges-helping-or-hurting-share-7539702151497932800-NeZG/",
+  "title": "XP-ESP: better ligand charges for binding free energy predictions",
+  "author": "Mathias Hilfiker (AstraZeneca)",
+  "cat": "ai-drug",
+  "why": "This arXiv preprint offers a new way to assign ligand charges that improved ranking by 0.15 Spearman on average across three difficult protein systems, plus a simple rule for when to use it instead of the usual AM1-BCC charges.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-20",
+  "url": "https://www.linkedin.com/posts/aaron-kanzer_admet-drugdiscovery-antibiotics-share-7540540040939204609-t086/",
+  "title": "scigantic-abx: open Python library linking antibacterial and human ADMET data",
+  "author": "Aaron Kanzer (Scigantic)",
+  "cat": "tools",
+  "why": "It matches compounds across public antibacterial and human ADMET sources and includes scaffold splits meant to avoid flattering a model; handy for honest benchmarks in early drug discovery.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/dan-j-hayman_latest-preprint-out-now-from-my-vivensa-foundation-share-7541465172230574081-4dpT/",
+  "title": "Long-read RNA-seq finds more splicing events in ageing flies (bioRxiv)",
+  "author": "Dan Hayman (University of Sheffield)",
+  "cat": "general",
+  "why": "Splicing changes showed up independently of whether the gene itself was differentially expressed, a reminder that gene-level RNA-seq analysis alone can miss real biology.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-18",
   "url": "https://www.linkedin.com/posts/alice-del-vecchio-579296307_excited-to-share-that-patchdna-is-now-share-7539717023648620544-ut25/",
   "title": "PatchDNA: open DNA language models with flexible tokenization",
   "author": "Alice Del Vecchio (Relation)",
