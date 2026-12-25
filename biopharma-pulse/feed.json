@@ -1,5 +1,55 @@
 [
  {
+  "added": "2026-12-25",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/alice-del-vecchio-579296307_excited-to-share-that-patchdna-is-now-share-7539717023648620544-ut25/",
+  "title": "PatchDNA: open DNA language models with flexible tokenization",
+  "author": "Alice Del Vecchio (Relation)",
+  "cat": "ml",
+  "why": "Relation put its ICLR 2026 DNA models, code and paper online; they spend compute on the most biologically informative stretches of sequence instead of fixed-size tokens, so they are a new option to test for regulatory genomics.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/pancylwin_springernaturenpjsystbiolappl861aip-1-share-7539832405944303617-ceiY/",
+  "title": "Using single-cell RNA-seq data for digital twins (npj Systems Biology and Applications)",
+  "author": "Pancy Lwin-Munger",
+  "cat": "singlecell",
+  "why": "A paper on putting single-cell RNA-seq data to work in digital twins, from a computational immunology modeller; relevant to turning single-cell datasets into models of disease and treatment.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-14",
+  "url": "https://www.linkedin.com/posts/severine-catreux-744b9511_dragen-bioinformatics-computationalbiology-share-7538448741851332608-QZm8/",
+  "title": "DRAGEN v4.6: fewer false RNA fusion and structural variant calls",
+  "author": "Severine Catreux (Illumina)",
+  "cat": "tools",
+  "why": "Illumina reports 40% fewer false-positive RNA fusion calls with no loss of true ones, and up to 64% fewer replicate-specific structural variant calls in FFPE samples; worth knowing for RNA-seq and tumor sequencing pipelines (vendor's own tests).",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/khuyen-tran-1401_datascience-sql-dataengineering-share-7541882484444147712-VfWx/",
+  "title": "Polars CLI: query CSV and Parquet files with SQL from the terminal",
+  "author": "Khuyen Tran",
+  "cat": "tools",
+  "why": "Runs the fast Polars engine on CSV, Parquet and NDJSON files with one command and no Python; handy for quick checks of large result tables.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/cklemke_citations-are-now-live-on-gxl-paperclip-share-7539054736126406656-_aFf/",
+  "title": "GXL Paperclip Citations: a citation graph built for AI agents",
+  "author": "Christine Lemke (GXL)",
+  "cat": "agents",
+  "why": "Links a stated 202 million papers and 2.4 billion citations with patents, FDA/EMA reviews, clinical trials and biological databases, with fast batch lookups for agents; a possible data source for literature search tools (vendor's own figures).",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-24",
   "posted": "2026-12-24",
   "url": "https://www.linkedin.com/posts/jae-kyoung-kim-0aa88565_virtualcell-singlecell-computationalbiology-share-7541851169309224961-YplN/",
