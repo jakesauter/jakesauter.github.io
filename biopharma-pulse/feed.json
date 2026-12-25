@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-24",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/jae-kyoung-kim-0aa88565_virtualcell-singlecell-computationalbiology-share-7541851169309224961-YplN/",
+  "title": "PING: simple statistics rival deep learning at predicting cell responses",
+  "author": "Jae Kyoung Kim (on work from Lior Pachter's group)",
+  "cat": "singlecell",
+  "why": "A bioRxiv preprint models perturbation effects as gene programs with a Gaussian model; it is reported to score best on most tasks against 16 methods while training up to 100,000 times faster, so it is a baseline to try before a large single-cell model.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/caleb-austin-hendren_bioinformatics-singlecell-machinelearning-share-7541723251199205376-h6xi/",
+  "title": "E-Means in place of K-Means for single-cell clustering (SC3s benchmark)",
+  "author": "Caleb Hendren",
+  "cat": "singlecell",
+  "why": "On 584,944 lung atlas cells, the author measured Meta's E-Means at about 3x faster than a tuned K-Means on CPU, with roughly equal match to known cell types; a possible quick speed-up for large clustering jobs.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/msadeq-mottaqi_drugdiscovery-foundationmodels-aiforscience-share-7541927347130712064-8MqD/",
+  "title": "SIGMA-KG and FLASH: drug repurposing with activate/inhibit knowledge graphs",
+  "author": "Sadeq Mottaqi",
+  "cat": "ai-drug",
+  "why": "A paper in Patterns adds the direction of each effect (activating or inhibiting) to a graph of 76,000 compounds and 3.8M links; the authors report beating nine methods and giving testable explanations for predicted drug uses.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/jesse-meyer-phd-111b4766_our-drug-perturbation-proteomics-dataset-share-7541959573872525313-svSn/",
+  "title": "Open drug-response proteomics dataset: 172 approved drugs in HepG2 cells",
+  "author": "Jesse Meyer",
+  "cat": "ml",
+  "why": "More than 1,200 proteomes from HepG2 cells treated for 24 hours, with six replicate wells, free on Hugging Face; useful for testing perturbation models on protein rather than RNA data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/noubarafeyan_clinical-proof-for-the-potential-utility-share-7541920930156101632-92-D/",
+  "title": "Moderna and Recordati: mRNA-3927 positive in propionic acidemia registrational study",
+  "author": "Noubar Afeyan",
+  "cat": "industry",
+  "why": "Positive topline results for an mRNA therapy in a rare inherited metabolic disease with no approved treatment for its underlying cause; a sign that mRNA medicines can work beyond vaccines and cancer.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-24",
   "posted": "2026-12-23",
   "url": "https://www.linkedin.com/posts/patrick-martin-92511094_guangzheng-back-at-it-again-with-another-share-7541720655466205184-TeAN/",
   "title": "BoundCell: how many donors a single-cell perturbation study needs",
