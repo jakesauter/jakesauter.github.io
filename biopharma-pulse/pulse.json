@@ -1,23 +1,28 @@
 {
- "updated": "2026-12-20",
- "source": "Endpoints News Weekly emails (Nov 21 – Dec 19, 2026)",
+ "updated": "2026-12-26",
+ "source": "Endpoints News emails (Nov 21 – Dec 23, 2026)",
  "themes": [
   {"t":"Big money is flowing into AI-for-biology","d":"Isomorphic Labs raised a record $5B, Boltz raised $110M (6 of the top 20 drugmakers use its software), Lilly signed an up-to-$5.9B binder-discovery deal with Stipple Bio, and Anthropic offered $100M in grants to test AI-made research ideas. Early discovery is where these tools land first."},
-  {"t":"Obesity drugs: the race moved to 'next generation'","d":"Novo's CagriSema (GLP-1 + amylin) got FDA approval; Lilly's triple agonist retatrutide beat its own Zepbound head-to-head; Structure is betting pills can match shots; AstraZeneca is paying $10.1B for Rhythm's rare-obesity drug."},
+  {"t":"Obesity drugs: the race moved to 'next generation'","d":"Novo's CagriSema (GLP-1 + amylin) got FDA approval; Lilly's triple agonist retatrutide beat its own Zepbound head-to-head; Structure is betting pills can match shots; AstraZeneca is paying $10.1B for Rhythm's rare-obesity drug (target: MC4R); AbbVie paid $150M upfront for a Phase 3 GLP-1/GIP drug from China."},
   {"t":"Inflammation as a cause of neurodegeneration","d":"Roche is running a large trial of an NLRP3-inflammasome pill in Alzheimer's (results ~2029). The idea: amyloid triggers NLRP3, which drives toxic tau. Timing of the anti-inflammatory hit is the open question."},
-  {"t":"PD-1 × VEGF bispecifics challenge Keytruda","d":"Summit/Akeso's ivonescimab beat Keytruda in a global lung-cancer trial (progression-free survival 10.4 vs 6.4 months), but the FDA rejected it in a narrower setting over immune and VEGF-related side effects."},
+  {"t":"PD-1 × VEGF bispecifics challenge Keytruda","d":"Summit/Akeso's ivonescimab beat Keytruda in a global lung-cancer trial (progression-free survival 10.4 vs 6.4 months), but the FDA rejected it in a narrower setting over immune and VEGF-related side effects. Not every PD-1 pairing works out: AstraZeneca and MacroGenics both dropped their PD-1×CTLA-4 bispecifics."},
+  {"t":"RNA medicines are drawing big checks","d":"Amgen paid $500M upfront (up to $7.1B in total) for a broad siRNA pact with Soufflé, and AstraZeneca licensed SpliSense's inhaled RNA therapy for up to $440M. siRNAs switch off a chosen gene, so picking the right target early matters. Delivery to the right tissue is still a key hurdle."},
   {"t":"Pharma is pruning and buying","d":"Sanofi cut 16 of 77 pipeline assets right after its $41B Insmed deal; GSK has spent $13.75B on acquisitions this year (incl. Nuvalent for $10.6B) plus ~a dozen AI deals; Pfizer licensed in-vivo CAR-T from China's Starna (up to $2.6B)."},
-  {"t":"Policy noise","d":"The FDA nominee was withdrawn (Sara Brenner is acting head); 'most-favored-nation' pricing is now written into licensing contracts; China has become the global leader in clinical trial volume."}
+  {"t":"Policy noise","d":"The FDA nominee was withdrawn (Sara Brenner is acting head) and the acting chief of staff leaves Jan 9; the agency proposed its first big update to clinical-trial rules since 1987; 'most-favored-nation' pricing is now written into licensing contracts; China has become the global leader in clinical trial volume."}
  ],
  "companies": [
   {"co":"Eli Lilly","trend":"up","items":["Retatrutide (triple agonist) beat Zepbound head-to-head in obesity","Psychedelic cheek film (from AtaiBeckley, bought for $2.8B) passed Phase 2; bigger trial in 2027","Up to $5.9B deal with Stipple Bio for AI-found binders in cancer","Setback: dopamine drug mevidalen failed Phase 2 in Alzheimer's"]},
   {"co":"Novo Nordisk","trend":"mixed","items":["CagriSema (GLP-1 + amylin) approved by FDA; aggressive pricing + telehealth launch","May brand it as 'Wegovy Plus'; still chasing Lilly"]},
   {"co":"Merck","trend":"mixed","items":["Keytruda lost a global head-to-head to ivonescimab on progression-free survival (overall survival not mature)","Merck/Moderna personalized cancer vaccine is working; the hurdle is making enough of it"]},
   {"co":"Summit / Akeso","trend":"mixed","items":["Ivonescimab (PD-1×VEGF) beat Keytruda in a global Phase 3: 30% lower risk of progression or death","FDA rejected it in one narrow lung-cancer setting: modest benefit vs immune + VEGF toxicities"]},
-  {"co":"AstraZeneca","trend":"up","items":["Buying Rhythm Pharmaceuticals for $10.1B upfront (rare genetic obesity drug)","Target: $80B in sales by 2030"]},
+  {"co":"AstraZeneca","trend":"up","items":["Buying Rhythm Pharmaceuticals for $10.1B upfront (rare genetic obesity drug)","Licensed SpliSense's inhaled RNA therapy (up to $440M); ended its partnership with Silence","Dropped its PD-1×CTLA-4 bispecific for cancer","Target: $80B in sales by 2030"]},
   {"co":"Sanofi","trend":"mixed","items":["$41B Insmed acquisition, negotiated in 6 weeks","New CEO cut 16 of 77 pipeline assets, pulling back from parts of oncology and neurology"]},
   {"co":"Roche","trend":"watch","items":["NLRP3 inhibitor pill in Alzheimer's: a test of the inflammation hypothesis (readout ~2029)","Up to $1.45B for Progentos to grow its MS portfolio"]},
-  {"co":"GSK","trend":"up","items":["$13.75B of acquisitions in 2026 (Nuvalent $10.6B, lung cancer)","About a dozen AI/ML deals; sweet spot is $2–4B near-market drugs"]},
+  {"co":"GSK","trend":"mixed","items":["$13.75B of acquisitions in 2026 (Nuvalent $10.6B, lung cancer)","About a dozen AI/ML deals; sweet spot is $2–4B near-market drugs","Paused enrollment in all studies of its Hansoh-licensed antibody-drug conjugate to look into a sepsis safety concern"]},
+  {"co":"Amgen","trend":"up","items":["$500M upfront, up to $7.1B in total, for a broad siRNA pact with Soufflé Therapeutics"]},
+  {"co":"AbbVie","trend":"up","items":["$150M upfront for a Phase 3 GLP-1/GIP obesity drug from China; its second move in obesity after Gubra"]},
+  {"co":"Gilead","trend":"up","items":["CAR-T approved by FDA in multiple myeloma; will compete with J&J/Legend's Carvykti","Bought a drug from Tentarix"]},
+  {"co":"Novartis","trend":"down","items":["Ianalumab failed a Phase 3 as first-line therapy for an immune blood disorder"]},
   {"co":"Pfizer","trend":"down","items":["Eliquis patent loss: $12.5B revenue hit through 2028","Entering in-vivo CAR-T via Starna Therapeutics license (up to $2.6B)"]},
   {"co":"Biogen","trend":"mixed","items":["Lupus drug failed two Phase 3s in systemic lupus, succeeded in skin lupus → will file with FDA"]},
   {"co":"Isomorphic Labs","trend":"up","items":["Record $5B Series C (~$50B valuation); first human trial still pending"]},
@@ -26,6 +31,15 @@
   {"co":"Denali","trend":"up","items":["Will seek accelerated approval for a rare-disease drug after a Phase 1/2 win"]}
  ],
  "weeks": [
+  {"date":"2026-12-26","title":"RNA deals close out the year; first mRNA cancer vaccine heads to the FDA","points":[
+   ["Amgen pays $500M upfront for a broad siRNA pact with Soufflé (up to $7.1B)","https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/"],
+   ["AstraZeneca licenses SpliSense's inhaled RNA therapy (up to $440M)","https://endpoints.news/astrazeneca-licenses-israeli-startups-inhaled-rna-therapy/"],
+   ["AbbVie adds a Phase 3 GLP-1/GIP obesity drug from China ($150M upfront)","https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/"],
+   ["First mRNA cancer vaccine gets FDA priority review; approval could come next summer","https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/"],
+   ["AstraZeneca and MacroGenics abandon PD-1×CTLA-4 bispecifics","https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/"],
+   ["Gilead's CAR-T approved in multiple myeloma, taking on Carvykti","https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/"],
+   ["GSK pauses new enrollment for a key ADC over a sepsis concern","https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/"],
+   ["FDA proposes the biggest cut to clinical-trial paperwork since 1987","https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/"]]},
   {"date":"2026-12-19","title":"Anthropic launches Claude Conjectures; biopharma's winners and losers","points":[
    ["Anthropic released hundreds of AI-generated research ideas ('Claude Conjectures') + up to $100M in grants to test them","https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/"],
    ["Novo's CagriSema approved; pricing aggressively","https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/"],
