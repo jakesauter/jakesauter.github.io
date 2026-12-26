@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-26",
+  "posted": "2026-12-25",
+  "url": "https://www.linkedin.com/posts/kevin-a-scott-b4953850_drugdiscovery-medicinalchemistry-fda-share-7542353778260369408-IUBK/",
+  "title": "FDA approved 61 new drugs in 2026, 38 of them small molecules, by one chemist's count",
+  "author": "Kevin A. Scott",
+  "cat": "industry",
+  "why": "Up from 46 in 2025; the list includes the first approved PROTAC (vepdegestrant) and a RAS(ON) molecular glue (daraxonrasib), so degraders and glues now have approved examples. The split is the author's own tally.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/peytonks_if-youre-looking-to-expand-your-knowledge-share-7541872356668006400-q3rd/",
+  "title": "Cypress-1: biological language model for judging new viral variants, Valthos",
+  "author": "Peyton S. and Hayden Metsky (Valthos)",
+  "cat": "ai-drug",
+  "why": "From a single H5N1 hemagglutinin sequence held out of training, the team tested whether it finds the regions that stay the same as the virus evolves; it also predicts mutation effects on viral fitness.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/prashant-5ingh_difference-responsebiology-singlecell-share-7539649385136156672-pEaS/",
+  "title": "Batch and timepoint confounded in single-cell data: compare paired changes instead of correcting",
+  "author": "Prashant Singh",
+  "cat": "singlecell",
+  "why": "Pseudobulk per patient and timepoint, then compare the before/after change in responders vs non-responders, so a batch shift shared by both groups cancels; effects common to all patients cancel too.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-14",
+  "url": "https://www.linkedin.com/posts/priti-hegde-1765b661_while-cell-therapies-have-the-potential-to-share-7538261783925440512-p9G9/",
+  "title": "Day 0 serum IL-15 linked to CAR-T neurotoxicity and non-relapse deaths, Kite and Penn",
+  "author": "Priti Hegde (Kite Pharma)",
+  "cat": "industry",
+  "why": "A single serum cytokine tracks how strong the pre-treatment chemotherapy was and is linked to serious complications; a practical example of a cytokine biomarker that could guide dosing.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-25",
+  "url": "https://www.linkedin.com/posts/koushik-howlader-aaa53750_aaai2027-machinelearning-computationalbiology-share-7542306214861463552-taNd/",
+  "title": "bioMoR: biology-guided recursive transformer for genomic data, AAAI 2027 oral",
+  "author": "Koushik Howlader",
+  "cat": "ml",
+  "why": "Builds biological knowledge into a Mixture-of-Recursions model to learn more effectively from genomic data; the project page is linked in the post.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
   "posted": "2026-12-26",
   "url": "https://www.linkedin.com/posts/chang-hoon-cho-b324154_immunology-regulatorytcells-bcells-share-7542536649487069184-6Y_7/",
   "title": "Synapse-seq: image-confirmed touching cells, then RNA-seq of both, Cell Press paper",
