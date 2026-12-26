@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-25",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/samuelsledzieski_an-early-christmas-present-from-the-team-share-7541651798193950720-EgFS/",
+  "title": "Promera-2: open-source nanobody (VHH) design model, Divergence Labs",
+  "author": "Samuel Sledzieski (Divergence Labs)",
+  "cat": "ai-drug",
+  "why": "Open code and preprint for designing nanobodies; the team reports binders for 15 of 17 targets with about 13% of designs working from only 24 tries each.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-25",
+  "url": "https://www.linkedin.com/posts/djorkclevert_eleven-years-ago-at-nips-2015-i-introduced-share-7542371632015917056-jpvt/",
+  "title": "Generalized Tensor Factor Networks: clustering across many assay dimensions, Pfizer",
+  "author": "Djork-Arné Clevert (Pfizer)",
+  "cat": "ml",
+  "why": "Extends biclustering (FABIA/RFN) to screens with time, dose, perturbation and cell-line axes at once, finding clusters without hand-set thresholds; shown on a DNA-encoded library screen.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/avnerschlessinger_new-preprint-from-the-lab-led-by-our-talented-share-7540917864707375104-vjwr/",
+  "title": "FragPro: ML tool that splits PROTACs into warhead, linker and E3 ligand, Mount Sinai",
+  "author": "Avner Schlessinger (Icahn Mount Sinai)",
+  "cat": "ai-drug",
+  "why": "bioRxiv preprint with an interactive app to review the splits, aimed at curating large PROTAC datasets for ML-guided degrader design.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/posts/suk-h-980979163_proteindesign-biomineralization-materialsscience-share-7541962022977163265-UkeZ/",
+  "title": "Designed proteins that control mineral growth, two Science papers, Baker lab",
+  "author": "Suk H.",
+  "cat": "ai-drug",
+  "why": "Deep-learning-designed protein rings and sheets template bone mineral (hydroxyapatite) and choose which metal-oxide phase forms, moving protein design from binding to building materials.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/tamim-ahsan-826875166_spatialbiology-singlecell-multiomics-share-7539115502137221121-SKjq/",
+  "title": "Adversity-linked cell-type changes in psychiatric brain: snRNA, snATAC and Visium, preprint",
+  "author": "Tamim Ahsan (University of Sydney)",
+  "cat": "singlecell",
+  "why": "Single-nucleus RNA, chromatin and spatial data from 91 post-mortem orbitofrontal cortex samples, grouped by adversity history instead of diagnosis; a worked example of multi-omic, layer-aware case design.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-25",
   "posted": "2026-12-18",
   "url": "https://www.linkedin.com/posts/david-walker-13096a2_107-ai-derived-drug-candidates-in-phase-share-7539699918345699328-uZMa/",
   "title": "Audit of 107 AI-derived drug candidates: no phase 2 advantage so far",
