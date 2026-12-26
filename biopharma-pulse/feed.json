@@ -1,5 +1,55 @@
 [
  {
+  "added": "2026-12-26",
+  "posted": "2026-12-26",
+  "url": "https://www.linkedin.com/posts/chang-hoon-cho-b324154_immunology-regulatorytcells-bcells-share-7542536649487069184-6Y_7/",
+  "title": "Synapse-seq: image-confirmed touching cells, then RNA-seq of both, Cell Press paper",
+  "author": "Chang-Hoon Cho (Digmbio)",
+  "cat": "singlecell",
+  "why": "Sorts physically interacting cell pairs by image and profiles both; in human spleen organoids it points to regulatory T cells suppressing B cells by killing them, with a link to lupus.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-14",
+  "url": "https://www.linkedin.com/posts/b%C3%A9r%C3%A9nice-benayoun-a374a74b_naturecommunications-resource-ovarian-share-7538281412550877184-GUST/",
+  "title": "Mouse menopause models compared, with a Shiny single-cell atlas, Nature Communications",
+  "author": "Bérénice Benayoun (USC)",
+  "cat": "singlecell",
+  "why": "Compares ageing, chemical and genetic models by histology, hormones and single-cell RNA-seq; ovarian immune cells rise in some models and fall in another, and the data, scripts and Shiny app are public.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-15",
+  "url": "https://www.linkedin.com/posts/mikhail-karchevskiy_kaggle-goldmedal-machinelearning-share-7538668596487548928-lRcj/",
+  "title": "Naming molecules from mass spectra: gold-medal write-up, Enveda CASMI 2026 on Kaggle",
+  "author": "Michael Karchevskiy",
+  "cat": "ml",
+  "why": "Detailed write-up of a 23rd-of-7,425 retrieval and ranking pipeline; the team says top-25 recall for molecules missing from its catalog rose from 24% to 56% on its own validation set.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/moritzthuening_were-pushing-every-day-to-make-drug-discovery-share-7541558275993944064-JT0N/",
+  "title": "TT-Bio: protein folding and binder design on a local Tenstorrent workstation",
+  "author": "Moritz Thüning (Tenstorrent)",
+  "cat": "ai-drug",
+  "why": "A non-NVIDIA route to running structure prediction models locally; the vendor claims thousands of predictions per hour on its QuietBox 2 and shares benchmarks and a three-command setup.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-20",
+  "url": "https://www.linkedin.com/posts/alberto-espay-9a834758_reader-beware-an-exploratory-finding-does-share-7540505371392782336-P7Be/",
+  "title": "Buntanetap in Parkinson's: a neurologist questions Annovis Bio's \"44% slower decline\" claim",
+  "author": "Alberto Espay",
+  "cat": "industry",
+  "why": "He notes the 523-person trial missed its primary endpoint and the new figure comes from a later exploratory biomarker subgroup; a useful example of how post-hoc subgroups can mislead.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-25",
   "posted": "2026-12-23",
   "url": "https://www.linkedin.com/posts/samuelsledzieski_an-early-christmas-present-from-the-team-share-7541651798193950720-EgFS/",
