@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-26",
+  "posted": "2026-12-26",
+  "url": "https://www.linkedin.com/posts/marvellousajala_neurips2026-aidrugdiscovery-cheminformatics-ugcPost-7542690606268116992-o3g6/",
+  "title": "Virtual screening: how you evaluate matters more than which model, NeurIPS workshop",
+  "author": "Marvellous Ajala",
+  "cat": "ml",
+  "why": "Argues that claims like 'classical beats deep learning' and inflated scores from data splits come from the evaluation set-up, not the model, and proposes tests that match real screening decisions; a second paper benchmarks LLMs for malaria drug discovery.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/sid-sridharan-4a03a014_trimming-antigen-space-for-t-cell-receptors-share-7541416325722607616-YG_9/",
+  "title": "TRIM: generating candidate peptides for a given T cell receptor",
+  "author": "Sid Sridharan (sharing Luming Yang et al.)",
+  "cat": "ai-drug",
+  "why": "A TCR-conditioned generative model proposes new peptide targets instead of only scoring known ones; 15 of 26 tested candidates activated T cells in the lab, useful for TCR therapy and autoimmune target work.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-13",
+  "url": "https://www.linkedin.com/posts/yujia-guo-6738a0203_neurips2026-ml4molecules-aiforscience-share-7537735958662713344-seYs/",
+  "title": "Scoring AI-suggested synthesis routes with chemist feedback, Aalto and AstraZeneca (JCIM)",
+  "author": "Yujia Guo",
+  "cat": "ai-drug",
+  "why": "Combines large-scale pretraining with expert chemists' judgments to flag which proposed routes are feasible; the post says it is now used in AstraZeneca's synthesis planning.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-26",
+  "url": "https://www.linkedin.com/posts/adrian-liston-0157a983_this-paper-gets-my-award-for-best-paper-of-share-7542657585087258625-7iLw/",
+  "title": "T cells do enter the healthy brain: CAR T barcoding study (Xie et al.)",
+  "author": "Adrian Liston",
+  "cat": "general",
+  "why": "Using the CAR T cells' own TCR repertoire as a barcode, the study shows many separate T cell entries into healthy brain tissue rather than a few expanding clones; a neuroimmunology professor calls it his paper of the year.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
+  "posted": "2026-12-26",
+  "url": "https://www.linkedin.com/posts/andresklein_genetics-genomics-epigenetics-share-7542576324310331392-3aeY/",
+  "title": "Blood-brain barrier actively imports 92 plasma proteins, impaired early in Alzheimer's models (Cell)",
+  "author": "Andrés D. Klein",
+  "cat": "general",
+  "why": "A click-chemistry proteomics screen tracked labeled blood proteins into the brain and to specific cell types (APOA1 to astrocytes); this import drops before the barrier breaks down, a possible route for peripheral therapies.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-26",
   "posted": "2026-12-25",
   "url": "https://www.linkedin.com/posts/kevin-a-scott-b4953850_drugdiscovery-medicinalchemistry-fda-share-7542353778260369408-IUBK/",
   "title": "FDA approved 61 new drugs in 2026, 38 of them small molecules, by one chemist's count",
