@@ -1,5 +1,25 @@
 [
  {
+  "added": "2026-12-27",
+  "posted": "2026-12-26",
+  "url": "https://www.linkedin.com/posts/jamesbalamuta_rstats-webr-python-share-7542712225275392000-ezCv/",
+  "title": "Quarto live-code extensions updated: run R and Python in the reader's browser, no server",
+  "author": "James Balamuta",
+  "cat": "tools",
+  "why": "New versions of quarto-webr, quarto-pyodide and quarto-panelize let readers change a number in a report's R or Python code and rerun it on the page, now with full-window cells, self-checking exercises and experimental sliders; a light alternative to Shiny for small interactive reports.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-27",
+  "url": "https://www.linkedin.com/posts/drockit_claude-just-created-a-tiny-ai-model-that-share-7542892525058125824-gu_D/",
+  "title": "Looped Weight-Space Programming: an LLM writes a small transformer's weights directly, no training (arXiv)",
+  "author": "Dmitry Rokityanskiy (sharing Elsayed et al.)",
+  "cat": "ml",
+  "why": "The hand-written network solves every test maze while normal training of the same design solves none, and the recipe works on eight more puzzle-style benchmarks; not biology, but a new way to turn a known algorithm into a model, with open code.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-26",
   "posted": "2026-12-26",
   "url": "https://www.linkedin.com/posts/marvellousajala_neurips2026-aidrugdiscovery-cheminformatics-ugcPost-7542690606268116992-o3g6/",
