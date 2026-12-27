@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-27",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/ianpeikon_identification-of-neu1-and-kdsr-as-glucosylceramidase-share-7541389098104664064-apmL/",
+  "title": "Optical pooled CRISPR screen finds NEU1 and KDSR as GBA enzyme modifiers, Cajal Therapeutics (bioRxiv)",
+  "author": "Ian Peikon",
+  "cat": "imaging",
+  "why": "An imaging-based pooled CRISPR screen (each cell's knockout read out under the microscope) found two genes that change glucosylceramidase activity, a lead for GBA Parkinson's, which has no disease-modifying drug; a working example of image-readout screening in early discovery.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-16",
+  "url": "https://www.linkedin.com/posts/omar-abdel-wahab-236146130_excited-to-present-the-peer-reviewed-version-share-7539008833201852416-Q4Ul/",
+  "title": "Bone marrow microenvironment in myelodysplastic syndromes vs. healthy age-matched marrow, MSK (Nature)",
+  "author": "Omar Abdel-Wahab",
+  "cat": "singlecell",
+  "why": "Peer-reviewed Nature paper from Sloan Kettering mapping the cell 'ecology' of MDS bone marrow against normal aged marrow and how it links to disease and immunity; a reference for marrow single-cell and spatial work.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-27",
+  "url": "https://www.linkedin.com/posts/martijimenezmausbach_multiomics-alzheimers-evoke-share-7542875290251751424-50Ff/",
+  "title": "Semaglutide in early Alzheimer's: multi-omics immune profiling in a randomised trial, Novo Nordisk (eBioMedicine)",
+  "author": "Martí Jiménez Mausbach",
+  "cat": "singlecell",
+  "why": "Described as the first randomised trial to combine single-cell RNA-seq, T-cell profiling, proteomics and fluid biomarkers in CSF and blood to study a drug's mechanism; it saw about 10% lower CSF p-tau and calmer NK and CD8 T cells, but the larger EVOKE trials showed no clinical benefit.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/sid-sridharan-4a03a014_online-search-augmented-reinforcement-post-training-share-7541418523588222977-gZ_H/",
+  "title": "SARP: search plus reinforcement post-training for all-atom protein design, Baker lab",
+  "author": "Sid Sridharan",
+  "cat": "ai-drug",
+  "why": "Tunes a pretrained all-atom protein generator toward binding and activity goals using the best designs found by search; enzyme design successes rose from 11 to 42 per 100 designs, with gains on small-molecule and DNA binders too.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-26",
+  "url": "https://www.linkedin.com/posts/benfauber_big-congrats-to-my-colleagues-kelvin-lee-share-7542616696579108865-z4I4/",
+  "title": "χ₀ (Chi) atomic models from NVIDIA: open weights and code, faster than UMA",
+  "author": "Ben Fauber",
+  "cat": "ai-drug",
+  "why": "New family of machine-learned atomic models said to run 5 to 10 times faster than Meta's UMA with higher accuracy, aimed at ligand-protein affinity, conformer generation and strain energy; weights and code are public.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
   "posted": "2026-12-26",
   "url": "https://www.linkedin.com/posts/jamesbalamuta_rstats-webr-python-share-7542712225275392000-ezCv/",
   "title": "Quarto live-code extensions updated: run R and Python in the reader's browser, no server",
