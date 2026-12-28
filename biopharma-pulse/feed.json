@@ -1,6 +1,36 @@
 [
  {
   "added": "2026-12-28",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/khandan-keyomarsi-05a4a01_breastcancer-cdk46inhibitors-erk-share-7543351051450482688-Kkrz/",
+  "title": "FOSL1/ESR1 signature flags ERK-dependent, CDK4/6 inhibitor-resistant breast cancer, MD Anderson (Cancer Research)",
+  "author": "Khandan Keyomarsi",
+  "cat": "singlecell",
+  "why": "Single-cell RNA-seq of 18 metastatic biopsies (83,222 cells) showed resistant tumors losing the estrogen receptor and gaining FRA1; the two-gene ratio tracked with shorter progression-free survival in three cohorts, a clear example of single-cell data leading to a simple biomarker and a drug target. Not yet tested prospectively.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-18",
+  "url": "https://www.linkedin.com/posts/cesardelafuentenunez_some-bacteria-can-survive-inside-the-very-share-7539657018782142464-7hZe/",
+  "title": "ApexDuo: AI-designed peptide antibiotics that also enter human cells, Penn (Nature Chemical Biology)",
+  "author": "César de la Fuente",
+  "cat": "ai-drug",
+  "why": "The model generated 50 million peptides and 47 of the 52 tested inhibited at least one bacterial strain; the lead cut Staph aureus inside macrophages by up to 1,000-fold in the lab, showing two functions can be designed in from the start. Preclinical only.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/mickaelcanouil_2026-my-open-source-projects-ugcPost-7543258851395952641-4IQr/",
+  "title": "NACHO 3 for NanoString quality control in R, plus new Quarto and Typst chart and table tools",
+  "author": "Mickaël Canouil",
+  "cat": "tools",
+  "why": "A year-end roundup from one developer: NACHO 3 is on CRAN with an updated app and Quarto report, Gribouille brings ggplot2-style charts to Typst, and Quarto Wizard manages extension versions in Positron and VS Code.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
   "posted": "2026-12-15",
   "url": "https://www.linkedin.com/posts/claude-tschopp-0087773b_great-news-following-ilaris-another-antibodyto-share-7538608562357444608-pM7M/",
   "title": "FDA approves Novartis' Khondaya (ianalumab), first targeted drug for Sjögren's disease",
