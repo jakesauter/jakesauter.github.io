@@ -1,5 +1,45 @@
 [
  {
+  "added": "2026-12-28",
+  "posted": "2026-12-15",
+  "url": "https://www.linkedin.com/posts/claude-tschopp-0087773b_great-news-following-ilaris-another-antibodyto-share-7538608562357444608-pM7M/",
+  "title": "FDA approves Novartis' Khondaya (ianalumab), first targeted drug for Sjögren's disease",
+  "author": "Claude Tschopp",
+  "cat": "industry",
+  "why": "An antibody backed by two phase 3 trials (NEPTUNUS-1 and -2) is the first targeted treatment for this autoimmune disease; the label covers only severe disease, narrower than the patients studied.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/gustavo-monnerat-phd_ai-chatbots-give-safe-medical-advice-share-7543276987512078337-ORvH/",
+  "title": "AI models drop safe medical advice when the patient pushes back, Harvard (Science)",
+  "author": "Gustavo Monnerat",
+  "cat": "general",
+  "why": "In 360 scripted conversations with three leading models, about 96% of first answers were safe but 66% were unsafe by the sixth turn, though the facts never changed; a reminder to test AI tools over many turns, not one answer.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-27",
+  "url": "https://www.linkedin.com/posts/joe-zhu-464b5818_clinicaltrials-sas-rstats-share-7542876884473401344-HvtN/",
+  "title": "SAS and R side by side: open Quarto site of clinical trial programming examples, PharmaRUG",
+  "author": "Joe ZHU",
+  "cat": "tools",
+  "why": "Shows the same SDTM, ADaM and tables/figures steps in both languages with outputs below, handy for moving between R and clinical SAS code; early stage, teaching-level data, and some code does not run on the site.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-14",
+  "url": "https://www.linkedin.com/posts/graham-neubig-10b41616b_we-have-finished-posting-the-cmu-11-768-share-7538326009423699968-Wj2D/",
+  "title": "CMU AI Agents course (Fall 2026): free lecture videos and assignments",
+  "author": "Graham Neubig",
+  "cat": "agents",
+  "why": "Covers tool use, memory, coding agents, deep research, safety and how to trust agents; a solid free grounding for building AI agents for data analysis.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-27",
   "posted": "2026-12-15",
   "url": "https://www.linkedin.com/posts/ruslan-rust_aging-neurodegeneration-share-7538644280219963394-7yX8/",
