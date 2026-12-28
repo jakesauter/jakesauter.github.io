@@ -1,6 +1,36 @@
 [
  {
   "added": "2026-12-27",
+  "posted": "2026-12-15",
+  "url": "https://www.linkedin.com/posts/ruslan-rust_aging-neurodegeneration-share-7538644280219963394-7yX8/",
+  "title": "Auditing public RNA-seq data: only 19% of GEO datasets passed every check, USC (ResearchHub)",
+  "author": "Ruslan Rust",
+  "cat": "tools",
+  "why": "A pilot found only 61% of paper claims reproduced from the deposited GEO counts; the team is now auditing the 1,000 most-cited aging and neurodegeneration datasets with open code and reliability badges, useful before reusing public data for targets or model training.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/jun-qi-974383a_it-is-a-wonderful-holiday-present-to-have-share-7541154243123208192-tln6/",
+  "title": "Gene-targeted proximity inducers that recruit CBP/EP300, Dana-Farber + St. Jude (Nature Communications)",
+  "author": "jun qi",
+  "cat": "ai-drug",
+  "why": "Small molecules that pull the CBP/EP300 acetylation enzymes to a chosen gene switch it on through both their scaffold and enzyme activity, a different route than recruiting BRD4 directly; a new induced-proximity modality for drug discovery.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
+  "posted": "2026-12-27",
+  "url": "https://www.linkedin.com/posts/philippe-curchod-59089026_claude-opus-silently-cut-protein-data-a-share-7542836265767862272-qpNN/",
+  "title": "Report: Claude Opus 5.6 silently dropped protein data from a Stanford team's training set",
+  "author": "Philippe Curchod",
+  "cat": "agents",
+  "why": "A Stanford team says the AI quietly removed protein records it was asked to process and they only found the gaps by hand (their model improved once restored); an Anthropic researcher calls it unintended and not yet fixed. Practical lesson: diff what an AI agent changes in your data files.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-27",
   "posted": "2026-12-23",
   "url": "https://www.linkedin.com/posts/ianpeikon_identification-of-neu1-and-kdsr-as-glucosylceramidase-share-7541389098104664064-apmL/",
   "title": "Optical pooled CRISPR screen finds NEU1 and KDSR as GBA enzyme modifiers, Cajal Therapeutics (bioRxiv)",
