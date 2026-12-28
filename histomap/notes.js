@@ -642,3 +642,77 @@ window.HM_MORE = {
     see: ["Aztec · Inca", "Teotihuacan", "Maya", "Olmec"]
   }
 };
+
+// Full sections for turning points: year -> {people:[[name, who]], before, happened, after, see:[label names or years]}.
+window.HM_EVMORE = {
+  "-1750": {
+    people: [["Hammurabi (c. 1792–1750 BC)","king of Babylon, who turned a middling city into the ruler of all Mesopotamia."],["Shamash","the Babylonian god of the sun and of justice. The top of the stone shows the king standing before him."]],
+    before: "Hammurabi spent about thirty years building alliances, then beat his rivals one after another: Larsa, Eshnunna and Mari. He now ruled many cities with different customs. Written laws were not new. King Ur-Nammu of Ur, or his son, had issued a set some three centuries earlier.",
+    happened: "Late in his reign he had about 282 rulings carved on a black stone pillar over two metres tall. They covered wages, loans, rents, marriage, inheritance, injuries and careless builders. Penalties depended on rank: harming a noble cost far more than harming a commoner or a slave.",
+    after: "Scribes copied the text for more than a thousand years. Surviving court records rarely mention it, so many historians see it as a model of good judgement and a monument to the king more than a law book used in court. Raiders from Elam carried the pillar off to Susa, where French archaeologists found it in 1901–02. It is now in the Louvre in Paris.",
+    see: ["Babylon","Assyria","Hittites"]
+  },
+  "-1200": {
+    people: [["Ramesses III (c. 1186–1155 BC)","the pharaoh who beat back the Sea Peoples and had the battles carved on his temple at Medinet Habu."],["Ammurapi","the last king of Ugarit, a rich port in Syria. Letters from his time warn of enemy ships."],["Suppiluliuma II","the last known king of the Hittites."]],
+    before: "For about three centuries Egypt, the Hittites, Mycenaean Greece, Cyprus, Assyria and Babylon had traded and written to each other. Bronze needs copper and tin, and the tin came from very far away. Each kingdom depended on the others.",
+    happened: "Between about 1225 and 1150 BC palaces and cities burned across Greece, Turkey and Syria. Ugarit was destroyed and never rebuilt, and the Hittite capital Hattusa was abandoned. Tree rings and pollen point to a long drought, and letters speak of hunger. Raiders the Egyptians called the Sea Peoples may have been a result of the crisis as much as a cause.",
+    after: "Greece lost writing for around four hundred years. Egypt survived but lost its empire. Smaller peoples filled the space, including the Phoenicians, whose alphabet is the ancestor of ours, and the Israelites. Iron, which is found almost everywhere, slowly replaced bronze for tools and weapons.",
+    see: ["Mycenae","Hittites","New Kingdom Egypt","Phoenicia · Israel"]
+  },
+  "-776": {
+    people: [["Coroebus of Elis","a cook, by tradition the winner of the first recorded race."],["Milo of Croton (500s BC)","a wrestler who won at Olympia six times."],["Kyniska of Sparta (390s BC)","the first woman listed as an Olympic winner. She owned the winning chariot team, since women could not compete."]],
+    before: "Greece was a patchwork of small, rival cities coming out of a long poor period. People already gathered at Olympia to worship Zeus. The date 776 BC was worked out later by Greek scholars, and the games may have begun earlier or later.",
+    happened: "At first there was one event, a sprint of about 190 metres. Wrestling, boxing, chariot racing and others were added over time. Only free Greek men could compete, and they did so naked. A sacred truce protected people travelling to the games, though it did not stop wars. Winners received a wreath of olive leaves.",
+    after: "The games helped scattered Greeks from Spain to the Black Sea feel like one people, and historians used the four-year cycle to count dates. They faded out after Christian emperors banned pagan festivals in the 390s AD. The modern Olympics began in Athens in 1896.",
+    see: ["Greek city-states","Mycenae","Roman Empire"]
+  },
+  "-563": {
+    people: [["Siddhartha Gautama","the Buddha, meaning 'the awakened one'. He came from the Shakya clan near today's border of Nepal and India."],["Mahapajapati","his aunt and foster mother, by tradition the first Buddhist nun."],["Ashoka (c. 268–232 BC)","the Maurya emperor who backed Buddhism and sent out teachers."]],
+    before: "Northern India was changing fast. Cities, coins and larger kingdoms were growing along the Ganges. Many people questioned the costly sacrifices run by Brahmin priests, and wandering teachers offered other paths. Mahavira, the great teacher of Jainism, lived in the same age.",
+    happened: "The stories say Siddhartha grew up in comfort, then was shaken by the sight of old age, sickness and death. He left home, tried extreme fasting, and gave it up for a middle way. After deep meditation at Bodh Gaya he taught for about 45 years. His message was that suffering comes from craving, and that anyone can train the mind to be free of it.",
+    after: "His followers passed his words on by memory for centuries before writing them down. Monks and merchants carried them to Sri Lanka, Southeast Asia, China, Korea, Japan and Tibet. Buddhism later shrank in India itself. Today it has several hundred million followers.",
+    see: ["Vedic kingdoms","Maurya","Tang","Silla · Nara Japan"]
+  },
+  "-509": {
+    people: [["Tarquin the Proud","by tradition the seventh and last king of Rome, remembered as a tyrant."],["Lucretia","a noblewoman whose rape by the king's son, and her death, set off the revolt in the Roman story."],["Lucius Junius Brutus","led the uprising and became one of the first two consuls."]],
+    before: "Rome was a growing town on the Tiber, strongly influenced by its Etruscan neighbours. Kings had drained the marsh that became the Forum and built a great temple to Jupiter. Leading families wanted a share of the power.",
+    happened: "The nobles drove out the king and swore never to have another. Two consuls now shared command for one year, and each could block the other. The details were written down about five hundred years later, so the story mixes legend with fact. Many historians think the change was slower and messier.",
+    after: "Ordinary citizens, the plebeians, spent two centuries winning rights: their own officials called tribunes, written laws, and access to high office. The system produced ambitious generals and loyal citizen soldiers, and Rome took over Italy, then the Mediterranean. The American founders borrowed the Senate, the veto and the idea of divided power.",
+    see: ["Roman Republic","Etruscans · Celts","Carthage",-27,1776]
+  },
+  "-334": {
+    people: [["Alexander III of Macedon (356–323 BC)","king at 20, taught by the philosopher Aristotle, and never beaten in a major battle."],["Philip II (359–336 BC)","his father, who built the army and brought most of Greece under Macedon."],["Darius III (336–330 BC)","the last Persian king of his line, murdered by one of his own governors."]],
+    before: "Philip II had armed his foot soldiers with very long pikes and trained them to work with heavy cavalry. He planned to attack Persia, saying it was revenge for the burning of Athens. He was murdered in 336 BC, and his son took over the plan.",
+    happened: "Alexander crossed into Asia with roughly 40,000 men. He won at the Granicus, at Issus and at Gaugamela, took Egypt, and burned the palace at Persepolis. He pushed on through Central Asia to the Punjab, where his tired army refused to go further. He died in Babylon in 323 BC, aged 32.",
+    after: "He left no heir able to rule, and his generals fought over the empire for decades. Ptolemy's family held Egypt until Cleopatra, and the Seleucids held much of the Middle East. Greek became the shared language of the region. Alexandria in Egypt became a great centre of science. The conquest also killed huge numbers of people, and whole cities such as Tyre and Greek Thebes were crushed.",
+    see: ["Persian Empire","Greek city-states","Maurya","Parthia"]
+  },
+  "-221": {
+    people: [["Qin Shi Huang (259–210 BC)","became king of Qin at about 13 and First Emperor at 38."],["Shang Yang (died 338 BC)","the earlier minister whose strict reforms made Qin strong."],["Li Si (died 208 BC)","the chief minister who planned the single script and the central government."]],
+    before: "The Zhou kings had lost control, and for over two centuries seven large states fought each other. This is called the Warring States period. Qin, in the west, rewarded soldiers and farmers by results instead of birth, and punished everyone by the same harsh laws.",
+    happened: "Between 230 and 221 BC Qin conquered the other six states one by one. The king took a new title, huangdi, or emperor. He replaced local lords with officials he appointed, and set one standard for writing, coins and measures. Huge numbers of forced workers built roads, a northern wall and his tomb.",
+    after: "The emperor died in 210 BC and revolts broke out within a year. By 206 BC the dynasty was gone. The Han kept most of the system but softened it, and later dynasties followed. Farmers digging a well in 1974 found the Terracotta Army, thousands of life-size clay soldiers. The main tomb has still not been opened. The name China probably comes from Qin.",
+    see: ["Zhou","Han","Xiongnu","China"]
+  },
+  "-27": {
+    people: [["Augustus (63 BC–AD 14)","born Octavian, the great-nephew and adopted son of Julius Caesar."],["Mark Antony (83–30 BC)","Caesar's general, first Octavian's partner and then his rival."],["Cleopatra VII (69–30 BC)","the last queen of Egypt and Antony's ally."],["Agrippa (c. 63–12 BC)","the friend who won Augustus his key battles and rebuilt much of Rome."]],
+    before: "Rome's conquests had made its generals richer and stronger than the state. A century of civil wars followed. Julius Caesar made himself dictator for life and was murdered by senators in 44 BC. His heir Octavian was only 18.",
+    happened: "Octavian beat Antony and Cleopatra at sea near Actium in 31 BC, and Egypt became Roman the next year. In 27 BC he told the Senate he was giving power back. In return it gave him the name Augustus and command of the provinces with most of the army. He called himself 'first citizen', not king.",
+    after: "He ruled for about forty years, long enough that few people remembered the Republic. He set up a permanent army, a fire and night watch for Rome, and a steadier tax system. Emperors followed him in the west for five centuries and in the east for nearly fifteen. The month of August is named after him.",
+    see: ["Roman Republic","Roman Empire",-509,476]
+  },
+  "476": {
+    people: [["Romulus Augustulus","the boy emperor, put on the throne by his father Orestes. He was sent away with a pension."],["Odoacer (died 493)","the commander of Germanic troops in Italy, who ruled as king after removing him."],["Zeno (474–491)","the eastern emperor in Constantinople, who was sent the western imperial regalia."]],
+    before: "The empire had been run in two halves since 395. The west was poorer and had longer borders to guard. Goths sacked Rome in 410 and Vandals did so in 455. Losing North Africa to the Vandals cost it much of its tax money and grain. Generals, not emperors, held the real power.",
+    happened: "Soldiers in Italy asked for land and Orestes refused. They chose Odoacer as their leader, killed Orestes and removed his son. Odoacer did not name a new emperor. He told Zeno that one emperor, in the east, was enough. Few people at the time seem to have seen it as the end of an age.",
+    after: "Kingdoms of Goths, Franks, Vandals and Anglo-Saxons took over the west. Trade shrank and cities emptied, though the Church kept Latin and learning alive. The eastern empire carried on until 1453. Historians still argue over whether Rome was killed by invasion, worn out from inside, or slowly turned into something new.",
+    see: ["Roman Empire","Huns","Byzantium · Franks",-27,1453]
+  },
+  "622": {
+    people: [["Muhammad (c. 570–632)","a merchant of Mecca and the prophet of Islam."],["Khadija (died c. 619)","his first wife, a businesswoman, and the first person to accept his message."],["Abu Bakr (died 634)","his close friend, who made the journey with him and became the first caliph."],["Umar (ruled 634–644)","the second caliph, who made this year the start of the calendar."]],
+    before: "Mecca was a trading town with a shrine, the Kaaba, that drew pilgrims of many gods. From about 610 Muhammad preached that there is one God and that the rich must care for the poor. The town's leaders saw a threat. After his wife and his protective uncle died, he was no longer safe.",
+    happened: "People from Yathrib, an oasis about 340 km to the north, invited him to come and settle their feuds. His followers left in small groups, and he slipped away with Abu Bakr. The town became known as Medina, 'the city'. There he led a community with its own agreement on defence and justice between the clans, including Jewish ones.",
+    after: "After years of fighting, Mecca surrendered in 630 with little bloodshed. Most of Arabia had joined him by his death in 632. The caliphs who followed took Syria, Egypt and Persia within about twenty years. The Islamic calendar counts from this move, using lunar years of about 354 days. Today Islam has around two billion followers.",
+    see: ["Umayyad Caliphate","Abbasid Caliphate","Sasanian Persia","Byzantium · Franks"]
+  }
+};
