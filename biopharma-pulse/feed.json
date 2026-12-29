@@ -1,5 +1,45 @@
 [
  {
+  "added": "2026-12-29",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/ruslan-rust_from-slides-to-atlas-in-minutes-adaptive-share-7543414388670619649-51NR/",
+  "title": "DEPTH and FathomScan: from brain slides to a quantified 3D mouse atlas in minutes (bioRxiv)",
+  "author": "Ruslan Rust",
+  "cat": "imaging",
+  "why": "DEPTH maps every point of a brain section to the atlas, even when the tissue is torn, with 32% less error than existing automatic registration; FathomScan speeds up slide imaging by predicting focus. Trained on synthetic damaged sections, an idea that could carry over to other tissue imaging. Preprint.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/misha-moldovan-b09b403b3_super-excited-to-share-our-new-preprint-introducing-share-7541580567860129792-jYMc/",
+  "title": "De novo variants in 74,215 family trios point to 65 new candidate disease genes, Harvard (preprint)",
+  "author": "Misha Moldovan",
+  "cat": "general",
+  "why": "A statistical method combines trio studies in seconds without sharing individual variant data, and a browser gives the estimated probability that a given variant explains a patient's condition. Useful for target genetics and variant interpretation. Summary from the author's post.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/heinc_who-owns-a-discovery-that-an-ai-agent-predicted-share-7543592997490356224-oR0P/",
+  "title": "Who owns an AI agent's discovery? Anthropic's patent filing on Claude Conjectures",
+  "author": "Christian Hein",
+  "cat": "agents",
+  "why": "Eight of the 270 AI-generated biology ideas carry a patent notice, and six of them reportedly fall under one application. A former Novartis VP asks what happens to drug discovery if AI companies file before anyone runs the experiment.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
+  "posted": "2026-12-04",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534704501614645249/",
+  "title": "Nanopore sequencing workflow checks cell banks for contaminating viruses in about 26 hours (Scientific Reports)",
+  "author": "Anna Maria Niewiadomska",
+  "cat": "tools",
+  "why": "Total RNA sequencing with host depletion and a run-specific negative control picked up diverse virus classes in deliberately infected cell lines, relevant to biologics and cell therapy safety testing. The post says it may not be ready to replace traditional tests. Summary from the post, which Oxford Nanopore reposted.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-28",
   "posted": "2026-12-28",
   "url": "https://www.linkedin.com/posts/bencekover_i-re-analysed-164-million-cells-across-14-share-7543362200149856256-PB3k/",
