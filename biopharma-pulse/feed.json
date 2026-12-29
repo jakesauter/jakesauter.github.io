@@ -2,6 +2,56 @@
  {
   "added": "2026-12-28",
   "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/bencekover_i-re-analysed-164-million-cells-across-14-share-7543362200149856256-PB3k/",
+  "title": "Mislabelled samples in 8 of 14 large single-cell atlases (Human Cell Atlas, CELLxGENE), with code",
+  "author": "Bence Kövér",
+  "cat": "singlecell",
+  "why": "Compared recorded sex with sex-gene expression across 3,338 patients and 16.4 million cells; an estimated 2.6% of samples per atlas carry the wrong labels. A cheap check to run before reusing public data or training models on it. Blog analysis, not peer reviewed.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/neural-spectral-prediction-for-structure-share-7541214337688985601-Orbk/",
+  "title": "ICEBERG: deep learning model that helps identify unknown metabolites from mass spectra (Nature Methods)",
+  "author": "Broad Institute of MIT and Harvard",
+  "cat": "ml",
+  "why": "Predicts tandem mass spectra from molecular structure and ranks candidate structures for unknown peaks, so identification is less limited by reference libraries; the team reports using it on potential disease biomarkers.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-15",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538677226851155968/",
+  "title": "How myeloma induction drugs change healthy T cells: RNA, protein and chromatin in the same cells, Allen Institute",
+  "author": "Greg Szeto",
+  "cat": "singlecell",
+  "why": "TEA-seq on human T cells treated in vitro with lenalidomide, bortezomib and dexamethasone, alone and combined; the preprint abstract suggests giving the drugs one after another may preserve T cell function better, which matters for CAR-T and bispecifics.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540814328753504258/",
+  "title": "GSK pauses enrollment in all trials of its B7-H4 cancer ADC, mo-rez, over safety",
+  "author": "James Waldron (Fierce Biotech)",
+  "cat": "industry",
+  "why": "Five phase 3 trials in ovarian and endometrial cancer are on hold for new patients while dosing is re-evaluated; Fierce reports GSK is checking for a link to fatal sepsis, which is not confirmed. A setback for a closely watched ADC target.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/ronak-h-shah_bioinformatics-genomics-aiagents-ugcPost-7543393516001853440-G3jV/",
+  "title": "A year of building bioinformatics tools with coding agents: 193 fixes, 57 features in 612 merged changes",
+  "author": "Ronak S.",
+  "cat": "agents",
+  "why": "A computational biology manager's numbers from three real tools: agents made changes fast, but review and release became the bottleneck. Useful for planning tests and release checks around agent-written pipelines.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-28",
+  "posted": "2026-12-28",
   "url": "https://www.linkedin.com/posts/khandan-keyomarsi-05a4a01_breastcancer-cdk46inhibitors-erk-share-7543351051450482688-Kkrz/",
   "title": "FOSL1/ESR1 signature flags ERK-dependent, CDK4/6 inhibitor-resistant breast cancer, MD Anderson (Cancer Research)",
   "author": "Khandan Keyomarsi",
