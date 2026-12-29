@@ -1,6 +1,26 @@
 [
  {
   "added": "2026-12-29",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/deep-mutational-scanning-of-dnmt3a-reveals-share-7541214770159579136-DFw2/",
+  "title": "How the common DNMT3A R882H leukemia mutation makes the protein clump, Broad Institute (Nature Chemical Biology)",
+  "author": "Broad Institute of MIT and Harvard",
+  "cat": "general",
+  "why": "Paired deep mutational scans of the normal and mutant protein show that R882 normally stops DNMT3A from over-assembling, and find second mutations that rescue it. A clear example of using scanning data to work out a cancer mutation's mechanism, which helps target selection.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/jeroenjanssens_cli-datascience-unix-share-7543693529047334912-vDTY/",
+  "title": "Data Science at the Command Line, edition 2.5: free online book with all code re-run",
+  "author": "Jeroen Janssens",
+  "cat": "tools",
+  "why": "The free book on Unix tools for data work now matches current software, with a new Docker image for Intel/AMD and ARM, and it can be read in the terminal with the command uvx dsatcl. Handy for pipeline and server work.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
   "posted": "2026-12-28",
   "url": "https://www.linkedin.com/posts/ruslan-rust_from-slides-to-atlas-in-minutes-adaptive-share-7543414388670619649-51NR/",
   "title": "DEPTH and FathomScan: from brain slides to a quantified 3D mouse atlas in minutes (bioRxiv)",
