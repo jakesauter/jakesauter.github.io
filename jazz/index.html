@@ -106,13 +106,15 @@
 .people b{display:block}
 .steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;position:relative;padding:.4rem 0 .6rem 2.4rem;line-height:1.5}
 .steps li::before{content:counter(s);position:absolute;left:0;top:.35rem;width:1.7rem;height:1.7rem;border-radius:50%;background:#222;color:#fff;text-align:center;line-height:1.7rem;font-weight:700;font-size:.85rem}
+.clip{max-width:400px;margin:.8rem 0}.clip h3{margin:0 0 .2rem}.clip p{margin:.2rem 0 .6rem;line-height:1.45}
+.clip iframe{display:block;width:100%;height:690px;border:1px solid var(--grid);border-radius:12px;background:#fff}
 .albums{padding-left:1.2rem}.albums li{margin:.35rem 0;line-height:1.45}
 </style>
 <div class="jz">
   <a class="home" href="/">&larr; Home</a>
   <h1>Jazz</h1>
   <p class="sub">I played trumpet in my middle school and high school jazz bands, and I've loved jazz ever since: every kind of it, from New Orleans to bebop to fusion to what's being made now. These days I'm learning piano. This page is my map of the music, plus a little keyboard to try the chords I'm practising.</p>
-  <nav class="toc"><a href="#styles">Styles through time</a><a href="#piano">Play the chords</a><a href="#path">Learning piano</a><a href="#trumpet">Trumpet greats</a><a href="#pianists">Piano greats</a><a href="#listen">Start listening</a></nav>
+  <nav class="toc"><a href="#styles">Styles through time</a><a href="#piano">Play the chords</a><a href="#path">Learning piano</a><a href="#trumpet">Trumpet greats</a><a href="#pianists">Piano greats</a><a href="#listen">Start listening</a><a href="#clips">Clips I love</a></nav>
 
   <h2 id="styles">Jazz styles through time</h2>
   <p class="d">Each bar shows when a style was at its height (they all still live on). Tap one for a short story, then "Read more" for the players and records.</p>
@@ -121,8 +123,10 @@
 
   <h2 id="piano">Play the chords</h2>
   <p class="d">Turn your sound on and tap Play, or tap any key. Yellow keys are the notes of each chord. These are the shapes I'm working on.</p>
+  <div>
   <div class="kb-wrap"><div class="kb" id="kb"></div><div class="now" id="now"></div></div>
   <div id="exs"></div>
+  </div>
 
   <h2 id="path">Learning jazz piano as a horn player</h2>
   <p>A trumpet player already knows the hard part: how a tune's chords move and how a solo line should sound. The new job on piano is the left hand and playing the chords yourself. The order I'm following:</p>
@@ -143,6 +147,14 @@
 
   <h2 id="listen">Start listening: 15 records</h2>
   <ol class="albums" id="al"></ol>
+
+  <h2 id="clips">Clips I love</h2>
+  <div class="clip">
+    <h3>50 Cent, disguised as jazz</h3>
+    <p>"The venue told me to keep it classy so I disguised this as jazz." Ben Dunnill sings 50 Cent's Many Men (Wish Death) from 2003 as a piano-bar tune, live in New York.</p>
+    <iframe src="https://www.instagram.com/reel/Df-o7_lB3Wl/embed/" title="Ben Dunnill plays Many Men as jazz piano" loading="lazy" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>
+    <p><a href="https://www.instagram.com/reel/Df-o7_lB3Wl/" target="_blank" rel="noopener">Watch on Instagram (@bendunnill)</a></p>
+  </div>
 
   <h2 id="more">The styles in more detail</h2>
   <div id="ency"></div>
