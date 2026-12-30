@@ -1,6 +1,36 @@
 [
  {
   "added": "2026-12-30",
+  "posted": "2026-12-30",
+  "url": "https://www.linkedin.com/posts/srijitseal_our-new-paper-in-npj-digital-medicine-shows-share-7544091114790854656-D3JU/",
+  "title": "RepurAgent: open-source AI agents for drug repurposing, npj Digital Medicine",
+  "author": "Srijit Seal",
+  "cat": "agents",
+  "why": "A supervisor and a planner direct four sub-agents (research, prediction, data, reporting) with a person in the loop; in a rare disease test it narrowed 5,159 compounds to 81 high-confidence candidates, and it was also tested on leukemia and a past COVID-19 screen.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-30",
+  "url": "https://www.linkedin.com/posts/researchers-devise-a-faster-way-to-innovate-share-7544070303577202689-fQIu/",
+  "title": "Tactical surfaceome profiling: finding cell-surface targets that help macrophages attack lymphoma",
+  "author": "Harvard Medical School",
+  "cat": "general",
+  "why": "A way to pick the best immune therapy targets from the molecules on the surface of cancer cells; the team used it to build an experimental treatment with strong lab activity against aggressive B-cell lymphomas.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/hilarymason_i-often-train-llms-from-scratch-typically-share-7543853515446796288-NS2F/",
+  "title": "Pre-training handbook: train a small language model from scratch (free, on GitHub)",
+  "author": "Hilary Mason",
+  "cat": "ml",
+  "why": "A free book with runnable labs on data, tokenizers, architecture and evaluation, using a single RTX 3090 as its reference machine; the text is machine-written by AI models, so check details before relying on them.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
   "posted": "2026-12-29",
   "url": "https://www.linkedin.com/posts/francesco-maura-a3b055209_mmsm-scwgs-dlp-share-7543754229254045696-prav/",
   "title": "Multiple myeloma often starts as several competing clones: single-cell whole-genome sequencing, MSK (preprint)",
