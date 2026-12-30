@@ -1,6 +1,36 @@
 [
  {
   "added": "2026-12-29",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/jingjing-ye-phd-fasa-ccdm-a130285_pediatricfdaguidance-ugcPost-7543851733920239616-BUJU/",
+  "title": "FDA draft guidance: using Bayesian methods to borrow adult data in pediatric trials",
+  "author": "Jingjing Ye",
+  "cat": "industry",
+  "why": "Sets out when adult results can count toward a children's trial, which could mean enrolling fewer children, and expects the borrowing to be justified in advance. The post explains the main trade-off: more statistical power, but a higher risk of a false win. Comments are due February 22, 2027, according to the post.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/posts/riley-hughes1_my-phd-thesis-work-in-the-piskounova-lab-share-7541544322182070272-FBYh/",
+  "title": "A tRNA modification that melanoma needs to spread, Piskounova Lab (Molecular Cell)",
+  "author": "Riley Hughes",
+  "cat": "general",
+  "why": "Lowering ELP1, part of the pathway that makes the mcm5s2U34 tRNA modification, reduced invasion and metastasis in patient-derived melanoma models. Stress granule proteins dropped while their mRNA barely changed, a reminder that RNA-seq alone can miss this kind of target. Details from the 2025 preprint.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/michael-hochstat_this-is-not-a-good-look-for-anthropic-share-7543667919315021824-bnlE/",
+  "title": "Anthropic ran an undisclosed device check inside Claude Desktop, now switched off",
+  "author": "Michael Hochstat",
+  "cat": "agents",
+  "why": "Researchers found a hidden component, Umber Finch, that could collect hardware, network and security details from the computer. Anthropic reportedly says it was a limited test to catch account abuse and did not read chats. Worth knowing before running desktop AI tools near work data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-29",
   "posted": "2026-12-22",
   "url": "https://www.linkedin.com/posts/deep-mutational-scanning-of-dnmt3a-reveals-share-7541214770159579136-DFw2/",
   "title": "How the common DNMT3A R882H leukemia mutation makes the protein clump, Broad Institute (Nature Chemical Biology)",
