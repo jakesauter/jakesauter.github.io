@@ -81,7 +81,16 @@ window.HM_NOTES = {
   "Toltecs": ["c. 900–1150", "A warrior culture in central Mexico, later honoured by the Aztecs.", "Centred on Tula, the Toltecs were remembered by the Aztecs as master builders and ancestors of their nobility."],
   "Aztec · Inca": ["c. 1428–1533", "The great empires of Mexico and the Andes before the Spanish conquest.", "The Aztecs ruled from Tenochtitlan, a lake city larger than most of Europe's. The Inca built 40,000 km of roads along the Andes. Both fell to Spanish conquistadors and smallpox."],
   "Colonial Americas": ["1492–1820s", "European colonies across the Americas.", "Spain, Portugal, Britain and France colonised the Americas. Disease killed most of the native population, and millions of enslaved Africans were brought over. Most colonies won independence between 1776 and the 1820s."],
-  "United States": ["1776–today", "The country that became the world's leading power in the 20th century.", "After independence, the US expanded west, survived a civil war, industrialised and emerged from World War II as a superpower. It remains the largest economy in the world."]
+  "United States": ["1776–today", "The country that became the world's leading power in the 20th century.", "After independence, the US expanded west, survived a civil war, industrialised and emerged from World War II as a superpower. It remains the largest economy in the world."],
+  "Ptolemaic Egypt": ["305–30 BC","The Greek dynasty that ruled Egypt from Alexandria and ended with Cleopatra.","When Alexander the Great died, his general Ptolemy took Egypt and made himself pharaoh. For nearly 300 years his family ruled one of the richest states on the Mediterranean, until Rome took it over."],
+  "Great Zimbabwe": ["c. 1100–1500","A stone-built city in southern Africa that grew rich on cattle and gold.","Ancestors of today's Shona people built it in the hills of what is now Zimbabwe, fitting granite blocks together without any mortar. The modern country takes its name from the city."],
+  "Safavid Persia": ["1501–1736","The dynasty that rebuilt Persia and made it a Shia Muslim country.","Shah Ismail I took power in 1501 and made Shia Islam the state religion, which still sets Iran apart from most of its neighbours. Under Shah Abbas, the capital Isfahan was one of the most splendid cities in the world."],
+  "Kushans": ["c. AD 30–375","A Silk Road empire linking India, Central Asia, China and Rome.","The Kushans came from the Yuezhi, nomads who had moved west from the borders of China. They ruled from Central Asia to northern India and helped Buddhism travel to China."],
+  "Marathas": ["1674–1818","The Indian power that broke the Mughals and was the last big rival to the British.","Shivaji carved out a kingdom in the hills of western India in the 1600s. In the 1700s his successors and their chief ministers, the peshwas, spread Maratha power over much of the subcontinent."],
+  "British Raj": ["1858–1947","The period when the British crown ruled India directly.","The British East India Company had taken over most of India by the 1850s. After the great rebellion of 1857, the British government took charge itself. Its rule ended in 1947 with independence and the split into India and Pakistan."],
+  "Srivijaya": ["c. 670–1025","A trading kingdom on Sumatra that grew rich from the sea route between India and China.","From Palembang, Srivijaya held sway over ports around the Strait of Malacca. It was also a famous place to study Buddhism. Later generations forgot it, and historians only pieced its story together in 1918."],
+  "Majapahit": ["1293–c. 1527","A Javanese empire whose influence reached across the islands of Indonesia.","It began when a Javanese prince tricked an invading Mongol army into beating his enemy, then drove the Mongols out. At its height in the 1300s, it claimed tribute from Sumatra to New Guinea."],
+  "Joseon Korea": ["1392–1897","The dynasty that ruled Korea for 500 years and gave it its alphabet.","Joseon made Confucian ideas the basis of government and moved the capital to today's Seoul. It survived invasions from Japan and Manchuria, then limited contact with most of the outside world until the 1870s."]
 };
 window.HM_REGIONS = {
   "Americas": "From the Olmec and Maya to the United States, the Americas developed separately until 1492.",
@@ -135,7 +144,7 @@ window.HM_MORE = {
     built: "The great halls of Karnak, Luxor Temple, Hatshepsut's terraced temple at Deir el-Bahari, the rock temples of Abu Simbel and the painted tombs of the Valley of the Kings.",
     rise: "Driving out the Hyksos left Egypt with a battle-tested army that had adopted the horse and chariot. Gold from Nubia then paid for soldiers, temples and allies.",
     fall: "Attacks by the Sea Peoples, poor harvests, and priests at Thebes who grew as powerful as the king. By about 1070 BC the country had split in two.",
-    see: ["Middle Kingdom Egypt", "Hittites", "Kush", -1200]
+    see: ["Middle Kingdom Egypt", "Hittites", "Kush", -1200,"Ptolemaic Egypt"]
   },
   "Persian Empire": {
     rulers: [["Cyrus the Great (c. 559–530 BC)", "conquered the Medes, Lydia and Babylon, and let the exiled Jews go home."], ["Cambyses II (530–522 BC)", "added Egypt."], ["Darius I (522–486 BC)", "organised the empire into provinces, each under a governor called a satrap, and introduced a gold coin."], ["Xerxes I (486–465 BC)", "invaded Greece in 480 BC, burned Athens, and lost his fleet at Salamis."]],
@@ -163,7 +172,7 @@ window.HM_MORE = {
     built: "Topkapi Palace, the Grand Bazaar, and the mosques of the architect Sinan, such as the Süleymaniye in Istanbul and the Selimiye in Edirne.",
     rise: "It started as a small state on the edge of a weakening Byzantium. It used cannon early, had a standing infantry called the Janissaries, and gave Christians and Jews a recognised, though unequal, place.",
     fall: "After the failed siege of Vienna in 1683 it lost ground to Austria and Russia. In the 1800s Balkan peoples won independence. It joined the losing side of World War I, during which its government carried out the Armenian genocide. The sultanate was abolished in 1922.",
-    see: ["Seljuks", "Mamluks", "Byzantium · Franks", 1453, 1914]
+    see: ["Seljuks", "Mamluks", "Byzantium · Franks", 1453, 1914,"Safavid Persia"]
   },
   "Mongol Empire": {
     rulers: [["Genghis Khan (1206–1227)", "united the tribes, promoted people by merit rather than birth, and conquered much of north China and Central Asia."], ["Ögedei (1229–1241)", "built the capital at Karakorum and sent armies into Russia, Poland and Hungary."], ["Möngke (1251–1259)", "the last khan widely obeyed across the whole empire; his brother Hulagu took Baghdad."], ["Kublai Khan (1260–1294)", "finished conquering China and founded the Yuan dynasty."]],
@@ -184,21 +193,21 @@ window.HM_MORE = {
     built: "The Taj Mahal, the Red Fort in Delhi, Akbar's city of Fatehpur Sikri, and a rich tradition of miniature painting.",
     rise: "Gunpowder weapons, fast cavalry, and a system of ranked officials paid from land taxes. Indian cotton cloth sold all over the world.",
     fall: "After Aurangzeb, heirs fought each other while the Marathas and regional governors took over. Persia's Nader Shah sacked Delhi in 1739. The British removed the last emperor after the 1857 rebellion.",
-    see: ["Delhi Sultanate", "Timurids", "British Empire", "India"]
+    see: ["Delhi Sultanate", "Timurids", "British Empire", "India","Safavid Persia","Marathas"]
   },
   "Han": {
     rulers: [["Gaozu (202–195 BC)", "born a peasant, he won the civil war that followed the fall of the Qin."], ["Emperor Wu (141–87 BC)", "beat back the Xiongnu, opened routes to Central Asia and made Confucian learning the path to office."], ["Guangwu (AD 25–57)", "restored the dynasty after the usurper Wang Mang, with a new capital at Luoyang."]],
     built: "The capital Chang'an, extended frontier walls, and a road and canal network. Sima Qian wrote the first great history of China, and papermaking was improved around AD 105.",
     rise: "The Han kept the Qin's central government but softened its harsh laws and lowered taxes. State control of salt and iron helped to pay for the army.",
     fall: "Powerful families, palace eunuchs and generals fought for control while peasants went hungry. The Yellow Turban revolt of AD 184 broke the state, and China split into the Three Kingdoms in 220.",
-    see: ["Zhou", "Xiongnu", "Jin", "Roman Empire", -221]
+    see: ["Zhou", "Xiongnu", "Jin", "Roman Empire", -221,"Kushans"]
   },
   "Tang": {
     rulers: [["Taizong (626–649)", "remembered as a model emperor; beat the eastern Göktürks."], ["Wu Zetian (690–705)", "the only woman to rule China as emperor in her own name."], ["Xuanzong (712–756)", "ruled over the peak of Tang culture, and then over the disaster of the An Lushan rebellion."]],
     built: "Chang'an, a walled grid city of perhaps a million people, with Persian, Arab, Korean and Japanese residents. The oldest dated printed book still in existence, the Diamond Sutra of 868, is from the Tang.",
     rise: "It took over a country the Sui had just reunited, along with the Grand Canal. Land was shared out to farming families, and more officials were picked by exam.",
     fall: "The An Lushan rebellion (755–763) killed huge numbers of people and left generals in control of the provinces. Later revolts finished the dynasty in 907.",
-    see: ["Sui", "Song", "Göktürks", "Silla · Nara Japan"]
+    see: ["Sui", "Song", "Göktürks", "Silla · Nara Japan","Srivijaya"]
   },
   "Aztec · Inca": {
     rulers: [["Itzcoatl (c. 1427–1440)", "formed the Triple Alliance that became the Aztec Empire."], ["Moctezuma II (1502–1520)", "ruled the Aztecs when Hernán Cortés landed in 1519."], ["Pachacuti (c. 1438–1471)", "turned the small Inca kingdom of Cusco into an empire."], ["Atahualpa (1532–1533)", "won an Inca civil war, only to be captured and killed by Francisco Pizarro."]],
@@ -212,7 +221,7 @@ window.HM_MORE = {
     built: "Railways across India and Africa, undersea telegraph cables around the world, and port cities such as Singapore and Hong Kong. It also spread the English language, common law, football and cricket.",
     rise: "Britain industrialised first, so it had cheap goods to sell and steamships to carry them. After Napoleon's defeat no other navy could match it. Earlier wealth had also come from sugar and the slave trade, which Britain banned in 1807; slavery itself ended in most colonies in the 1830s.",
     fall: "Two world wars left Britain deep in debt while independence movements grew. India left in 1947 and most of Africa in the 1950s and 1960s. Hong Kong was handed back to China in 1997. The empire's record includes famines and violent crackdowns as well as railways and schools.",
-    see: ["France · Britain", "Mughal Empire", "United States", 1839, 1914, 1947]
+    see: ["France · Britain", "Mughal Empire", "United States", 1839, 1914, 1947,"British Raj"]
   },
   "Greek city-states": {
     rulers: [["Solon (c. 594 BC)", "Athenian lawmaker who cancelled debts and ended the enslaving of citizens who could not pay."], ["Cleisthenes (c. 508 BC)", "reorganised Athens so that ordinary citizens shared power; often called the father of its democracy."], ["Leonidas of Sparta (died 480 BC)", "held the pass at Thermopylae against the Persian army until he and his men were killed."], ["Pericles (leading c. 461–429 BC)", "guided Athens at its height and backed the building of the Parthenon."]],
@@ -226,7 +235,7 @@ window.HM_MORE = {
     built: "The Appian Way, begun in 312 BC, early aqueducts, and the temples and law courts of the Roman Forum. Its system of elected offices, with limits on each one, later inspired the founders of the United States.",
     rise: "Rome turned beaten Italian neighbours into allies who had to send soldiers. That gave it more men than any rival, so it could lose terrible battles, such as Cannae in 216 BC, and still win the war.",
     fall: "Conquest brought in wealth and slaves, and the gap between rich and poor grew. Soldiers came to trust their generals more than the Senate. A century of political killings and civil wars ended with Caesar's heir Octavian in sole control.",
-    see: ["Etruscans · Celts", "Carthage", "Greek city-states", "Roman Empire", -509, -27]
+    see: ["Etruscans · Celts", "Carthage", "Greek city-states", "Roman Empire", -509, -27,"Ptolemaic Egypt"]
   },
   "Babylon": {
     rulers: [["Hammurabi (c. 1792–1750 BC)", "turned a small city into the capital of Mesopotamia and had his laws carved in stone."], ["Nabopolassar (626–605 BC)", "broke free of Assyria and helped to destroy it."], ["Nebuchadnezzar II (605–562 BC)", "rebuilt the city, captured Jerusalem and sent many Jews into exile."], ["Nabonidus (556–539 BC)", "the last king; he spent about ten years away in Arabia."]],
@@ -247,14 +256,14 @@ window.HM_MORE = {
     built: "The Djinguereber Mosque in Timbuktu, built of mud brick, along with schools and libraries. Families in Timbuktu still look after large collections of old handwritten books.",
     rise: "Mali controlled land near the gold fields and the southern end of the Sahara camel routes. Gold went north, salt came south, and the rulers taxed both. The Niger River tied it all together with food and boats.",
     fall: "Fights over the throne weakened the centre in the late 1300s. Tuareg nomads took Timbuktu in the 1430s, and Songhai then took over the main trade cities. Mali shrank to a small kingdom and broke up in the 1600s.",
-    see: ["Ghana Empire", "Songhai", "Mamluks"]
+    see: ["Ghana Empire", "Songhai", "Mamluks","Great Zimbabwe"]
   },
   "Gupta": {
     rulers: [["Chandragupta I (c. 320–335)", "started the empire's rise on the Ganges plain, helped by marriage into the powerful Licchavi family."], ["Samudragupta (c. 335–375)", "a great conqueror who also appears on his coins playing a stringed instrument."], ["Chandragupta II (c. 375–415)", "took western India and its sea ports. His reign is seen as the high point."], ["Skandagupta (c. 455–467)", "fought off the first big Huna attacks."]],
     built: "Early free-standing Hindu temples such as the one at Deogarh, fine Buddha statues at Sarnath, and the great monastery and school at Nalanda. Many of the painted caves at Ajanta were made in the same period under the neighbouring Vakatakas. The iron pillar in Delhi has stood for some 1,600 years with very little rust.",
     rise: "The Guptas held the rich Ganges plain, made alliances by marriage, and often let beaten kings stay on if they paid tribute. Peace and trade paid for scholars such as the astronomer Aryabhata, who explained that the Earth spins.",
     fall: "Wars with the Hunas, invaders from Central Asia, drained the treasury, and the gold coins had less and less gold in them. Local governors became kings in their own right, and the empire was gone by about 550.",
-    see: ["Maurya", "Huns", "Cholas", "Sasanian Persia"]
+    see: ["Maurya", "Huns", "Cholas", "Sasanian Persia","Kushans"]
   },
   "Song": {
     rulers: [["Taizu (960–976)", "a general put on the throne by his troops. He persuaded his fellow commanders to retire, so none could do the same to him."], ["Shenzong (1067–1085)", "backed the minister Wang Anshi's bold and much-disputed reforms of tax, farm loans and the army."], ["Huizong (1100–1126)", "a gifted painter but a poor ruler. He was captured by the Jurchens."], ["Gaozong (1127–1162)", "escaped south and carried on the dynasty from Hangzhou."]],
@@ -268,7 +277,7 @@ window.HM_MORE = {
     built: "The Forbidden City, the Temple of Heaven, most of the brick and stone Great Wall seen today, and the Ming Tombs. The Yongle Encyclopedia ran to more than 11,000 volumes, all copied by hand.",
     rise: "Years of famine and revolt had broken Mongol rule. The Ming resettled empty land, repaired canals and planted huge numbers of trees. Later, silver from Japan and Spanish America poured in to pay for silk and porcelain.",
     fall: "Cold weather, bad harvests and disease struck in the 1600s while taxes rose to pay for war with the Manchus. The rebel Li Zicheng took Beijing in 1644. A Ming general then let the Manchus through the Great Wall, and they stayed.",
-    see: ["Yuan", "Qing", "Timurids", "Spain · Habsburgs"]
+    see: ["Yuan", "Qing", "Timurids", "Spain · Habsburgs","Joseon Korea"]
   },
   "Qing": {
     rulers: [["Kangxi (1661–1722)", "reigned 61 years, longer than any other Chinese emperor. He crushed a major revolt and took Taiwan."], ["Yongzheng (1722–1735)", "a hard-working ruler who cleaned up taxes and tightened control."], ["Qianlong (1735–1796)", "pushed the empire to its largest size, including Xinjiang, at a terrible cost to the Dzungar people."], ["Empress Dowager Cixi (in power c. 1861–1908)", "ruled from behind the throne for most of the last half-century."]],
@@ -345,14 +354,14 @@ window.HM_MORE = {
     built: "Angkor Wat, one of the largest religious monuments in the world, and the Bayon temple with its giant carved faces. Around them lay a spread-out city with canals and huge reservoirs. The largest, the West Baray, is about 8 km long.",
     rise: "The great lake of Tonlé Sap gave fish, and its yearly floods gave rich rice land. Storing and moving water helped feed hundreds of thousands of people. Kings linked themselves to the Hindu gods and later to Buddhism.",
     fall: "Long droughts broken by violent floods damaged the water system in the 1300s and 1400s. The Thai kingdom of Ayutthaya attacked, and by tradition took Angkor in 1431. The court moved south towards Phnom Penh, closer to sea trade. Angkor Wat itself was never fully abandoned.",
-    see: ["Cholas", "Song", "Yuan"]
+    see: ["Cholas", "Song", "Yuan","Majapahit"]
   },
   "Tokugawa Japan": {
     rulers: [["Tokugawa Ieyasu (shogun 1603–1605)", "won the battle of Sekigahara in 1600, ended a century of civil war, and kept real power until he died in 1616."], ["Tokugawa Iemitsu (1623–1651)", "made lords spend every other year in Edo, banned Christianity harshly, and closed most of the country to foreigners."], ["Tokugawa Yoshimune (1716–1745)", "cut spending, encouraged new crops and allowed in Western books on practical subjects."], ["Tokugawa Yoshinobu (1866–1867)", "the last shogun. He handed power back to the emperor."]],
     built: "Edo, now Tokyo, which grew to about a million people and was one of the largest cities in the world. The shoguns also built the richly carved shrine at Nikko and the Tokaido road from Edo to Kyoto. Kabuki theatre, haiku and woodblock prints such as Hokusai's Great Wave all flourished.",
     rise: "Ieyasu gave the best land to allies and kept possible enemies far from the capital. Making lords leave their families in Edo kept them loyal and short of money. Peace let farming, trade and schooling grow.",
     fall: "Rice taxes no longer covered the bills, and many samurai fell into debt. In 1853 American warships under Commodore Perry demanded that Japan open its ports. The shogunate looked weak, and lords from Satsuma and Choshu overthrew it in 1868.",
-    see: ["Silla · Nara Japan", "Empire of Japan", "Ming", 1868]
+    see: ["Silla · Nara Japan", "Empire of Japan", "Ming", 1868,"Joseon Korea"]
   },
   "China": {
     rulers: [["Mao Zedong (in power 1949–1976)", "founded the People's Republic. His Great Leap Forward led to a famine that killed tens of millions, and his Cultural Revolution brought ten years of turmoil."], ["Deng Xiaoping (leading figure 1978–c. 1992)", "opened the economy to markets and foreign trade. He also ordered the army to crush the Tiananmen Square protests in 1989."], ["Xi Jinping (since 2012)", "has gathered more personal power than any leader since Mao. The two-term limit for presidents was removed in 2018."]],
@@ -366,7 +375,7 @@ window.HM_MORE = {
     built: "The world's longest written national constitution, in force since 1950, and the Bhakra Dam. A space programme landed a craft near the Moon's south pole in 2023. A digital ID and phone payment system is used by hundreds of millions of people.",
     rise: "Better seeds and irrigation in the 1960s and 1970s, called the Green Revolution, ended the fear of famine. Reforms in 1991 cut back the permits that had held business down. Software and services then grew fast, helped by many English-speaking engineers.",
     now: "It passed China as the most populous country in 2023, and it is among the fastest-growing large economies. Average incomes are still low, and good jobs for its many young people are hard to find. Relations with Pakistan remain tense, and both countries have nuclear weapons.",
-    see: ["Mughal Empire", "British Empire", "China", 1947]
+    see: ["Mughal Empire", "British Empire", "China", 1947,"British Raj"]
   },
   "Middle Kingdom Egypt": {
     rulers: [["Mentuhotep II (c. 2055–2004 BC)", "a king from Thebes who defeated his northern rivals and reunited Egypt."], ["Amenemhat I (c. 1985–1956 BC)", "founded the 12th Dynasty and built a new capital, Itjtawy, near the Faiyum. He was probably murdered by plotters at court."], ["Senusret III (c. 1870–1831 BC)", "pushed the border deep into Nubia and curbed the power of local governors."], ["Amenemhat III (c. 1831–1786 BC)", "ruled at the height of the period's wealth, developing the Faiyum's farmland and mining turquoise in Sinai."]],
@@ -394,7 +403,7 @@ window.HM_MORE = {
     built: "Ctesiphon, near today's Baghdad, which grew into one of the great cities of the ancient world. Parthian builders spread the iwan, a high arched hall open on one side, which became a signature of Persian and Islamic architecture. The old royal city of Nisa, in Turkmenistan, is a World Heritage Site.",
     rise: "The Seleucid kings were busy with wars elsewhere, which left Iran open. Parthian horse archers could shoot backwards while riding away, the famous 'Parthian shot', backed by heavily armoured cavalry. Taxes on Silk Road goods filled the treasury.",
     fall: "Great noble families held much of the land and the army, so rivals for the throne always found support. Rome sacked Ctesiphon three times in the 100s. In 224 Ardashir, a local ruler from Persis in the south, killed the last major Parthian king in battle and founded the Sasanian Empire.",
-    see: ["Persian Empire", "Sasanian Persia", "Roman Empire", "Han"]
+    see: ["Persian Empire", "Sasanian Persia", "Roman Empire", "Han","Kushans"]
   },
   "Byzantium · Franks": {
     rulers: [["Clovis (c. 481–511)", "united the Franks, conquered most of Gaul and became a Catholic Christian."], ["Justinian I (527–565)", "won back North Africa, Italy and part of Spain, and had Roman law gathered into one code."], ["Empress Theodora (527–548)", "Justinian's wife and close adviser. By one famous account she persuaded him not to flee the Nika riots of 532."], ["Heraclius (610–641)", "beat Persia after a desperate war, then lost Syria and Egypt to the Arab armies."], ["Charles Martel (c. 718–741)", "the power behind the Frankish throne, who defeated a Muslim army near Tours in 732."]],
@@ -429,7 +438,7 @@ window.HM_MORE = {
     built: "Dadu, a planned capital on the site of today's Beijing. The Grand Canal was rerouted to bring southern grain straight to it. Blue-and-white porcelain came into its own at Jingdezhen, the astronomer Guo Shoujing made a very accurate calendar, and popular theatre flourished.",
     rise: "Mongol cavalry had already taken northern China. To beat the Song in the south, Kublai added a river navy, siege engineers from Persia and many Chinese troops. Mongol rule across Asia made long-distance trade safer, and paper money was used across the country.",
     fall: "Failed invasions of Japan in 1274 and 1281 cost a fortune, and printing too much paper money pushed prices up. Chinese subjects resented being ranked below Mongols and other foreigners. Floods, famine and disease set off the Red Turban revolts, and one rebel leader founded the Ming in 1368.",
-    see: ["Mongol Empire", "Song", "Ming", 1206, 1275]
+    see: ["Mongol Empire", "Song", "Ming", 1206, 1275,"Majapahit"]
   },
   "Maya": {
     rulers: [["Pakal the Great of Palenque (615–683)", "became king aged 12 and reigned 68 years. He was buried with a jade mask deep inside a pyramid."], ["Jasaw Chan K'awiil I of Tikal (682–734)", "defeated the rival city of Calakmul in 695 and restored Tikal's power."], ["Lady Six Sky of Naranjo (arrived 682)", "a princess who restored a broken royal line and is shown on monuments standing over captives."], ["Waxaklajuun Ubaah K'awiil of Copán (695–738)", "filled his city with fine sculpture, then was captured and beheaded by a smaller neighbour, Quiriguá."]],
@@ -450,7 +459,7 @@ window.HM_MORE = {
     built: "Japan's first railway, from Tokyo to Yokohama, in 1872, along with a national school system, shipyards and modern silk mills. Family firms such as Mitsubishi and Mitsui grew into industrial giants. By the 1930s its navy was one of the three largest in the world.",
     rise: "Leaders feared being colonised, so they sent students abroad and copied what worked best: a British-style navy, a German-style army. Victories over China in 1895 and Russia in 1905 brought Taiwan and influence over Korea, which Japan annexed in 1910.",
     fall: "The army seized Manchuria in 1931 and began full war with China in 1937, where its troops killed huge numbers of civilians, including in Nanjing. Attacking the United States in 1941 brought a war Japan could not win. After atomic bombs hit Hiroshima and Nagasaki and the Soviets attacked, it surrendered in 1945. A new peaceful constitution took effect in 1947.",
-    see: ["Tokugawa Japan", "Qing", "China", "United States", 1868, 1939]
+    see: ["Tokugawa Japan", "Qing", "China", "United States", 1868, 1939,"Joseon Korea"]
   },
   "EU · Russia": {
     rulers: [["Jacques Delors (European Commission president 1985–1995)", "prepared the single market and the plan that led to the euro."], ["Helmut Kohl (German chancellor 1982–1998)", "reunited Germany in 1990 and tied it closely to its European partners."], ["Boris Yeltsin (Russian president 1991–1999)", "ended Soviet rule and moved fast to a market economy, while incomes collapsed and a few men grew very rich."], ["Vladimir Putin (in power since 2000)", "rebuilt central control, silenced rivals and took Russia to war in Ukraine."], ["Angela Merkel (German chancellor 2005–2021)", "led Europe's largest economy through the euro debt crisis and the arrival of over a million refugees in 2015."]],
@@ -499,7 +508,7 @@ window.HM_MORE = {
     built: "Samarkand, with its giant turquoise domes, the Bibi-Khanym mosque and Timur's own tomb, the Gur-e-Amir. Ulugh Beg added a college on the Registan square and an observatory with an enormous arc for measuring the stars. Herat became famous for painted books and poetry.",
     rise: "The Mongol states in Iran and Central Asia had fallen apart, leaving no strong rival. Timur was not a descendant of Genghis Khan, so he married into the family and ruled through puppet khans. He held his army together with constant campaigns and loot, and sent captured craftsmen to Samarkand.",
     fall: "Timur conquered far more than he organised, and much of it slipped away when he died. Princes fought one another in every generation. Uzbek armies took Samarkand around 1500 and Herat in 1507. The family's art and court style lived on in Mughal India and Safavid Iran.",
-    see: ["Mongol Empire", "Delhi Sultanate", "Mughal Empire", "Ottoman Empire", "Mamluks"]
+    see: ["Mongol Empire", "Delhi Sultanate", "Mughal Empire", "Ottoman Empire", "Mamluks","Safavid Persia"]
   },
   "Ghana Empire": {
     rulers: [["The ghana", "this was the ruler's title, meaning something like 'warrior king'. Outsiders used it as the name of the land, which its own people called Wagadu."], ["Tunka Manin (from about 1063)", "the king described by the Spanish Arab writer al-Bakri. He was said to be able to raise 200,000 warriors, which is probably an exaggeration."], ["Soumaoro Kanté (early 1200s)", "king of the Sosso, who took over Ghana's lands before Sundiata of Mali defeated him."]],
@@ -555,7 +564,7 @@ window.HM_MORE = {
     built: "The Brihadeeswarar temple at Thanjavur, finished around 1010, has a granite tower about 60 metres high. Chola bronze statues, above all Shiva as lord of the dance, are among the finest ever cast. They also extended dams and canals in the Kaveri river delta.",
     rise: "The Kaveri delta grew huge amounts of rice, which paid for armies and temples. Village councils ran many local affairs, and one inscription describes choosing members by drawing lots. Ports on the east coast linked traders from Arabia to China, and merchant guilds sailed under Chola protection.",
     fall: "Long wars with the Chalukyas and with rebels in Sri Lanka drained the kingdom. In the 1200s the Pandyas to the south grew stronger, while the Hoysalas stepped in from the west. The last Chola king disappears from the records in 1279. Their great temples are still in use.",
-    see: ["Khmer", "Song", "Vijayanagara", "Gupta"]
+    see: ["Khmer", "Song", "Vijayanagara", "Gupta","Srivijaya"]
   },
   "Delhi Sultanate": {
     rulers: [["Qutb ud-Din Aibak (1206–1210)", "a former slave soldier who became the first sultan."], ["Iltutmish (1211–1236)", "made Delhi the capital and gave the state firm foundations."], ["Razia (1236–1240)", "his daughter, and the only woman to rule as sultan of Delhi. Nobles overthrew her."], ["Alauddin Khalji (1296–1316)", "beat back Mongol attacks, raided the far south and fixed prices in Delhi's markets."], ["Muhammad bin Tughluq (1325–1351)", "ruled the largest area, but his plans to move the capital and issue token coins failed badly."]],
@@ -640,6 +649,73 @@ window.HM_MORE = {
     rise: "After Teotihuacan fell, no single power controlled central Mexico. Tula grew to tens of thousands of people. It worked obsidian on a large scale and traded over long distances, reaching for turquoise in the north and fine pottery and cacao in the south. Warriors had a central place in its art.",
     fall: "Around 1150 Tula was burned and largely abandoned. Drought, quarrels inside the city and groups arriving from the north are the usual explanations. The Aztecs dug up its treasures, claimed its kings as ancestors and used the word Toltec to mean a master craftsman. Most written stories come from them, so fact and legend are hard to separate.",
     see: ["Aztec · Inca", "Teotihuacan", "Maya", "Olmec"]
+  },
+  "Ptolemaic Egypt": {
+    rulers: [["Ptolemy I (305–c. 283 BC)","one of Alexander's generals, who declared himself king and started the dynasty."],["Ptolemy II (c. 284–246 BC)","built up Alexandria as a centre of trade and learning."],["Ptolemy III (246–222 BC)","ruled when the kingdom was at its strongest."],["Cleopatra VII (51–30 BC)","the last ruler, who allied with Julius Caesar and then Mark Antony to keep Egypt independent."]],
+    built: "The great Library of Alexandria and the Pharos lighthouse, one of the Seven Wonders of the ancient world. They also built temples in the old Egyptian style, such as Edfu, which is still one of the best preserved in Egypt. The Rosetta Stone, a decree from 196 BC written in Greek and two Egyptian scripts, later let scholars read hieroglyphs again.",
+    rise: "The Nile's harvests made Egypt a huge exporter of grain, and the crown taxed and managed it closely. The kings acted as pharaohs for Egyptians and as Greek kings for the settlers who ran the army and government.",
+    fall: "Family murders, revolts in Upper Egypt and wars with the rival Seleucid kingdom drained the state, and it came to depend on Rome. Octavian, the future Augustus, beat Antony and Cleopatra at the sea battle of Actium in 31 BC. Cleopatra died the next year, and Egypt became a Roman province.",
+    see: ["New Kingdom Egypt","Greek city-states","Roman Republic",-334,-27]
+  },
+  "Great Zimbabwe": {
+    people: [["The rulers","their names are lost, because the city left no written records. What we know comes from archaeology."],["The builders","ancestors of the Shona, who worked in dry stone over several centuries."],["Gertrude Caton-Thompson (1888–1985)","the archaeologist whose dig in 1929 confirmed that Africans had built the city."]],
+    built: "The Great Enclosure, with a curving outer wall up to 11 metres high, and a hilltop complex overlooking the valley. Carved soapstone birds stood in the city, and one of them is now on Zimbabwe's flag. Hundreds of smaller stone ruins are scattered across the region.",
+    rise: "The high grasslands were good for cattle, the main form of wealth. The city also had a hand in the gold and ivory trade that ran to ports on the Indian Ocean coast. Pieces of Chinese and Persian pottery found in the ruins show how far that trade reached.",
+    fall: "The city had lost its power by about 1500, and in time it was abandoned. Nobody is sure why. Worn-out land, a drier climate and trade routes moving north are the usual explanations. The states of Mutapa and Torwa took over its role. Under white rule, officials in Rhodesia pushed the false claim that outsiders had built the city.",
+    now: "The ruins are a UNESCO World Heritage Site, and the country took the name Zimbabwe at independence in 1980.",
+    see: ["Mali","Songhai","Ming","British Empire"]
+  },
+  "Safavid Persia": {
+    rulers: [["Ismail I (1501–1524)","took the throne as a teenager and made Shia Islam the official faith."],["Tahmasp I (1524–1576)","held the state together for more than 50 years and was a great patron of painting."],["Abbas I, 'the Great' (1588–1629)","rebuilt the army, won back lost land and moved the capital to Isfahan."],["Soltan Hoseyn (1694–1722)","the weak last shah to hold real power, who surrendered Isfahan to Afghan rebels."]],
+    built: "The heart of Isfahan: a vast public square lined with the Shah Mosque, a palace and the entrance to the bazaar. Safavid workshops made some of the finest carpets, tiles and illustrated books ever produced.",
+    rise: "Ismail led a religious movement whose Turkic warriors, the Qizilbash, were fiercely loyal to him. Later Abbas built a standing army with guns that answered to the shah alone. Selling silk to Europe brought in money.",
+    fall: "Long wars with the Ottomans were costly, starting with a heavy defeat at Chaldiran in 1514. After Abbas, most shahs were poorly prepared to rule. Afghan rebels took Isfahan in 1722 after a siege that starved the city. The general Nader pushed them out, then made himself shah in 1736.",
+    now: "Iran is still a mainly Shia country, and Isfahan's great square is a UNESCO World Heritage Site.",
+    see: ["Timurids","Ottoman Empire","Mughal Empire","Sasanian Persia"]
+  },
+  "Kushans": {
+    rulers: [["Kujula Kadphises (1st century AD)","united the Yuezhi clans and founded the empire."],["Vima Kadphises (c. AD 100)","issued large numbers of gold coins, which made trade easier."],["Kanishka (c. AD 127–150)","the most famous Kushan king, remembered as a great supporter of Buddhism."],["Vasudeva I (c. AD 190–230)","the last of the strong rulers, whose Indian name shows how much the dynasty had changed."]],
+    built: "A giant Buddhist stupa near Peshawar that amazed Chinese travellers for centuries. Workshops at Gandhara and Mathura made some of the first statues to show the Buddha as a person. The Gandhara ones borrow from Greek and Roman art.",
+    rise: "They sat in the middle of the trade routes between China, India and Rome. At Begram in Afghanistan, archaeologists found Roman glass, Chinese lacquer and carved Indian ivory stored together. Kushan coins show Greek, Iranian and Indian gods, a sign of how many peoples lived under one ruler.",
+    fall: "In the 200s the Sasanians of Persia took the western lands, and local rulers broke away in India. The Guptas absorbed much of the rest in the 300s.",
+    see: ["Maurya","Gupta","Han","Parthia","Sasanian Persia",-563]
+  },
+  "Marathas": {
+    rulers: [["Shivaji (crowned 1674, died 1680)","the founder, known for fast raids, hill forts and a small navy."],["Tarabai (regent 1700–1708)","a queen who kept the war against the Mughals going after her husband died."],["Bajirao I (peshwa 1720–1740)","a brilliant cavalry commander who led his army to the edge of Delhi in 1737."],["Madhavrao I (peshwa 1761–1772)","rebuilt Maratha power after the disaster at Panipat."]],
+    built: "A network of hill and sea forts, including Shivaji's capital at Raigad. The peshwas turned Pune into a major city, and Maratha families paid for temples and riverside steps in holy cities such as Varanasi.",
+    rise: "Light cavalry moved faster than the heavy Mughal armies and lived off the land. The emperor Aurangzeb spent his last 25 years or so fighting in the south and never finished them off. As the Mughals weakened, the Marathas collected tribute across central and northern India.",
+    fall: "In 1761 an Afghan army under Ahmad Shah Durrani crushed them at the third battle of Panipat. They recovered, but the leading families became rivals. The British East India Company beat them in a series of wars and ended the peshwa's rule in 1818.",
+    see: ["Mughal Empire","Vijayanagara","British Raj","British Empire"]
+  },
+  "British Raj": {
+    people: [["Queen Victoria","took the title Empress of India from 1877, though she never went there."],["Lord Curzon (viceroy 1899–1905)","a forceful governor whose division of Bengal in 1905 set off mass protests."],["Mohandas Gandhi","led huge campaigns of peaceful resistance, such as the Salt March of 1930."],["Jawaharlal Nehru","a leader of the Congress party and the first prime minister of independent India."],["Muhammad Ali Jinnah","head of the Muslim League and founder of Pakistan."]],
+    built: "One of the world's largest railway networks, big irrigation canals, and a new capital at New Delhi, opened in 1931. The railways were built mainly to move troops and goods, but they also helped tie the country together.",
+    rise: "The Company had good guns, money and a large army made up mostly of Indian soldiers, and it played rival princes against each other. After 1858 the British ruled about three-fifths of the land directly. Several hundred princes ran the rest under British control.",
+    fall: "Terrible famines killed millions, including up to 3 million people in Bengal in 1943. In 1919 troops fired on an unarmed crowd in Amritsar, killing hundreds. The independence movement grew, and the Second World War left Britain exhausted. In 1947 partition forced around 15 million people from their homes, and hundreds of thousands were killed, perhaps as many as a million or more.",
+    see: ["Marathas","Mughal Empire","British Empire","India",1947]
+  },
+  "Srivijaya": {
+    rulers: [["Sri Jayanasa (680s)","the first known king, named in stone inscriptions found on Sumatra and nearby Bangka."],["Balaputra (mid-800s)","a prince from Java's Sailendra family who paid for a monastery at Nalanda in India."],["Sangrama Vijayatunggavarman (c. 1025)","the king captured when the Cholas raided his ports."]],
+    built: "Little survives at Palembang, where most buildings were probably wood. Stone inscriptions in Old Malay are among the oldest writing in that language. The related Sailendra kings built Borobudur on Java, the largest Buddhist temple in the world.",
+    rise: "Ships between India and China had to wait for the winds to change, and Srivijaya's ports gave them somewhere to stop, trade and restock. Its kings kept up good relations with China. The Chinese monk Yijing stayed there in 671 to study, and advised other monks to do the same.",
+    fall: "In 1025 the Cholas of southern India sent a fleet that raided its ports and seized its king. Srivijaya never fully recovered, and the centre of power on Sumatra moved to Jambi. Later the Javanese kingdom of Majapahit dominated the islands.",
+    see: ["Cholas","Tang","Song","Majapahit"]
+  },
+  "Majapahit": {
+    rulers: [["Raden Wijaya (1293–1309)","the founder, who used the Mongol invasion to win the throne."],["Tribhuvana (1328–1350)","a ruling queen under whom the empire began to expand."],["Gajah Mada (chief minister, died 1364)","swore to give up a pleasure until he had brought the islands under Majapahit."],["Hayam Wuruk (1350–1389)","ruled during the golden age, described in a long court poem of 1365."]],
+    built: "A capital of red brick at Trowulan in eastern Java, with canals, large pools and tall split gateways. The style lives on in the temples of Bali.",
+    rise: "Rich volcanic soil grew plenty of rice, and Java's ports handled spices from the Maluku Islands. Many distant places on its list of subjects probably just sent tribute or traded, so historians still argue over how much it really controlled.",
+    fall: "A civil war in the early 1400s weakened the court. The new Muslim port of Malacca drew away trade, and Muslim states grew along Java's north coast. One of them, Demak, conquered what was left around 1527. Some Hindu-Buddhist nobles and artists are said to have moved to Bali.",
+    now: "Indonesia looks back on Majapahit as an early model of unity. The national motto, 'Unity in Diversity', comes from a Majapahit poem.",
+    see: ["Srivijaya","Yuan","Khmer","Ming"]
+  },
+  "Joseon Korea": {
+    rulers: [["Taejo (1392–1398)","the general, born Yi Seong-gye, who overthrew the old Goryeo kingdom."],["Sejong the Great (1418–1450)","backed science and farming, and created the Korean alphabet, Hangul."],["Yi Sun-sin (admiral, 1545–1598)","beat far larger Japanese fleets, using armoured 'turtle ships' among others."],["Gojong (1863–1907)","the last Joseon king, who declared the Korean Empire in 1897."]],
+    built: "Gyeongbokgung palace in Seoul, fine white porcelain, and the Annals of the Joseon Dynasty, a day-by-day record covering more than 470 years. Hangul was announced in 1446, designed so that ordinary people could learn to read quickly.",
+    rise: "Officials were chosen through tough exams in the Confucian classics, as in China. Good relations with the Ming brought long periods of peace. New farming methods helped the population grow.",
+    fall: "Japan's invasions of 1592 to 1598 wrecked much of the country, and the Manchus invaded in 1627 and 1636. In the 1800s court families fought over power while peasants revolted. Japan forced Korea to open its ports in 1876 and annexed it in 1910.",
+    now: "Hangul is used in both North and South Korea, and South Korea celebrates it with a national holiday every October.",
+    see: ["Silla · Nara Japan","Ming","Qing","Tokugawa Japan","Empire of Japan"]
   }
 };
 
