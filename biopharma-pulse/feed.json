@@ -1,5 +1,45 @@
 [
  {
+  "added": "2026-12-30",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/francesco-maura-a3b055209_mmsm-scwgs-dlp-share-7543754229254045696-prav/",
+  "title": "Multiple myeloma often starts as several competing clones: single-cell whole-genome sequencing, MSK (preprint)",
+  "author": "Francesco Maura",
+  "cat": "singlecell",
+  "why": "Single-cell genomes from 22 patients, with key findings checked in 66 more, show distinct clones coexisting long before diagnosis; 1q gain arose independently more than once in 11 of the 22, which bulk sequencing would largely miss.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/flowcytometry-agenticai-webinar-share-7543481540652158976-atg9/",
+  "title": "55-parameter spectral flow panel and the MANTIS analysis pipeline, Mayo Clinic (free webinar, Jan 12, 11 AM ET)",
+  "author": "Cytek Biosciences",
+  "cat": "cytometry",
+  "why": "A Mayo immunology lab explains how it built a 55-color human immune panel for a five-laser Aurora, and how its own pipeline uses AI agents for batch correction and clustering; sponsored by the instrument maker.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/gianricofarrugia_in-healthcare-we-all-have-the-opportunity-share-7543802431340675072-_84u/",
+  "title": "Mayo Clinic tests Microsoft's Healthcare Agent Orchestrator on real tumor board cases",
+  "author": "Gianrico Farrugia, M.D.",
+  "cat": "agents",
+  "why": "On real patient notes, reviewers rated the AI summaries moderately well and fellows spent about 14 fewer minutes per patient, but the summaries were wordy and source links were unreliable; a useful template for testing agents on real data.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/nishanthb6774_businessintelligence-aiagents-share-7543689932322570241-Zvym/",
+  "title": "AI agents built 250 data apps and only 17 were fully right, Deepnote benchmark",
+  "author": "Nishanth Babu Donikena",
+  "cat": "agents",
+  "why": "Five coding agents got the same one-sentence prompts; the apps usually ran, but many showed wrong numbers, such as cents displayed as dollars. A reason to check any AI-built Shiny app or dashboard against its source data (vendor study).",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-29",
   "posted": "2026-12-29",
   "url": "https://www.linkedin.com/posts/jingjing-ye-phd-fasa-ccdm-a130285_pediatricfdaguidance-ugcPost-7543851733920239616-BUJU/",
