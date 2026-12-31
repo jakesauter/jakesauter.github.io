@@ -90,7 +90,19 @@ window.HM_NOTES = {
   "British Raj": ["1858–1947","The period when the British crown ruled India directly.","The British East India Company had taken over most of India by the 1850s. After the great rebellion of 1857, the British government took charge itself. Its rule ended in 1947 with independence and the split into India and Pakistan."],
   "Srivijaya": ["c. 670–1025","A trading kingdom on Sumatra that grew rich from the sea route between India and China.","From Palembang, Srivijaya held sway over ports around the Strait of Malacca. It was also a famous place to study Buddhism. Later generations forgot it, and historians only pieced its story together in 1918."],
   "Majapahit": ["1293–c. 1527","A Javanese empire whose influence reached across the islands of Indonesia.","It began when a Javanese prince tricked an invading Mongol army into beating his enemy, then drove the Mongols out. At its height in the 1300s, it claimed tribute from Sumatra to New Guinea."],
-  "Joseon Korea": ["1392–1897","The dynasty that ruled Korea for 500 years and gave it its alphabet.","Joseon made Confucian ideas the basis of government and moved the capital to today's Seoul. It survived invasions from Japan and Manchuria, then limited contact with most of the outside world until the 1870s."]
+  "Joseon Korea": ["1392–1897","The dynasty that ruled Korea for 500 years and gave it its alphabet.","Joseon made Confucian ideas the basis of government and moved the capital to today's Seoul. It survived invasions from Japan and Manchuria, then limited contact with most of the outside world until the 1870s."],
+  "Kingdom of Kongo": ["c. 1390–1914","A Central African kingdom that dealt with Portugal as an equal, until the slave trade helped tear it apart.","Kongo lay around the mouth of the Congo River, in today's Angola and the two Congos. Its kings became Christian in 1491, wrote letters to popes and sent ambassadors to Europe."],
+  "Ethiopian Empire": ["1270–1974","A Christian empire in the highlands that stayed independent when almost all of Africa was colonised.","Its emperors claimed descent from King Solomon and the Queen of Sheba. In 1896 they beat an Italian army at Adwa, a victory that inspired people across Africa and beyond."],
+  "Asante Empire": ["1701–1901","A rich, well-organised empire in today's Ghana, built on gold.","The Asante united around the Golden Stool, said to have come down from the sky to hold the soul of the nation. They fought the British several times in the 1800s before being annexed."],
+  "Colonial Africa": ["c. 1881–1960s","The decades when European powers ruled nearly the whole continent.","In 1880 Europeans held mostly coastal areas. By 1914 only Ethiopia and Liberia were free of their control. Britain and France took the most land, followed by Germany, Belgium, Portugal, Italy and Spain."],
+  "Independent Africa": ["1950s to today","More than 50 countries that won their freedom within a few decades.","Seventeen countries became independent in 1960 alone, called the Year of Africa. The continent now has 54 countries in the United Nations and the youngest population in the world."],
+  "Modern Middle East": ["1918 to today","The states that grew out of the fallen Ottoman Empire, shaped by oil, religion and outside powers.","After the First World War, Britain and France drew many of the borders and ruled several countries for a time. Oil then made parts of the region very rich and drew in the world's great powers."],
+  "Golden Horde": ["c. 1242–1502","The western part of the Mongol Empire, which ruled the steppe and collected tribute from Russia.","After Genghis Khan's grandson Batu swept into Europe, he settled on the lower Volga. His successors became Muslim, and most of their people spoke Turkic languages."],
+  "Dzungar Khanate": ["1634–1758","The last great nomad empire of the steppe.","The Dzungars were western Mongols who ruled what is now northern Xinjiang and nearby lands. They fought China's Qing dynasty for about 70 years, and lost everything."],
+  "Central Asia · Mongolia": ["1800s to today","The old homelands of the nomads, ruled or steered by Russia for more than a century.","Railways and rifles ended the military power of the steppe. Today the area is home to Mongolia and to Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan."],
+  "Republic of China": ["1912–1949 on the mainland","China's first republic, which lived through warlords, invasion and civil war.","A revolution in 1911 ended more than 2,000 years of rule by emperors. The new republic tried to modernise a poor, divided country, and then Japan invaded."],
+  "Modern Japan": ["1945 to today","A country that rose from ruins to become one of the richest in the world.","Defeat in 1945 left Japan's cities burned and its empire gone. Within about 25 years it was a leader in cars, cameras and electronics, and had given up war as a national right."],
+  "South Korea · ASEAN": ["1945 to today","Former colonies that became some of the fastest-growing economies on Earth.","South Korea went from one of the poorest countries to a maker of chips, ships and pop music in two generations. Southeast Asia's countries formed their own club, ASEAN, in 1967."]
 };
 window.HM_REGIONS = {
   "Americas": "From the Olmec and Maya to the United States, the Americas developed separately until 1492.",
@@ -172,14 +184,14 @@ window.HM_MORE = {
     built: "Topkapi Palace, the Grand Bazaar, and the mosques of the architect Sinan, such as the Süleymaniye in Istanbul and the Selimiye in Edirne.",
     rise: "It started as a small state on the edge of a weakening Byzantium. It used cannon early, had a standing infantry called the Janissaries, and gave Christians and Jews a recognised, though unequal, place.",
     fall: "After the failed siege of Vienna in 1683 it lost ground to Austria and Russia. In the 1800s Balkan peoples won independence. It joined the losing side of World War I, during which its government carried out the Armenian genocide. The sultanate was abolished in 1922.",
-    see: ["Seljuks", "Mamluks", "Byzantium · Franks", 1453, 1914,"Safavid Persia"]
+    see: ["Seljuks", "Mamluks", "Byzantium · Franks", 1453, 1914,"Safavid Persia","Modern Middle East"]
   },
   "Mongol Empire": {
     rulers: [["Genghis Khan (1206–1227)", "united the tribes, promoted people by merit rather than birth, and conquered much of north China and Central Asia."], ["Ögedei (1229–1241)", "built the capital at Karakorum and sent armies into Russia, Poland and Hungary."], ["Möngke (1251–1259)", "the last khan widely obeyed across the whole empire; his brother Hulagu took Baghdad."], ["Kublai Khan (1260–1294)", "finished conquering China and founded the Yuan dynasty."]],
     built: "Few monuments, but a remarkable network: the yam, a chain of relay stations with fresh horses, plus protected trade routes from China to the Black Sea.",
     rise: "Every rider was a skilled archer with several horses, and armies moved faster than anyone could react. They also learned quickly, hiring Chinese and Persian engineers to break city walls.",
     fall: "Genghis's grandsons fought over the throne, and by the 1260s the empire was really four states. Each took on local ways, and plague and revolts followed in the 1300s. The conquests killed millions of people.",
-    see: ["Xiongnu", "Yuan", "Timurids", "Abbasid Caliphate", 1206, 1275, 1347]
+    see: ["Xiongnu", "Yuan", "Timurids", "Abbasid Caliphate", 1206, 1275, 1347,"Golden Horde","Dzungar Khanate"]
   },
   "Maurya": {
     rulers: [["Chandragupta (c. 322–298 BC)", "overthrew the Nanda kings and won lands in the northwest from Seleucus, one of Alexander's generals."], ["Bindusara (c. 298–273 BC)", "extended the empire south."], ["Ashoka (c. 268–232 BC)", "conquered Kalinga, was shaken by the bloodshed, and spent the rest of his reign promoting non-violence and Buddhism."]],
@@ -221,7 +233,7 @@ window.HM_MORE = {
     built: "Railways across India and Africa, undersea telegraph cables around the world, and port cities such as Singapore and Hong Kong. It also spread the English language, common law, football and cricket.",
     rise: "Britain industrialised first, so it had cheap goods to sell and steamships to carry them. After Napoleon's defeat no other navy could match it. Earlier wealth had also come from sugar and the slave trade, which Britain banned in 1807; slavery itself ended in most colonies in the 1830s.",
     fall: "Two world wars left Britain deep in debt while independence movements grew. India left in 1947 and most of Africa in the 1950s and 1960s. Hong Kong was handed back to China in 1997. The empire's record includes famines and violent crackdowns as well as railways and schools.",
-    see: ["France · Britain", "Mughal Empire", "United States", 1839, 1914, 1947,"British Raj"]
+    see: ["France · Britain", "Mughal Empire", "United States", 1839, 1914, 1947,"British Raj","Asante Empire","Colonial Africa"]
   },
   "Greek city-states": {
     rulers: [["Solon (c. 594 BC)", "Athenian lawmaker who cancelled debts and ended the enslaving of citizens who could not pay."], ["Cleisthenes (c. 508 BC)", "reorganised Athens so that ordinary citizens shared power; often called the father of its democracy."], ["Leonidas of Sparta (died 480 BC)", "held the pass at Thermopylae against the Persian army until he and his men were killed."], ["Pericles (leading c. 461–429 BC)", "guided Athens at its height and backed the building of the Parthenon."]],
@@ -256,7 +268,7 @@ window.HM_MORE = {
     built: "The Djinguereber Mosque in Timbuktu, built of mud brick, along with schools and libraries. Families in Timbuktu still look after large collections of old handwritten books.",
     rise: "Mali controlled land near the gold fields and the southern end of the Sahara camel routes. Gold went north, salt came south, and the rulers taxed both. The Niger River tied it all together with food and boats.",
     fall: "Fights over the throne weakened the centre in the late 1300s. Tuareg nomads took Timbuktu in the 1430s, and Songhai then took over the main trade cities. Mali shrank to a small kingdom and broke up in the 1600s.",
-    see: ["Ghana Empire", "Songhai", "Mamluks","Great Zimbabwe"]
+    see: ["Ghana Empire", "Songhai", "Mamluks","Great Zimbabwe","Independent Africa"]
   },
   "Gupta": {
     rulers: [["Chandragupta I (c. 320–335)", "started the empire's rise on the Ganges plain, helped by marriage into the powerful Licchavi family."], ["Samudragupta (c. 335–375)", "a great conqueror who also appears on his coins playing a stringed instrument."], ["Chandragupta II (c. 375–415)", "took western India and its sea ports. His reign is seen as the high point."], ["Skandagupta (c. 455–467)", "fought off the first big Huna attacks."]],
@@ -284,7 +296,7 @@ window.HM_MORE = {
     built: "The Summer Palace outside Beijing, the mountain resort at Chengde, and the Old Summer Palace, which British and French troops looted and burned in 1860. Qianlong's scholars copied out a library of about 3,500 works, while books seen as anti-Manchu were destroyed.",
     rise: "The Manchus had a disciplined army organised into groups called banners. They kept the Chinese exam system and officials, while forcing Chinese men to wear the queue, a long braid. Peace and new crops such as maize and sweet potatoes helped the population grow to around 400 million.",
     fall: "Britain won the Opium Wars and forced China to open its ports. The Taiping Rebellion (1850–1864) killed 20 million people or more. Defeat by Japan in 1895 and the Boxer crisis of 1900 made reform urgent, but it came too late. A revolution began in 1911, and the last emperor, six-year-old Puyi, gave up the throne in February 1912.",
-    see: ["Ming", "China", "British Empire", "Empire of Japan", 1839]
+    see: ["Ming", "China", "British Empire", "Empire of Japan", 1839,"Dzungar Khanate","Republic of China"]
   },
   "United States": {
     rulers: [["George Washington (president 1789–1797)", "led the army to independence, then gave up power after two terms."], ["Abraham Lincoln (1861–1865)", "held the country together in the Civil War and moved to end slavery."], ["Franklin D. Roosevelt (1933–1945)", "led the country through the Great Depression and most of World War II. He is the only president elected four times."], ["Lyndon B. Johnson (1963–1969)", "signed the Civil Rights Act and the Voting Rights Act, and sent large numbers of troops to Vietnam."]],
@@ -312,7 +324,7 @@ window.HM_MORE = {
     built: "The Tomb of Askia, a pyramid-shaped mud-brick monument that still stands at Gao. Timbuktu, already famous, reached its height as a centre of Islamic learning, and many thousands of old manuscripts are still kept by its families and libraries.",
     rise: "Mali was weakening, and Songhai's boats and cavalry could move quickly along the Niger. The empire taxed the trade in gold, salt and enslaved people that crossed the Sahara.",
     fall: "Sons of the royal family fought over the throne. In 1591 a Moroccan army crossed the desert and won the battle of Tondibi with guns, which Songhai's soldiers did not have. The empire broke up, though a smaller Songhai state held on in the south.",
-    see: ["Mali", "Ghana Empire", "Ottoman Empire"]
+    see: ["Mali", "Ghana Empire", "Ottoman Empire","Kingdom of Kongo"]
   },
   "Sasanian Persia": {
     rulers: [["Ardashir I (224–242)", "overthrew the Parthians and founded the dynasty."], ["Shapur I (c. 240–270)", "claimed victory over three Roman emperors, and captured one of them, Valerian, in 260."], ["Khosrow I (531–579)", "reformed taxes and the army, and welcomed Greek and Indian scholars."], ["Khosrow II (590–628)", "took Jerusalem and Egypt from Byzantium, then lost it all again."]],
@@ -354,7 +366,7 @@ window.HM_MORE = {
     built: "Angkor Wat, one of the largest religious monuments in the world, and the Bayon temple with its giant carved faces. Around them lay a spread-out city with canals and huge reservoirs. The largest, the West Baray, is about 8 km long.",
     rise: "The great lake of Tonlé Sap gave fish, and its yearly floods gave rich rice land. Storing and moving water helped feed hundreds of thousands of people. Kings linked themselves to the Hindu gods and later to Buddhism.",
     fall: "Long droughts broken by violent floods damaged the water system in the 1300s and 1400s. The Thai kingdom of Ayutthaya attacked, and by tradition took Angkor in 1431. The court moved south towards Phnom Penh, closer to sea trade. Angkor Wat itself was never fully abandoned.",
-    see: ["Cholas", "Song", "Yuan","Majapahit"]
+    see: ["Cholas", "Song", "Yuan","Majapahit","South Korea · ASEAN"]
   },
   "Tokugawa Japan": {
     rulers: [["Tokugawa Ieyasu (shogun 1603–1605)", "won the battle of Sekigahara in 1600, ended a century of civil war, and kept real power until he died in 1616."], ["Tokugawa Iemitsu (1623–1651)", "made lords spend every other year in Edo, banned Christianity harshly, and closed most of the country to foreigners."], ["Tokugawa Yoshimune (1716–1745)", "cut spending, encouraged new crops and allowed in Western books on practical subjects."], ["Tokugawa Yoshinobu (1866–1867)", "the last shogun. He handed power back to the emperor."]],
@@ -368,7 +380,7 @@ window.HM_MORE = {
     built: "The Three Gorges Dam, the world's largest power station, and the world's longest high-speed rail network. Shenzhen went from a small border town to a city of more than 17 million people in about 40 years. China landed a probe on the far side of the Moon in 2019, the first country to do so.",
     rise: "Reforms let farmers sell their own crops and let coastal cities welcome foreign factories. A huge, increasingly educated workforce and high savings paid for roads, ports and power. Joining the World Trade Organization in 2001 sped up exports. Hundreds of millions of people rose out of extreme poverty.",
     now: "It is the second-largest economy at market prices and the largest maker of goods. Its population has begun to shrink, its property market has slumped, and it competes with the United States over trade, technology and Taiwan. The Communist Party allows no organised opposition.",
-    see: ["Qing", "United States", "India", 1949, 2008]
+    see: ["Qing", "United States", "India", 1949, 2008,"Republic of China"]
   },
   "India": {
     rulers: [["Jawaharlal Nehru (prime minister 1947–1964)", "set up a secular democracy, built up heavy industry and stayed out of the Cold War blocs."], ["Indira Gandhi (1966–1977 and 1980–1984)", "won the 1971 war that created Bangladesh, but suspended civil rights during the Emergency of 1975–1977."], ["P. V. Narasimha Rao (1991–1996)", "opened up the economy with his finance minister, Manmohan Singh."], ["Narendra Modi (since 2014)", "leads the Hindu nationalist BJP. He has pushed new roads and digital payments, and critics say minorities and the press are under more pressure."]],
@@ -389,7 +401,7 @@ window.HM_MORE = {
     built: "Tall stone stelae carved to look like many-storeyed buildings, marking royal tombs. The largest standing today is about 24 metres high, and an even bigger one, about 33 metres, lies broken on the ground. Aksum also developed the Ge'ez script, whose letters are still used in Ethiopia and Eritrea.",
     rise: "Its port at Adulis sat on the sea route between the Roman world and India. Merchants came for ivory, gold and incense. The highlands inland had good rain and fertile soil, enough to feed a large capital.",
     fall: "Persia took Yemen in the 570s, and the Arab conquests of the 600s then turned Red Sea trade away from Aksum. Worn-out soil and less rain may have made things worse. Power moved south into the highlands, where Christian kingdoms carried on its faith and traditions.",
-    see: ["Kush", "Roman Empire", "Sasanian Persia", "Umayyad Caliphate", 622]
+    see: ["Kush", "Roman Empire", "Sasanian Persia", "Umayyad Caliphate", 622,"Ethiopian Empire"]
   },
   "Hittites": {
     rulers: [["Hattusili I (c. 1650 BC)", "made Hattusa the capital and led armies into Syria."], ["Mursili I (c. 1600 BC)", "marched all the way to Babylon and sacked it, ending Hammurabi's dynasty. He was murdered soon after he came home."], ["Suppiluliuma I (c. 1350 BC)", "broke the rival kingdom of Mitanni and took control of northern Syria."], ["Hattusili III (c. 1267–1237 BC)", "made peace with Ramesses II of Egypt and later sent him a daughter to marry."]],
@@ -431,7 +443,7 @@ window.HM_MORE = {
     built: "The Soviet Union launched the first satellite, Sputnik, in 1957 and put the first person in space, Yuri Gagarin, in 1961. Western Europe built public health systems and welfare states. Six countries formed a common market in 1957, the start of today's European Union.",
     rise: "Soviet factories and enormous sacrifice, with about 27 million dead, did much to defeat Nazi Germany. The Red Army then held eastern Europe. In the west, American Marshall Plan money and open trade helped bring decades of fast growth.",
     fall: "The planned economy could make steel and rockets but struggled to supply everyday goods. The arms race, the war in Afghanistan and lower oil prices strained it further. The Berlin Wall opened in 1989, and by the end of 1991 the Soviet Union had split into 15 countries.",
-    see: ["British Empire", "United States", "EU · Russia", 1914, 1939, 1991]
+    see: ["British Empire", "United States", "EU · Russia", 1914, 1939, 1991,"Central Asia · Mongolia"]
   },
   "Yuan": {
     rulers: [["Kublai Khan (1260–1294)", "Genghis Khan's grandson. He declared the Yuan dynasty in 1271 and finished conquering the Song in 1279."], ["Temür (1294–1307)", "kept the empire steady, ended costly overseas attacks and made peace with the other Mongol khans."], ["Ayurbarwada (1311–1320)", "brought back the exams for choosing officials, based on Confucian learning."], ["Toghon Temür (1333–1368)", "the last Yuan emperor to rule China. He fled north to the steppe as rebels closed in."]],
@@ -452,14 +464,14 @@ window.HM_MORE = {
     built: "Mexico City, built over the Aztec capital, and the silver city of Potosí in Bolivia, once among the largest cities in the Americas. Universities were founded in Lima and Mexico City in 1551. Sugar, tobacco and cotton plantations were built on slave labour.",
     rise: "Smallpox and other new diseases killed so many people that native states could not hold out. Silver from Mexico and Peru paid for Spain's wars and flowed as far as China. About 12.5 million Africans were forced onto slave ships, and most of the survivors were taken to Brazil and the Caribbean.",
     fall: "Colonists resented taxes and trade rules set in Europe. The American and French revolutions gave them ideas and examples. When Napoleon invaded Spain in 1808, its colonies began to govern themselves. By 1826 Spain held only Cuba and Puerto Rico in the Americas, and Brazil had left Portugal in 1822.",
-    see: ["Aztec · Inca", "Spain · Habsburgs", "France · Britain", "United States", 1492, 1776, 1789]
+    see: ["Aztec · Inca", "Spain · Habsburgs", "France · Britain", "United States", 1492, 1776, 1789,"Kingdom of Kongo"]
   },
   "Empire of Japan": {
     rulers: [["Emperor Meiji (1867–1912)", "the symbol of Japan's modernisation, which was run mostly by a small group of reformers."], ["Ito Hirobumi (first prime minister, 1885)", "led the writing of the 1889 constitution and was later the first Japanese resident-general in Korea."], ["Hideki Tojo (prime minister 1941–1944)", "the general in charge when Japan attacked Pearl Harbor. He was hanged for war crimes in 1948."], ["Emperor Hirohito (1926–1989)", "announced the surrender by radio in August 1945 and stayed on the throne as a symbol without power."]],
     built: "Japan's first railway, from Tokyo to Yokohama, in 1872, along with a national school system, shipyards and modern silk mills. Family firms such as Mitsubishi and Mitsui grew into industrial giants. By the 1930s its navy was one of the three largest in the world.",
     rise: "Leaders feared being colonised, so they sent students abroad and copied what worked best: a British-style navy, a German-style army. Victories over China in 1895 and Russia in 1905 brought Taiwan and influence over Korea, which Japan annexed in 1910.",
     fall: "The army seized Manchuria in 1931 and began full war with China in 1937, where its troops killed huge numbers of civilians, including in Nanjing. Attacking the United States in 1941 brought a war Japan could not win. After atomic bombs hit Hiroshima and Nagasaki and the Soviets attacked, it surrendered in 1945. A new peaceful constitution took effect in 1947.",
-    see: ["Tokugawa Japan", "Qing", "China", "United States", 1868, 1939,"Joseon Korea"]
+    see: ["Tokugawa Japan", "Qing", "China", "United States", 1868, 1939,"Joseon Korea","Republic of China","Modern Japan"]
   },
   "EU · Russia": {
     rulers: [["Jacques Delors (European Commission president 1985–1995)", "prepared the single market and the plan that led to the euro."], ["Helmut Kohl (German chancellor 1982–1998)", "reunited Germany in 1990 and tied it closely to its European partners."], ["Boris Yeltsin (Russian president 1991–1999)", "ended Soviet rule and moved fast to a market economy, while incomes collapsed and a few men grew very rich."], ["Vladimir Putin (in power since 2000)", "rebuilt central control, silenced rivals and took Russia to war in Ukraine."], ["Angela Merkel (German chancellor 2005–2021)", "led Europe's largest economy through the euro debt crisis and the arrival of over a million refugees in 2015."]],
@@ -508,7 +520,7 @@ window.HM_MORE = {
     built: "Samarkand, with its giant turquoise domes, the Bibi-Khanym mosque and Timur's own tomb, the Gur-e-Amir. Ulugh Beg added a college on the Registan square and an observatory with an enormous arc for measuring the stars. Herat became famous for painted books and poetry.",
     rise: "The Mongol states in Iran and Central Asia had fallen apart, leaving no strong rival. Timur was not a descendant of Genghis Khan, so he married into the family and ruled through puppet khans. He held his army together with constant campaigns and loot, and sent captured craftsmen to Samarkand.",
     fall: "Timur conquered far more than he organised, and much of it slipped away when he died. Princes fought one another in every generation. Uzbek armies took Samarkand around 1500 and Herat in 1507. The family's art and court style lived on in Mughal India and Safavid Iran.",
-    see: ["Mongol Empire", "Delhi Sultanate", "Mughal Empire", "Ottoman Empire", "Mamluks","Safavid Persia"]
+    see: ["Mongol Empire", "Delhi Sultanate", "Mughal Empire", "Ottoman Empire", "Mamluks","Safavid Persia","Golden Horde"]
   },
   "Ghana Empire": {
     rulers: [["The ghana", "this was the ruler's title, meaning something like 'warrior king'. Outsiders used it as the name of the land, which its own people called Wagadu."], ["Tunka Manin (from about 1063)", "the king described by the Spanish Arab writer al-Bakri. He was said to be able to raise 200,000 warriors, which is probably an exaggeration."], ["Soumaoro Kanté (early 1200s)", "king of the Sosso, who took over Ghana's lands before Sundiata of Mali defeated him."]],
@@ -663,7 +675,7 @@ window.HM_MORE = {
     rise: "The high grasslands were good for cattle, the main form of wealth. The city also had a hand in the gold and ivory trade that ran to ports on the Indian Ocean coast. Pieces of Chinese and Persian pottery found in the ruins show how far that trade reached.",
     fall: "The city had lost its power by about 1500, and in time it was abandoned. Nobody is sure why. Worn-out land, a drier climate and trade routes moving north are the usual explanations. The states of Mutapa and Torwa took over its role. Under white rule, officials in Rhodesia pushed the false claim that outsiders had built the city.",
     now: "The ruins are a UNESCO World Heritage Site, and the country took the name Zimbabwe at independence in 1980.",
-    see: ["Mali","Songhai","Ming","British Empire"]
+    see: ["Mali","Songhai","Ming","British Empire","Independent Africa"]
   },
   "Safavid Persia": {
     rulers: [["Ismail I (1501–1524)","took the throne as a teenager and made Shia Islam the official faith."],["Tahmasp I (1524–1576)","held the state together for more than 50 years and was a great patron of painting."],["Abbas I, 'the Great' (1588–1629)","rebuilt the army, won back lost land and moved the capital to Isfahan."],["Soltan Hoseyn (1694–1722)","the weak last shah to hold real power, who surrendered Isfahan to Afghan rebels."]],
@@ -671,7 +683,7 @@ window.HM_MORE = {
     rise: "Ismail led a religious movement whose Turkic warriors, the Qizilbash, were fiercely loyal to him. Later Abbas built a standing army with guns that answered to the shah alone. Selling silk to Europe brought in money.",
     fall: "Long wars with the Ottomans were costly, starting with a heavy defeat at Chaldiran in 1514. After Abbas, most shahs were poorly prepared to rule. Afghan rebels took Isfahan in 1722 after a siege that starved the city. The general Nader pushed them out, then made himself shah in 1736.",
     now: "Iran is still a mainly Shia country, and Isfahan's great square is a UNESCO World Heritage Site.",
-    see: ["Timurids","Ottoman Empire","Mughal Empire","Sasanian Persia"]
+    see: ["Timurids","Ottoman Empire","Mughal Empire","Sasanian Persia","Modern Middle East"]
   },
   "Kushans": {
     rulers: [["Kujula Kadphises (1st century AD)","united the Yuezhi clans and founded the empire."],["Vima Kadphises (c. AD 100)","issued large numbers of gold coins, which made trade easier."],["Kanishka (c. AD 127–150)","the most famous Kushan king, remembered as a great supporter of Buddhism."],["Vasudeva I (c. AD 190–230)","the last of the strong rulers, whose Indian name shows how much the dynasty had changed."]],
@@ -707,7 +719,7 @@ window.HM_MORE = {
     rise: "Rich volcanic soil grew plenty of rice, and Java's ports handled spices from the Maluku Islands. Many distant places on its list of subjects probably just sent tribute or traded, so historians still argue over how much it really controlled.",
     fall: "A civil war in the early 1400s weakened the court. The new Muslim port of Malacca drew away trade, and Muslim states grew along Java's north coast. One of them, Demak, conquered what was left around 1527. Some Hindu-Buddhist nobles and artists are said to have moved to Bali.",
     now: "Indonesia looks back on Majapahit as an early model of unity. The national motto, 'Unity in Diversity', comes from a Majapahit poem.",
-    see: ["Srivijaya","Yuan","Khmer","Ming"]
+    see: ["Srivijaya","Yuan","Khmer","Ming","South Korea · ASEAN"]
   },
   "Joseon Korea": {
     rulers: [["Taejo (1392–1398)","the general, born Yi Seong-gye, who overthrew the old Goryeo kingdom."],["Sejong the Great (1418–1450)","backed science and farming, and created the Korean alphabet, Hangul."],["Yi Sun-sin (admiral, 1545–1598)","beat far larger Japanese fleets, using armoured 'turtle ships' among others."],["Gojong (1863–1907)","the last Joseon king, who declared the Korean Empire in 1897."]],
@@ -715,7 +727,99 @@ window.HM_MORE = {
     rise: "Officials were chosen through tough exams in the Confucian classics, as in China. Good relations with the Ming brought long periods of peace. New farming methods helped the population grow.",
     fall: "Japan's invasions of 1592 to 1598 wrecked much of the country, and the Manchus invaded in 1627 and 1636. In the 1800s court families fought over power while peasants revolted. Japan forced Korea to open its ports in 1876 and annexed it in 1910.",
     now: "Hangul is used in both North and South Korea, and South Korea celebrates it with a national holiday every October.",
-    see: ["Silla · Nara Japan","Ming","Qing","Tokugawa Japan","Empire of Japan"]
+    see: ["Silla · Nara Japan","Ming","Qing","Tokugawa Japan","Empire of Japan","South Korea · ASEAN"]
+  },
+  "Kingdom of Kongo": {
+    rulers: [["João I (Nzinga a Nkuwu, died c. 1509)","the king who was baptised in 1491, a few years after the first Portuguese ships arrived."],["Afonso I (c. 1509–1542)","made Kongo a Christian kingdom with its own schools, and wrote to the king of Portugal to protest against slave traders taking his people."],["Garcia II (1641–1660)","sided with the Dutch against Portugal and ruled when the court was at its grandest."],["Beatriz Kimpa Vita (1684–1706)","a young prophet who tried to reunite the kingdom and was burned as a heretic."]],
+    built: "A hilltop capital, Mbanza Kongo, that early Portuguese visitors compared to one of their own cities. Kongo weavers made raffia cloth so fine that Europeans likened it to velvet, and small shells called nzimbu served as money.",
+    rise: "The kings controlled the shell money, taxed trade between the coast and the interior, and chose the governors of their provinces. Contact with Portugal brought new goods, writing and allies.",
+    fall: "Demand for slaves from Portuguese traders fed wars across the region. In 1665 a Portuguese army killed King António I at the battle of Mbwila. Rival royal families then fought for the throne for decades, and many of the captives were shipped to the Americas. Portugal later took control and abolished the title of king in 1914.",
+    now: "The old capital, in northern Angola, became a UNESCO World Heritage Site in 2017. Millions of people still speak Kikongo.",
+    see: ["Songhai","Colonial Americas","Colonial Africa",1492]
+  },
+  "Ethiopian Empire": {
+    rulers: [["Yekuno Amlak (1270–1285)","founded the Solomonic dynasty, which ruled for most of the next 700 years."],["Zara Yaqob (1434–1468)","a strong ruler and writer who reformed the church."],["Fasilides (1632–1667)","ended a religious civil war and founded the capital at Gondar."],["Menelik II (1889–1913)","defeated Italy at Adwa, roughly doubled the size of the country and founded Addis Ababa."],["Haile Selassie (1930–1974)","the last emperor, who appealed to the League of Nations when Italy invaded."]],
+    built: "The stone castles of Gondar, begun in the 1630s, and churches painted with bright scenes from the Bible. Under Menelik came a railway to the coast, modern schools and the new capital.",
+    rise: "The high mountains were hard to invade and good for farming. A shared church and written language held the core of the empire together. In the 1800s its rulers bought modern rifles and played the European powers against each other.",
+    fall: "From the 1760s to 1855 regional lords held the real power while emperors were figureheads. Italy occupied the country from 1936 to 1941 and used poison gas in the invasion. After a terrible famine in 1973, soldiers overthrew Haile Selassie the next year.",
+    now: "Ethiopia is one of the most populous countries in Africa, and the African Union has its headquarters in Addis Ababa.",
+    see: ["Aksum","Colonial Africa","Independent Africa","Ottoman Empire"]
+  },
+  "Asante Empire": {
+    rulers: [["Osei Tutu (died 1717)","brought the Asante states together and beat their overlord, Denkyira, in 1701."],["Okomfo Anokye","the priest who, by tradition, called down the Golden Stool."],["Opoku Ware I (c. 1720–1750)","conquered widely and made Asante the leading power in the region."],["Osei Bonsu (c. 1804–1824)","ruled when the empire was near its largest."],["Yaa Asantewaa","the queen mother of Ejisu, who led the last war against the British in 1900."]],
+    built: "A capital at Kumasi with wide streets, a royal palace and a network of roads that messengers used to carry orders. Asante goldsmiths made superb jewellery and regalia, and weavers created kente cloth.",
+    rise: "The land had gold and kola nuts, both in demand in the north and on the coast. The Asante also sold captives into the Atlantic slave trade in return for guns. A skilled civil service kept track of taxes and tribute.",
+    fall: "Britain wanted control of the coast and its trade. British troops burned Kumasi in 1874 and sent King Prempeh I into exile in 1896. When the governor demanded the Golden Stool in 1900, the Asante rose up. They lost the war, but the stool was kept hidden and never handed over.",
+    now: "The Asante king still holds court in Kumasi, though he has no formal political power. Kente cloth is known around the world.",
+    see: ["Songhai","British Empire","Colonial Africa","Independent Africa"]
+  },
+  "Colonial Africa": {
+    people: [["Samori Ture (c. 1830–1900)","built a state in West Africa and fought the French for more than 15 years."],["Leopold II of Belgium","ran the Congo as his private property from 1885 to 1908, with forced labour, terror and a huge loss of life."],["Cecil Rhodes","a mining tycoon who pushed British rule north from South Africa."],["Menelik II of Ethiopia","kept his country independent by beating Italy in 1896."],["Kwame Nkrumah","led the Gold Coast to independence as Ghana in 1957."]],
+    built: "Railways, ports, mines and plantations, laid out mainly to carry minerals, cotton, rubber and cocoa to the coast. African workers built them, often by force. Missions and colonial schools taught only a small share of children, but some of their pupils went on to lead the independence movements.",
+    rise: "Machine guns, steamships and quinine, a medicine against malaria, let small armies push inland. European states raced each other for land and raw materials. At the Berlin Conference of 1884–85 they agreed rules for claiming territory, with no Africans invited.",
+    fall: "People resisted from the start, and some revolts were put down with mass killing, as with the Herero and Nama in German South West Africa from 1904. More than a million Africans served in the Second World War and came home expecting change. Strikes, new parties and wars such as Algeria's (1954–62) made empire too costly to keep.",
+    see: ["Ethiopian Empire","Asante Empire","Independent Africa","British Empire",1914,1939]
+  },
+  "Independent Africa": {
+    people: [["Kwame Nkrumah","first leader of Ghana, who wanted a united Africa."],["Julius Nyerere","first president of Tanzania, who promoted Swahili and village schools."],["Nelson Mandela","spent 27 years in prison, then became South Africa's first Black president in 1994."],["Wangari Maathai","the Kenyan whose movement planted tens of millions of trees, and who won the Nobel Peace Prize in 2004."]],
+    built: "The Organisation of African Unity, set up in 1963 and replaced by the African Union in 2002. Nigeria's film industry is one of the busiest in the world, and Kenya's M-Pesa, launched in 2007, showed how to bank by mobile phone.",
+    rise: "After two world wars the European empires were weak, and independence movements were strong. The last big struggles were in the south. Angola and Mozambique broke free of Portugal in 1975, Zimbabwe ended white rule in 1980 and South Africa ended apartheid in the early 1990s.",
+    now: "Life has improved in many ways: far more children survive and go to school than in 1960. But colonial borders, Cold War meddling, coups and debt left deep problems. About 800,000 people were murdered in Rwanda's 1994 genocide, and wars in Congo have cost millions of lives. Africa has about 1.5 billion people, and the UN expects around a quarter of the world to live there by 2050.",
+    see: ["Colonial Africa","Ethiopian Empire","Great Zimbabwe","Mali",1991]
+  },
+  "Modern Middle East": {
+    people: [["Mustafa Kemal Atatürk","founded the Turkish Republic in 1923 and gave it secular laws and a Latin alphabet."],["Ibn Saud","united most of Arabia by force and founded Saudi Arabia in 1932."],["David Ben-Gurion","declared the state of Israel in 1948 and was its first prime minister."],["Gamal Abdel Nasser","the Egyptian leader who took over the Suez Canal in 1956 and became a hero of Arab nationalism."],["Ruhollah Khomeini","led Iran's 1979 revolution, which replaced the shah with an Islamic republic."]],
+    built: "A huge oil and gas industry, and Gulf cities such as Dubai and Doha that grew from small ports in a couple of generations. In 1960 oil producers founded OPEC in Baghdad to gain more say over prices.",
+    rise: "Oil was found in Iran in 1908 and in Saudi Arabia in 1938. In 1973 Arab producers cut supplies to countries that backed Israel in that year's war. Prices roughly quadrupled, and money poured into the Gulf.",
+    now: "The region has also seen long conflicts. The war of 1948 created Israel and drove about 700,000 Palestinians from their homes, and the dispute remains unsolved. Iran and Iraq fought from 1980 to 1988, the United States invaded Iraq in 2003, and mass protests in 2011, the Arab Spring, toppled several rulers. Gulf states are now trying to earn less from oil and more from finance, tourism and technology.",
+    see: ["Ottoman Empire","Safavid Persia","British Empire","United States",1914]
+  },
+  "Golden Horde": {
+    rulers: [["Batu (died c. 1255)","led the invasion of Russia, Poland and Hungary, and founded the Horde."],["Berke (c. 1257–1266)","the first Mongol khan to become Muslim, who went to war with his own cousins in Persia."],["Özbeg (c. 1313–1341)","made Islam the state religion and ruled at the height of its power."],["Tokhtamysh (c. 1380–1395)","reunited the Horde and burned Moscow in 1382, then was crushed by Timur."]],
+    built: "Sarai, a large trading city on the lower Volga with mosques, workshops and piped water. A relay system of horses and riders carried messages quickly across the steppe.",
+    rise: "Its horsemen controlled the grasslands north of the Black and Caspian Seas and the trade routes that crossed them. Instead of governing the Russian princes directly, the khans made them compete for the right to collect tribute.",
+    fall: "The Black Death struck in the 1340s, and rival khans then fought for the throne. Timur wrecked its cities in 1395. The Horde split into smaller states such as Kazan and Crimea. Moscow stopped paying tribute, a break usually dated to 1480, and the last remnant fell in 1502.",
+    see: ["Mongol Empire","Timurids","Vikings · Kievan Rus","Dzungar Khanate",1206,1347]
+  },
+  "Dzungar Khanate": {
+    rulers: [["Erdeni Batur (1634–1653)","the founder, who brought in farmers and built a small capital."],["Galdan (1670s–1697)","trained as a Buddhist monk in Tibet, then conquered the oasis cities and fought the Qing."],["Tsewang Rabtan (1697–1727)","seized Lhasa in 1717, until a Qing army drove his troops out."],["Galdan Tseren (1727–1745)","the last strong ruler, who beat a Qing army in 1731."]],
+    built: "Monasteries and workshops that made their own cannon and gunpowder. In 1648 the monk Zaya Pandita created the Clear Script, an alphabet that fitted the way western Mongols spoke.",
+    rise: "They mixed old steppe cavalry skills with new firearms. Taxes from the Silk Road oases paid for the army, and close ties with Tibetan Buddhism gave the rulers prestige.",
+    fall: "In 1696 the Kangxi emperor's armies crushed Galdan in Mongolia. After Galdan Tseren died in 1745, his heirs fought each other. The Qianlong emperor invaded in 1755, and when the Dzungars rebelled he ordered them wiped out. War, killing and smallpox destroyed most of the population, and many historians call it genocide.",
+    now: "The Qing named the conquered land Xinjiang, meaning 'new frontier'. It is now a region of China. With Russia expanding from the other side, the age of nomad empires was over.",
+    see: ["Qing","Mongol Empire","Golden Horde","Central Asia · Mongolia"]
+  },
+  "Central Asia · Mongolia": {
+    people: [["Kenesary Kasymov (1802–1847)","the last Kazakh khan, who led a ten-year revolt against Russian rule."],["Damdin Sükhbaatar (1893–1923)","a leader of Mongolia's 1921 revolution, whose statue stands in the capital's main square."],["Yuri Gagarin","the first person in space, launched from Baikonur in Kazakhstan in 1961."],["Nursultan Nazarbayev","the first president of independent Kazakhstan, who ruled until 2019."]],
+    built: "Railways across the desert, the Baikonur spaceport, and giant canals to water cotton fields. The canals took so much water from the rivers that the Aral Sea, once one of the largest lakes in the world, mostly dried up.",
+    rise: "Under Soviet rule nearly everyone learned to read, and cities and industry grew. Independence came in 1991 when the Soviet Union broke apart. Kazakhstan has large reserves of oil and is the world's biggest producer of uranium.",
+    fall: "Russia took Tashkent in 1865 and most of the region by the mid-1880s. In the early 1930s Soviet officials forced herders onto collective farms and took their animals. The famine that followed killed about 1.5 million people in Kazakhstan, over a third of all Kazakhs.",
+    now: "The countries now balance between Russia, China and the West. In Mongolia, a democracy since 1990, a large share of families still herd animals.",
+    see: ["Dzungar Khanate","Mongol Empire","USSR · Europe",1991]
+  },
+  "Republic of China": {
+    people: [["Sun Yat-sen (1866–1925)","the revolutionary who served briefly as the first president and is honoured in both Beijing and Taipei."],["Yuan Shikai","a general who took over as president, and tried to make himself emperor in 1915."],["Chiang Kai-shek","led the Nationalist government from 1928 and through the war with Japan."],["Mao Zedong","led the Communists, who won the civil war in 1949."]],
+    built: "Modern universities, banks, railways and a lively film and publishing scene in Shanghai. Writers began to use everyday spoken Chinese in place of the old classical style, which made books easier to read.",
+    rise: "The Qing had lost wars and public trust, and army units revolted in 1911. In 1919 students marched against the peace treaty that gave Japan former German rights in China. This May Fourth Movement spread new ideas about science, democracy and nationhood.",
+    fall: "After 1916 warlords carved up the country, until Chiang's army mostly reunited it in 1928. Japan seized Manchuria in 1931 and launched a full invasion in 1937, killing huge numbers of civilians in Nanjing. The war cost China perhaps 15 to 20 million lives. High inflation and corruption then turned many people against the Nationalists, and the Communists won in 1949.",
+    now: "The Republic's government moved to Taiwan in 1949, and still governs there. Taiwan became a democracy in the 1990s. Beijing claims the island as part of China.",
+    see: ["Qing","China","Empire of Japan",1939,1949]
+  },
+  "Modern Japan": {
+    people: [["Douglas MacArthur","the American general who ran the occupation until 1951 and oversaw a new constitution."],["Shigeru Yoshida","the prime minister who chose to rely on the United States for defence and put the economy first."],["Hayato Ikeda","the prime minister who promised in 1960 to double incomes within ten years, and beat the target."],["Akio Morita","co-founder of Sony, which helped make 'Made in Japan' a mark of quality."]],
+    built: "The first high-speed railway, the Shinkansen, opened in 1964 just before the Tokyo Olympics. Toyota's lean way of making cars was copied around the world, and Japanese video games, comics and animation found fans everywhere.",
+    rise: "Land reform gave farmers their own fields, and nearly everyone was well schooled. American orders during the Korean War restarted the factories. Families saved a lot, and banks and government steered the money into industry.",
+    fall: "In the late 1980s land and share prices shot up, then crashed in the early 1990s. Growth was slow for decades afterwards, and China passed Japan as the second-largest economy in 2010. The population has been shrinking since around 2010. In 2011 an earthquake and tsunami killed about 18,000 people and wrecked the Fukushima nuclear plant.",
+    now: "Japan is still one of the largest economies, and its people live longer than almost anyone else. Its big challenge is caring for an ageing population with fewer workers.",
+    see: ["Empire of Japan","Tokugawa Japan","South Korea · ASEAN","United States",1939]
+  },
+  "South Korea · ASEAN": {
+    people: [["Sukarno","declared Indonesia's independence from the Dutch in 1945 and was its first president."],["Ho Chi Minh","led Vietnam's fight against France, then North Vietnam in the war with the South and the United States."],["Lee Kuan Yew","the prime minister who turned Singapore from a port city into a rich state, with tight limits on dissent."],["Park Chung-hee","the general who ruled South Korea from 1961 to 1979 and drove its industrial boom."],["Kim Dae-jung","a democracy campaigner who survived a death sentence, became South Korea's president and won the Nobel Peace Prize in 2000."]],
+    built: "Company giants such as Samsung and Hyundai, one of the world's busiest ports in Singapore, and factories across Vietnam, Thailand and Malaysia. Korean films, television dramas and pop music now reach a global audience.",
+    rise: "Governments put money into schools and pushed companies to sell abroad. The United States opened its market to its Cold War allies. Later, firms from Japan, Korea and Taiwan built factories in Southeast Asia, where wages were lower.",
+    fall: "The path was hard. The Korean War of 1950–53 killed millions and left the peninsula divided. Vietnam was at war almost without a break until 1975. In Cambodia the Khmer Rouge caused the deaths of between 1.5 and 2 million people from 1975 to 1979. A financial crisis hit the whole region in 1997.",
+    now: "ASEAN has 11 members, after Timor-Leste joined in 2025, and nearly 700 million people. South Korea is a wealthy democracy with one of the lowest birth rates in the world. North Korea remains poor, closed and armed with nuclear weapons.",
+    see: ["Joseon Korea","Khmer","Majapahit","Modern Japan","China"]
   }
 };
 
