@@ -1,6 +1,56 @@
 [
  {
   "added": "2026-12-31",
+  "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/djipay_spatialtranscriptomics-statistics-ai-share-7544439204601171968-hU7l/",
+  "title": "noisyground: test whether gene expression predicted from H&E beats the spatial measurement itself (Bioptimus)",
+  "author": "Jean-Philippe Vert",
+  "cat": "singlecell",
+  "why": "Preprint plus a small Python package: with the company's own model, predictions were estimated closer to the truth than Visium for 18 to 71% of tested genes depending on the setup, but only 2 to 8% on Xenium when used without training; the test assumes prediction and measurement errors are independent.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/daniel-probst-803706144_hey-biologists-ive-been-playing-around-share-7544423188168994818-hV_C/",
+  "title": "FloDR: a UMAP alternative that can map points back to the original data",
+  "author": "Daniel Probst",
+  "cat": "singlecell",
+  "why": "Open Python package (pip install flodr) for 2D maps that keep more of the global layout; in the authors' preprint it kept more neighbors than UMAP on three of four single-cell atlases, and the reverse mapping could help explain what separates clusters.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/computationalproteomics_deepseek-claude-proteomics-share-7544377589558239232-3Mn-/",
+  "title": "2 million public proteomics samples now have usable metadata, annotated with AI agents (PRIDE, EMBL-EBI)",
+  "author": "Yasset Perez-Riverol",
+  "cat": "agents",
+  "why": "Open sample and experiment design tables for about 47,000 datasets, drafted by AI agents and corrected with about 50 volunteers, make public proteomics data far easier to reuse; gaps remain, with disease filled in for 46% of applicable samples and age for 16%.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-30",
+  "url": "https://www.linkedin.com/posts/yinjun111_very-little-correlation-of-rna-and-protein-share-7544245138504671232-E3zK/",
+  "title": "GTEx tissue proteomics: about 10,000 proteins in five human tissues, with weak RNA-protein agreement",
+  "author": "Jun Yin",
+  "cat": "general",
+  "why": "A rare non-plasma resource linking genetic variants to protein levels (about 2,000 cis-pQTLs), useful for target validation; the post cites a median RNA-protein correlation of only 0.13, a figure not in the 2025 preprint's abstract.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/amrutesh-puranik_in-2027-curated-good-data-is-gold-share-7544274937918685184-8gJ4/",
+  "title": "GSK licenses Onyx's immune data that follows the same people over time, to train AI models",
+  "author": "Amrutesh Puranik (sharing Cameron Field)",
+  "cat": "industry",
+  "why": "The deal covers repeated immune profiling of healthy people and autoimmune patients, including single-cell multiomics; a sign that pharma is paying for well-designed data and not only for models.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
   "posted": "2026-12-30",
   "url": "https://www.linkedin.com/posts/researchers-studying-noonan-syndrome-used-share-7544084896567181312-Yz1P/",
   "title": "Molecular glues that strengthen a natural brake on RAS signaling, tested for Noonan syndrome (UCSF)",
