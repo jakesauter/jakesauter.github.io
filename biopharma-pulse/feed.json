@@ -1,5 +1,35 @@
 [
  {
+  "added": "2026-12-31",
+  "posted": "2026-12-30",
+  "url": "https://www.linkedin.com/posts/researchers-studying-noonan-syndrome-used-share-7544084896567181312-Yz1P/",
+  "title": "Molecular glues that strengthen a natural brake on RAS signaling, tested for Noonan syndrome (UCSF)",
+  "author": "National Cancer Institute (NCI)",
+  "cat": "ai-drug",
+  "why": "Instead of blocking an overactive protein, the compounds hold two proteins together in the \"off\" state (14-3-3 and C-RAF, going by the lab's earlier papers); the effect showed up across several Noonan mutations, but only in lab-grown cells so far.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-29",
+  "url": "https://www.linkedin.com/posts/dragomir-voicu_34-mb-thats-all-it-takes-telegram-just-share-7543849733300170752-T6Sw/",
+  "title": "TinyASR: Telegram's open-source offline speech recognition, 75 languages including Cantonese and Mandarin",
+  "author": "Dragomir Voicu",
+  "cat": "ml",
+  "why": "Packs of 30 to 38 MB run on a phone or in the browser under an Apache 2.0 license; its own benchmarks put it well ahead of Apple's and Google's phone models in Hindi, but about level with Apple's in Mandarin and Cantonese.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/gabor-pikats-167471116_aisecurity-localai-mistralai-share-7544345653682966529-oImz/",
+  "title": "Mistral Vibe Desktop can send your chat to the cloud even when you run a local model",
+  "author": "Gabor Pikats",
+  "cat": "agents",
+  "why": "The \"suggest my next message\" helper uses a small Mistral-hosted model when one is available, separate from the telemetry switch; the open source code matches this, and setting your own model under [utility_models] avoids it. Worth checking before using any \"local\" agent on private data.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-30",
   "posted": "2026-12-30",
   "url": "https://www.linkedin.com/posts/recent-results-from-a-phase-3-clinical-trial-share-7544108807300304896-cu5w/",
