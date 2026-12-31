@@ -2,6 +2,26 @@
  {
   "added": "2026-12-30",
   "posted": "2026-12-30",
+  "url": "https://www.linkedin.com/posts/recent-results-from-a-phase-3-clinical-trial-share-7544108807300304896-cu5w/",
+  "title": "Adding daratumumab to first-line myeloma treatment: long-term model of two phase 3 trials (Journal of Clinical Oncology)",
+  "author": "Memorial Sloan Kettering Cancer Center",
+  "cat": "industry",
+  "why": "The post's jump from 7.3 to 17.1 years without progression is a model projection, not observed follow-up, and in the paper it belongs to PERSEUS, the trial in patients eligible for a transplant; for patients who can't have one (CEPHEUS), the projection is 4.4 to 8.3 years.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-22",
+  "url": "https://www.linkedin.com/posts/understanding-the-dynamics-between-coronary-share-7541214983519371264-P9uP/",
+  "title": "Genetic risk scores for heart disease work less well in lower-income groups, Broad Institute (Genome Medicine)",
+  "author": "Broad Institute of MIT and Harvard",
+  "cat": "general",
+  "why": "In UK Biobank and All of Us data, the scores underestimated risk in socially disadvantaged people and overestimated it in advantaged ones; a useful warning for any biomarker model trained on one kind of population.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-30",
+  "posted": "2026-12-30",
   "url": "https://www.linkedin.com/posts/srijitseal_our-new-paper-in-npj-digital-medicine-shows-share-7544091114790854656-D3JU/",
   "title": "RepurAgent: open-source AI agents for drug repurposing, npj Digital Medicine",
   "author": "Srijit Seal",
