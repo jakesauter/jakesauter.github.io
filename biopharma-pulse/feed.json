@@ -2,6 +2,26 @@
  {
   "added": "2026-12-31",
   "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/chong-li-ph-d-21a946140_pleased-to-share-our-latest-publication-in-share-7544528412946886657-MKlO/",
+  "title": "TRUHiC: sharpen low-resolution Hi-C data with a transformer model (Genome Research)",
+  "author": "Chong Li, Ph.D.",
+  "cat": "ml",
+  "why": "Fills in sparse 3D genome maps so domain boundaries and loops are easier to call without paying for deeper sequencing; code is on GitHub, along with a version pre-trained on human lymphoblastoid cells. Enhanced contacts are model predictions, so key loops still need checking. Summary from the preprint abstract.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-28",
+  "url": "https://www.linkedin.com/posts/paullitvak_you-can-now-post-checks-of-your-own-papers-share-7543425883039268864-eW8n/",
+  "title": "Evidence Guide: look up checks and corrections on published papers, now including authors' own audits",
+  "author": "Paul Litvak",
+  "cat": "tools",
+  "why": "A free registry of about 190,000 check records, downloadable and with an API, useful for vetting a paper before building on it; authors can now add their own corrections, and there is a guide for having an AI help check a paper.",
+  "src": "feed"
+ },
+ {
+  "added": "2026-12-31",
+  "posted": "2026-12-31",
   "url": "https://www.linkedin.com/posts/djipay_spatialtranscriptomics-statistics-ai-share-7544439204601171968-hU7l/",
   "title": "noisyground: test whether gene expression predicted from H&E beats the spatial measurement itself (Bioptimus)",
   "author": "Jean-Philippe Vert",
