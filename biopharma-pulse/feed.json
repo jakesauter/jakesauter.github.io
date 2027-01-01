@@ -1,6 +1,16 @@
 [
  {
   "added": "2027-01-01",
+  "posted": "2026-12-27",
+  "url": "https://www.linkedin.com/posts/rosanaferrero_agent-skills-overview-agent-skills-share-7542847413498060800-s4nY/",
+  "title": "dataviz-skills: free skills that teach AI assistants to make better charts in ggplot2, matplotlib and D3",
+  "author": "Rosana Ferrero",
+  "cat": "tools",
+  "why": "Yan Holtz and co-authors' open-source (MIT) skill files for Claude Code, Cursor and other AI tools cover chart choice and clean plotting code, plus a \"roast-my-chart\" reviewer, so AI-written R and Python figures need less fixing. The post is in Spanish; the code is at github.com/holtzy/dataviz-skills.",
+  "src": "feed"
+ },
+ {
+  "added": "2027-01-01",
   "posted": "2026-12-23",
   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541607616876130304/",
   "title": "Protecting patient privacy in clinical foundation models: a framework for judging leak risk (Science)",
