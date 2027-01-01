@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Jake Sauter">
+    <meta name="description" content="Jake Sauter&#39;s personal website">
+    <meta name="keywords" content="Data Science, Machine Learning, Deep Learning">
+
+    <meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Quincy to Hanover by Bike"/>
+<meta name="twitter:description" content=""/>
+
+    <meta property="og:title" content="Quincy to Hanover by Bike" />
+<meta property="og:description" content="Three bike routes with Street View, a map and an elevation chart." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://jakesauter.github.io/bike-routes/" /><meta property="article:section" content="" />
+
+
+
+
+
+    
+      <base href="/bike-routes/">
+    
+    <title>
+  Quincy to Hanover by Bike · Jake Sauter
+</title>
+
+    
+      <link rel="canonical" href="/bike-routes/">
+    
+
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha256-l85OmPOjvil/SOvVt3HnSSjzF1TUMyT9eV0c2BzEGzU=" crossorigin="anonymous" />
+
+    
+      
+      
+      <link rel="stylesheet" href="/css/coder.min.28d751104f30c16da1aa1bb04015cbe662cacfe0d1b01af4f2240ad58580069c.css" integrity="sha256-KNdREE8wwW2hqhuwQBXL5mLKz&#43;DRsBr08iQK1YWABpw=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="/css/site-2026.css" />
+    
+
+    
+
+    
+
+    
+
+    
+    
+    <link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+    <meta name="generator" content="Hugo 0.88.1" />
+  </head>
+
+  <body class=" ">
+    <main class="wrapper">
+      <nav class="navigation">
+  <section class="container">
+    <a class="navigation-title" href="/">
+      Jake Sauter
+    </a>
+    <input type="checkbox" id="menu-toggle" aria-label="Menu" />
+    <label class="menu-button float-right" for="menu-toggle"><i class="fas fa-bars"></i></label>
+    <ul class="navigation-list">
+      <li class="navigation-item"><a class="navigation-link" href="/about/">About</a></li>
+      <li class="navigation-item"><a class="navigation-link" href="/cv/">CV</a></li>
+      <li class="navigation-item"><a class="navigation-link" href="/projects/">Projects</a></li>
+      <li class="navigation-item"><a class="navigation-link" href="/bioinformatics/">Bioinformatics</a></li>
+      <li class="navigation-item"><a class="navigation-link" href="/tutoring/">Tutoring</a></li>
+      <li class="navigation-item"><a class="navigation-link" href="/contact/">Contact me</a></li>
+      <li class="navigation-item nav-more"><span class="nav-more-label" tabindex="0">More <i class="fas fa-caret-down" aria-hidden="true"></i></span>
+        <ul class="nav-sub">
+          <li><a class="navigation-link" href="/music/"><i class="fas fa-headphones" aria-hidden="true"></i>Music</a></li>
+          <li><a class="navigation-link" href="/movies/"><i class="fas fa-film" aria-hidden="true"></i>Movies</a></li>
+          <li><a class="navigation-link" href="/books/"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Learning resources</a></li>
+          <li><a class="navigation-link" href="/trading/"><i class="fas fa-chart-line" aria-hidden="true"></i>Stock trading</a></li>
+          <li><a class="navigation-link" href="/jazz/"><i class="fas fa-music" aria-hidden="true"></i>Jazz</a></li>
+          <li><a class="navigation-link" href="/piano/"><i class="fas fa-keyboard" aria-hidden="true"></i>Piano</a></li>
+          <li><a class="navigation-link" href="/comedy/"><i class="fas fa-laugh" aria-hidden="true"></i>Comedy</a></li>
+          <li><a class="navigation-link" href="/histomap/"><i class="fas fa-globe-americas" aria-hidden="true"></i>History map</a></li>
+          <li><a class="navigation-link" href="/laptops/"><i class="fas fa-laptop" aria-hidden="true"></i>Laptop picks</a></li>
+          <li><a class="navigation-link" href="/racks/"><i class="fas fa-bicycle" aria-hidden="true"></i>Bike racks</a></li>
+          <li><a class="navigation-link" href="/bike-routes/"><i class="fas fa-route" aria-hidden="true"></i>Bike routes</a></li>
+          <li><a class="navigation-link" href="/couples-counseling/"><i class="fas fa-heart" aria-hidden="true"></i>Couples counseling</a></li>
+          <li><a class="navigation-link" href="/jeep/"><i class="fas fa-wrench" aria-hidden="true"></i>Jeep repair</a></li>
+          <li><a class="navigation-link" href="/web-design/"><i class="fas fa-paint-brush" aria-hidden="true"></i>Web design</a></li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+</nav>
+
+
+      <div class="content">
+        
+  <section class="container page">
+  <article><style>
+.br{--main:#f47230;--thru:#257de0;--quiet:#00b894;--ink:#191919;--mut:#5c5c5c;--line:#e0e3e7;color:var(--ink);font-size:1.6rem}
+.br *{box-sizing:border-box}
+.br h1{margin:0 0 .4rem}.br h2{font-size:2.1rem;margin:3rem 0 .8rem}
+.br p{margin:.4rem 0 1rem;line-height:1.5}
+.br button{font:inherit;color:var(--ink);cursor:pointer;touch-action:manipulation}
+.br-seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid #b9c0c8;border-radius:10px;overflow:hidden;margin:1rem 0}
+.br-seg button{border:0;background:#fff;padding:1rem;min-height:4.4rem}
+.br-seg button[aria-pressed=true]{background:#1f2933;color:#fff;font-weight:700}
+.br-routes{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1rem 0}
+.br-routes button{background:#fff;border:1px solid #b9c0c8;border-radius:10px;padding:1rem .8rem;text-align:left;line-height:1.35}
+.br-routes button[aria-pressed=true]{border-color:#1f2933;box-shadow:inset 0 0 0 2px #1f2933}
+.br-routes b{display:block;font-size:1.6rem}.br-routes span{display:block;font-size:1.4rem;color:var(--mut)}
+.br-view{position:relative;background:#20262d;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.br-view iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.br-msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff}
+.br-now{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin:1rem 0 .2rem}
+.br-now strong{font-size:2rem;line-height:1.25}.br-now span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.br-sub{color:var(--mut);margin:0 0 .6rem;min-height:2.4rem}
+.br-chart{width:100%;height:190px;display:block;touch-action:pan-y;cursor:crosshair}
+.br input[type=range]{width:100%;height:3.2rem;margin:0;accent-color:#1f2933}
+.br-ctl{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:.8rem;margin:.6rem 0 1.2rem}
+.br-ctl button{background:#fff;border:1px solid #b9c0c8;border-radius:10px;min-height:4.8rem}
+.br-ctl .br-play{background:#1f2933;color:#fff;border-color:#1f2933;font-weight:700}
+.br-leg{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;font-size:1.4rem;color:var(--mut);margin:.4rem 0}
+.br-leg i{display:inline-block;width:1.2rem;height:1.2rem;border-radius:3px;margin-right:.5rem;vertical-align:-1px}
+.br-leg .bl{height:.5rem;background:#191919;vertical-align:3px}
+#br-map{height:360px;border-radius:12px;z-index:0}
+.br-tw{overflow-x:auto}.br table{border:0;width:100%;border-collapse:collapse;font-size:1.5rem;margin:0}
+.br table th,.br table td{padding:.8rem .5rem;border:0;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.br th:first-child,.br td:first-child{text-align:left;font-weight:400}
+.br-list{list-style:none;margin:0;padding:0}
+.br-list button{display:grid;grid-template-columns:6rem 1fr auto;gap:.8rem;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:1rem .2rem;min-height:4.4rem;align-items:center}
+.br-list button.on{background:#eef1f4;font-weight:700}
+.br-list small{font-size:1.3rem;color:var(--mut);font-weight:400}
+.br-list i{display:inline-block;width:1rem;height:1rem;border-radius:3px;margin-right:.5rem}
+.br-note{font-size:1.4rem;color:var(--mut)}
+.br :focus-visible{outline:3px solid #257de0;outline-offset:2px}
+@media(min-width:700px){.br-view{aspect-ratio:16/9}}
+@media(max-width:480px){.br-routes{gap:.5rem}.br-routes button{padding:.8rem .6rem}}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<div class="br">
+<h1>Quincy to Hanover by bike</h1>
+<p>Three ways to ride from Quincy Center to the South Shore YMCA in Hanover. Drag along the elevation chart, or tap the map or a road name, to see that spot in Street View.</p>
+<div class="br-seg" id="br-dir"><button data-d="0">To Hanover</button><button data-d="1">Back to Quincy</button></div>
+<div class="br-routes" id="br-routes"></div>
+<div class="br-view" id="br-view"><div class="br-msg">Loading Street View…</div></div>
+<div class="br-now"><strong id="br-road"></strong><span id="br-mi"></span></div>
+<p class="br-sub" id="br-sub"></p>
+<div class="br-leg"><span><i style="background:var(--main)"></i>Main road</span><span><i style="background:var(--thru)"></i>Smaller through road</span><span><i style="background:var(--quiet)"></i>Side street or path</span><span><i class="bl"></i>Bike lane or path</span></div>
+<svg class="br-chart" id="br-chart" role="img" aria-label="Elevation along the route"></svg>
+<input type="range" id="br-s" min="0" step="1" value="0" aria-label="Position along the route">
+<div class="br-ctl"><button id="br-prev">Back</button><button id="br-play" class="br-play">Play ride</button><button id="br-next">Forward</button></div>
+<div id="br-map"></div>
+<h2>Compare the routes</h2>
+<div class="br-tw"><table id="br-tab"></table></div>
+<p style="margin-top:1.4rem"><label for="br-sp">Average speed: <b id="br-spv"></b></label><input type="range" id="br-sp" min="8" max="24" value="12"></p>
+<h2>Road by road</h2>
+<ol class="br-list" id="br-list"></ol>
+<p class="br-note" style="margin-top:2rem">Elevation is from the US Geological Survey, measured about every 330 feet; small dips under 3 feet are not counted as climbing. Road types and bike lanes are from OpenStreetMap volunteers and may be out of date. Street View photos can be several years old. Riding time leaves out stops and traffic lights.</p>
+</div>
+<script src="data.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById('br-'+i)},D=window.BIKE_ROUTES,MI=1609.34,COL={m:'#f47230',t:'#257de0',q:'#00b894'},LBL={m:'Main road',t:'Smaller through road',q:'Side street'};
+var r=0,d=0,k=0,P=[],timer=null,playing=false,STEP=4,map,line,dot,svT;
+function pts(ri,di){var a=D[ri].p.map(function(x){return{s:x[0],la:x[1],lo:x[2],h:x[3],e:x[4],t:x[5],b:x[6],n:x[7]}});
+ if(di){var L=a[a.length-1].s;a=a.reverse().map(function(x){return Object.assign({},x,{s:L-x.s,h:(x.h+180)%360})})}return a}
+function climb(a){var u=0,f=a[0].e;a.forEach(function(x){if(x.e-f>=3){u+=x.e-f;f=x.e}else if(f-x.e>=3)f=x.e});return Math.round(u/10)*10}
+function grade(a,i){var x=a[Math.max(0,i-2)],y=a[Math.min(a.length-1,i+2)];return (y.e-x.e)/3.2808/(y.s-x.s)*100}
+function stat(a){var o={mi:a[a.length-1].s/MI,up:climb(a),m:0,t:0,q:0,b:0,st:0};for(var i=1;i<a.length;i++){var w=(a[i].s-a[i-1].s)/MI;o[a[i].t]+=w;if(a[i].b)o.b+=w}
+ a.forEach(function(x,i){o.st=Math.max(o.st,grade(a,i))});return o}
+function lab(x){return x.b===2?'Bike path':LBL[x.t]+(x.b?' with a bike lane':'')}
+function time(mi){var m=Math.round(mi/$('sp').value*60);return Math.floor(m/60)?Math.floor(m/60)+' hr '+(m%60)+' min':m+' min'}
+function table(){var S=D.map(function(_,i){return stat(pts(i,d))}),f=function(x){return x.toFixed(1)+'\u00a0mi'};
+ var R=[['Distance',function(s){return f(s.mi)}],['Time',function(s){return time(s.mi)}],['Climbing',function(s){return s.up+' ft'}],['Steepest stretch',function(s){return s.st.toFixed(0)+'%'}],['Main roads',function(s){return f(s.m)}],['Smaller through roads',function(s){return f(s.t)}],['Side streets and paths',function(s){return f(s.q)}],['Bike lane or path',function(s){return f(s.b)}]];
+ $('tab').innerHTML='<thead><tr><th></th>'+D.map(function(x){return '<th scope="col">'+x.n+'</th>'}).join('')+'</tr></thead><tbody>'+R.map(function(q){return '<tr><th scope="row">'+q[0]+'</th>'+S.map(function(s){return '<td>'+q[1](s)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody>';
+ $('spv').textContent=$('sp').value+' mph';
+ $('routes').innerHTML=D.map(function(x,i){return '<button data-r="'+i+'" aria-pressed="'+(i===r)+'"><b>'+x.n+'</b><span>'+S[i].mi.toFixed(1)+' mi</span><span>'+S[i].up+' ft up</span></button>'}).join('')}
+var X,Y,W,H=190,T=10,B=160,Lm=46,Emax=250;
+function chart(){var c=$('chart');W=c.clientWidth||340;c.setAttribute('viewBox','0 0 '+W+' '+H);var L=P[P.length-1].s;
+ X=function(s){return Lm+(W-Lm-8)*s/L};Y=function(e){return B-(B-T)*Math.max(0,e)/Emax};var h='';
+ [0,50,100,150,200,250].forEach(function(e){h+='<line x1="'+Lm+'" x2="'+(W-8)+'" y1="'+Y(e)+'" y2="'+Y(e)+'" stroke="#e0e3e7"/>'+(e%100?'':'<text x="'+(Lm-6)+'" y="'+(Y(e)+4)+'" text-anchor="end" font-size="12" fill="#5c5c5c">'+e+(e===200?' ft':'')+'</text>')});
+ for(var i=0;i<P.length-1;){var j=i;while(j<P.length-1&&P[j+1].t===P[i].t)j++;j=Math.min(P.length-1,j+(j<P.length-1?1:0));var q=P.slice(i,j+1).map(function(x){return X(x.s).toFixed(1)+','+Y(x.e).toFixed(1)}).join(' L');
+  h+='<path d="M'+X(P[i].s)+','+B+' L'+q+' L'+X(P[j].s)+','+B+'Z" fill="'+COL[P[i].t]+'" opacity=".28"/><path d="M'+q+'" fill="none" stroke="'+COL[P[i].t]+'" stroke-width="2.5" stroke-linejoin="round"/>';i=j}
+ for(i=0;i<P.length-1;i++)if(P[i].b)h+='<rect x="'+X(P[i].s)+'" y="'+(B+2)+'" width="'+(X(P[i+1].s)-X(P[i].s)+.5)+'" height="5" fill="#191919"/>';
+ for(var m=0;m<L/MI;m+=2)h+='<text x="'+X(m*MI)+'" y="'+(B+22)+'" text-anchor="middle" font-size="12" fill="#5c5c5c">'+(m?m+' mi':'0')+'</text>';
+ h+='<g id="br-cur"><line y1="'+T+'" y2="'+B+'" stroke="#191919" stroke-width="1.5"/><circle r="6" fill="#191919" stroke="#fff" stroke-width="2"/></g>';c.innerHTML=h}
+function view(){var x=P[k],f=document.createElement('iframe'),v=$('view');f.title='Google Street View';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;f.style.opacity=0;
+ f.src='https://maps.google.com/maps?layer=c&cbll='+x.la+','+x.lo+'&cbp=11,'+Math.round(x.h)+',0,0,0&output=svembed&hl=en';
+ v.querySelectorAll('iframe[data-w]').forEach(function(o){o.remove()});f.dataset.w=1;
+ f.onload=function(){setTimeout(function(){if(!f.isConnected)return;f.style.opacity=1;delete f.dataset.w;f.removeAttribute('data-w');v.querySelectorAll('iframe').forEach(function(o){if(o!==f)o.remove()});
+  if(playing){clearTimeout(timer);timer=setTimeout(function(){if(k>=P.length-1)stop();else go(k+STEP,true)},2200)}},900)};v.appendChild(f)}
+function segs(){var o=[];P.forEach(function(x,i){var l=o[o.length-1],key=x.n+x.t+x.b;if(l&&l.key===key)l.j=i;else o.push({key:key,i:i,j:i,x:x})});return o}
+function list(){$('list').innerHTML=segs().map(function(g){return '<li><button data-i="'+g.i+'" data-j="'+g.j+'"><span>'+(g.x.s/MI).toFixed(1)+' mi</span><span>'+g.x.n+'</span><small><i style="background:'+COL[g.x.t]+'"></i>'+(g.x.b===2?'Path':g.x.b?'Bike lane':{m:'Main',t:'Through',q:'Side'}[g.x.t])+'</small></button></li>'}).join('')}
+function go(i,now){k=Math.max(0,Math.min(P.length-1,i));var x=P[k],g=grade(P,k);$('s').value=k;$('road').textContent=x.n;$('mi').textContent=(x.s/MI).toFixed(1)+' of '+(P[P.length-1].s/MI).toFixed(1)+' mi';
+ var gt=Math.abs(g)<1?'about flat':(g>0?'uphill ':'downhill ')+Math.abs(g).toFixed(0)+'%';$('sub').textContent=lab(x)+' · '+Math.round(x.e)+' ft high · '+gt;$('s').setAttribute('aria-valuetext',(x.s/MI).toFixed(1)+' miles, '+x.n+', '+Math.round(x.e)+' feet');
+ var c=$('cur');c.firstChild.setAttribute('x1',X(x.s));c.firstChild.setAttribute('x2',X(x.s));c.lastChild.setAttribute('cx',X(x.s));c.lastChild.setAttribute('cy',Y(x.e));
+ if(dot){dot.setLatLng([x.la,x.lo]);if(!map.getBounds().pad(-.1).contains([x.la,x.lo]))map.panTo([x.la,x.lo])}
+ $('list').querySelectorAll('button').forEach(function(b){b.classList.toggle('on',k>=+b.dataset.i&&k<=+b.dataset.j)});
+ clearTimeout(svT);svT=setTimeout(view,now?0:350)}
+function stop(){playing=false;clearTimeout(timer);$('play').textContent='Play ride'}
+function user(i,now){stop();go(i,now)}
+function load(keep){stop();P=pts(r,d);$('s').max=P.length-1;table();chart();list();$('dir').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.d===d)});
+ if(map){if(line)line.remove();line=L.layerGroup().addTo(map);var ll=P.map(function(x){return[x.la,x.lo]});L.polyline(ll,{color:'#fff',weight:9}).addTo(line);
+  segs().forEach(function(g){L.polyline(ll.slice(g.i,g.j+2),{color:COL[g.x.t],weight:5}).addTo(line)});L.polyline(ll,{weight:34,opacity:0}).addTo(line).on('click',near);map.fitBounds(ll,{padding:[18,18]});dot.bringToFront()}
+ go(keep||0,true)}
+function near(e){var b=0,bd=1e9;P.forEach(function(x,i){var q=map.distance(e.latlng,[x.la,x.lo]);if(q<bd){bd=q;b=i}});user(b,true)}
+if(window.L){map=L.map('br-map',{scrollWheelZoom:false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);map.setView([42.19,-70.93],12);dot=L.circleMarker([42.2,-70.9],{radius:9,color:'#fff',weight:3,fillColor:'#191919',fillOpacity:1}).addTo(map);map.on('click',near)}else $('map').textContent='The map could not load.';
+$('dir').onclick=function(e){var b=e.target.closest('button');if(b&&+b.dataset.d!==d){var n=P.length-1-k;d=+b.dataset.d;load(n===P.length-1?0:n)}};
+$('routes').onclick=function(e){var b=e.target.closest('button');if(b){r=+b.dataset.r;load()}};
+$('s').oninput=function(){user(+this.value)};$('prev').onclick=function(){user(k-STEP,true)};$('next').onclick=function(){user(k+STEP,true)};
+$('play').onclick=function(){if(playing)return stop();playing=true;this.textContent='Pause';go(k>=P.length-1?0:k+STEP,true)};
+$('sp').oninput=table;
+$('list').onclick=function(e){var b=e.target.closest('button');if(b){user(+b.dataset.i,true);$('view').scrollIntoView({behavior:'smooth',block:'center'})}};
+var dr=false,c=$('chart');function at(e){var q=c.getBoundingClientRect(),s=(e.clientX-q.left-Lm)/(W-Lm-8);user(Math.round(s*(P.length-1)))}
+c.onpointerdown=function(e){dr=true;c.setPointerCapture(e.pointerId);at(e)};c.onpointermove=function(e){if(dr)at(e)};c.onpointerup=c.onpointercancel=function(){dr=false};
+addEventListener('resize',function(){if(c.clientWidth!==W){chart();go(k)}});
+load();
+})();
+</script>
+</article>
+</section>
+
+
+      </div>
+
+      <footer class="footer">
+  <section class="container">
+    
+      <p>Curious and Driven.</p>
+    
+     © 2021–2026
+    
+       · 
+      Powered by <a href="https://gohugo.io/">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/">Coder</a>.
+    
+  </section>
+</footer>
+
+    </main>
+
+    
+
+  </body>
+
+</html>
