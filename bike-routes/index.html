@@ -115,8 +115,11 @@
 .br-routes b{display:block;font-size:1.6rem}.br-routes span{display:block;font-size:1.4rem;color:var(--mut)}
 .br-view{position:relative;background:#20262d;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
 .br-view iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.br-view iframe.pl{inset:auto;left:-35%;top:-35%;width:170%;height:190%;max-width:none;pointer-events:none;will-change:transform,opacity;transform-origin:50% 50%}
+.br-cr{position:absolute;right:0;bottom:0;z-index:100000;background:rgba(0,0,0,.6);color:#fff;font-size:1.1rem;padding:.2rem .6rem}
+.br-buf{position:absolute;left:1rem;top:1rem;z-index:100000;background:rgba(0,0,0,.65);color:#fff;font-size:1.4rem;padding:.4rem 1rem;border-radius:8px}
 .br-msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff}
-.br-now{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin:1rem 0 .2rem}
+.br-now{min-height:5rem;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin:1rem 0 .2rem}
 .br-now strong{font-size:2rem;line-height:1.25}.br-now span{white-space:nowrap;font-variant-numeric:tabular-nums}
 .br-sub{color:var(--mut);margin:0 0 .6rem;min-height:2.4rem}
 .br-chart{width:100%;height:190px;display:block;touch-action:pan-y;cursor:crosshair}
@@ -145,10 +148,10 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <div class="br">
 <h1>Quincy to Hanover by bike</h1>
-<p>Three ways to ride from Quincy Center to the South Shore YMCA in Hanover. Drag along the elevation chart, or tap the map or a road name, to see that spot in Street View.</p>
+<p>Three ways to ride from Quincy Center to the South Shore YMCA in Hanover. Drag along the elevation chart, or tap the map or a road name, to see that spot in Street View. Press Play ride to roll along the road.</p>
 <div class="br-seg" id="br-dir"><button data-d="0">To Hanover</button><button data-d="1">Back to Quincy</button></div>
 <div class="br-routes" id="br-routes"></div>
-<div class="br-view" id="br-view"><div class="br-msg">Loading Street View…</div></div>
+<div class="br-view" id="br-view"><div class="br-msg">Loading Street View…</div><div class="br-buf" id="br-buf" hidden>Loading the road ahead…</div><div class="br-cr" id="br-cr" hidden>Street View © Google</div></div>
 <div class="br-now"><strong id="br-road"></strong><span id="br-mi"></span></div>
 <p class="br-sub" id="br-sub"></p>
 <div class="br-leg"><span><i style="background:var(--main)"></i>Main road</span><span><i style="background:var(--thru)"></i>Smaller through road</span><span><i style="background:var(--quiet)"></i>Side street or path</span><span><i class="bl"></i>Bike lane or path</span></div>
@@ -191,19 +194,41 @@ function chart(){var c=$('chart');W=c.clientWidth||340;c.setAttribute('viewBox',
  for(var m=0;m<L/MI;m+=2)h+='<text x="'+X(m*MI)+'" y="'+(B+22)+'" text-anchor="middle" font-size="12" fill="#5c5c5c">'+(m?m+' mi':'0')+'</text>';
  h+='<g id="br-cur"><line y1="'+T+'" y2="'+B+'" stroke="#191919" stroke-width="1.5"/><circle r="6" fill="#191919" stroke="#fff" stroke-width="2"/></g>';c.innerHTML=h}
 function view(){var x=P[k],f=document.createElement('iframe'),v=$('view');f.title='Google Street View';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;f.style.opacity=0;
- f.src='https://maps.google.com/maps?layer=c&cbll='+x.la+','+x.lo+'&cbp=11,'+Math.round(x.h)+',0,0,0&output=svembed&hl=en';
+ f.src=src(x.la,x.lo,x.h);
  v.querySelectorAll('iframe[data-w]').forEach(function(o){o.remove()});f.dataset.w=1;
- f.onload=function(){setTimeout(function(){if(!f.isConnected)return;f.style.opacity=1;delete f.dataset.w;f.removeAttribute('data-w');v.querySelectorAll('iframe').forEach(function(o){if(o!==f)o.remove()});
-  if(playing){clearTimeout(timer);timer=setTimeout(function(){if(k>=P.length-1)stop();else go(k+STEP,true)},2200)}},900)};v.appendChild(f)}
+ f.onload=function(){setTimeout(function(){if(!f.isConnected)return;f.style.opacity=1;delete f.dataset.w;f.removeAttribute('data-w');v.querySelectorAll('iframe').forEach(function(o){if(o!==f)o.remove()});},900)};v.appendChild(f)}
 function segs(){var o=[];P.forEach(function(x,i){var l=o[o.length-1],key=x.n+x.t+x.b;if(l&&l.key===key)l.j=i;else o.push({key:key,i:i,j:i,x:x})});return o}
 function list(){$('list').innerHTML=segs().map(function(g){return '<li><button data-i="'+g.i+'" data-j="'+g.j+'"><span>'+(g.x.s/MI).toFixed(1)+' mi</span><span>'+g.x.n+'</span><small><i style="background:'+COL[g.x.t]+'"></i>'+(g.x.b===2?'Path':g.x.b?'Bike lane':{m:'Main',t:'Through',q:'Side'}[g.x.t])+'</small></button></li>'}).join('')}
-function go(i,now){k=Math.max(0,Math.min(P.length-1,i));var x=P[k],g=grade(P,k);$('s').value=k;$('road').textContent=x.n;$('mi').textContent=(x.s/MI).toFixed(1)+' of '+(P[P.length-1].s/MI).toFixed(1)+' mi';
+function go(i,now){show(i);clearTimeout(svT);svT=setTimeout(view,now?0:350)}
+function show(i,f){k=Math.max(0,Math.min(P.length-1,i));var x=P[k],y=P[Math.min(P.length-1,k+1)];if(f)x=Object.assign({},x,{s:x.s+(y.s-x.s)*f,la:x.la+(y.la-x.la)*f,lo:x.lo+(y.lo-x.lo)*f,e:x.e+(y.e-x.e)*f});var g=grade(P,k);$('s').value=k;$('road').textContent=x.n;$('mi').textContent=(x.s/MI).toFixed(1)+' of '+(P[P.length-1].s/MI).toFixed(1)+' mi';
  var gt=Math.abs(g)<1?'about flat':(g>0?'uphill ':'downhill ')+Math.abs(g).toFixed(0)+'%';$('sub').textContent=lab(x)+' · '+Math.round(x.e)+' ft high · '+gt;$('s').setAttribute('aria-valuetext',(x.s/MI).toFixed(1)+' miles, '+x.n+', '+Math.round(x.e)+' feet');
  var c=$('cur');c.firstChild.setAttribute('x1',X(x.s));c.firstChild.setAttribute('x2',X(x.s));c.lastChild.setAttribute('cx',X(x.s));c.lastChild.setAttribute('cy',Y(x.e));
  if(dot){dot.setLatLng([x.la,x.lo]);if(!map.getBounds().pad(-.1).contains([x.la,x.lo]))map.panTo([x.la,x.lo])}
- $('list').querySelectorAll('button').forEach(function(b){b.classList.toggle('on',k>=+b.dataset.i&&k<=+b.dataset.j)});
- clearTimeout(svT);svT=setTimeout(view,now?0:350)}
-function stop(){playing=false;clearTimeout(timer);$('play').textContent='Play ride'}
+ $('list').querySelectorAll('button').forEach(function(b){b.classList.toggle('on',k>=+b.dataset.i&&k<=+b.dataset.j)})}
+function src(la,lo,h){return 'https://www.google.com/maps/embed?origin=mfe&pb=!3m1!1sen!5m1!1sen!6m7!1m6!2m2!1d'+la+'!2d'+lo+'!3f'+Math.round(h)+'!4f0!5f0.4'}
+/* Moving view: pictures every ~10 m load ahead underneath, and each one glides forward and fades into the next. */
+var ZOOM=.24,FADE=.45,Q=[],nextI=0,raf=0,F=[],rate=900,POOL=innerWidth<700?5:7,lastT=0,curI=0;
+function fine(){var a=D[r].f.map(function(x){return{s:x[0],la:x[1],lo:x[2],h:x[3]}});if(d){var L=D[r].p[D[r].p.length-1][0];a=a.reverse().map(function(x){return{s:Math.max(0,L-x.s),la:x.la,lo:x.lo,h:(x.h+180)%360}})}return a}
+function feed(){while(playing&&Q.length<POOL&&nextI<F.length){(function(i){var x=F[i],f=document.createElement('iframe'),o={i:i,f:f,ready:0,t0:0};f.className='pl';f.title='Google Street View';f.referrerPolicy='no-referrer-when-downgrade';f.tabIndex=-1;f.style.zIndex=50000-i;f.src=src(x.la,x.lo,x.h);
+ f.onload=function(){o.ready=performance.now()+1500};Q.push(o);$('view').appendChild(f)})(nextI++)}}
+function tick(now){if(!playing)return;var a=Q[0],b=Q[1],ok=function(o){return o&&o.ready&&now>=o.ready};
+ var dt=Math.min(100,now-(lastT||now));lastT=now;
+ if(a&&!a.t0&&ok(a)){var ahead=Q.filter(ok).length;if(ahead>=Math.min(POOL,Q.length)-1||a.go){a.t0=1;a.u=a.u||0;$('view').querySelectorAll('iframe:not(.pl)').forEach(function(o){o.remove()})}}
+ var run=a&&a.t0;
+ if(run){var n=Q.filter(ok).length,want=n>=POOL-1?.94:n<=2?1.07:1;rate=Math.max(450,Math.min(2600,rate*Math.pow(want,dt/300)));
+  var hold=b&&!ok(b)&&a.u>=1-FADE;if(!hold)a.u+=dt/rate;
+  $('buf').hidden=!hold;
+  var fa=b?Math.max(0,(a.u-(1-FADE))/FADE):0;
+  var tu=b?((F[b.i].h-F[a.i].h+540)%360)-180:0;tu=Math.max(-20,Math.min(20,tu));
+  a.f.style.transform='translateX('+(-tu*Math.min(1,a.u))+'%) scale('+(1+ZOOM*(a.u+(a.pre||0)))+')';a.f.style.opacity=1-Math.min(1,fa);
+  if(b&&fa>0){b.pre=Math.min(1,fa)*FADE;b.f.style.transform='translateX('+(tu*(1-Math.min(1,a.u)))+'%) scale('+(1+ZOOM*b.pre)+')'}
+  var c=F[a.i],e=F[Math.min(F.length-1,a.i+1)],s=c.s+(e.s-c.s)*Math.min(1,a.u),j=Math.min(P.length-1,Math.floor(s/50));if(d)while(j<P.length-1&&P[j+1].s<=s)j++;while(j>0&&P[j].s>s)j--;
+  show(j,j<P.length-1?(s-P[j].s)/(P[j+1].s-P[j].s):0);
+  if(a.u>=1){if(!b){stop();return}a.f.remove();Q.shift();b.go=1;b.t0=1;b.u=0;feed()}}
+ raf=requestAnimationFrame(tick)}
+function play(){if(k>=P.length-1)show(0);F=fine();var s0=P[k].s;nextI=0;while(nextI<F.length-2&&F[nextI].s<s0)nextI++;playing=true;lastT=0;rate=900;clearTimeout(svT);$('play').textContent='Pause';$('cr').hidden=false;$('buf').hidden=false;feed();raf=requestAnimationFrame(tick)}
+function stop(){var was=playing;playing=false;cancelAnimationFrame(raf);$('play').textContent='Play ride';$('cr').hidden=$('buf').hidden=true;
+ if(was){var a=Q.shift();Q.forEach(function(o){o.f.remove()});Q=[];if(a){if(a.t0){a.f.className='';a.f.style.transform='';a.f.style.opacity=1;a.f.removeAttribute('tabindex');a.f.style.zIndex=''}else a.f.remove()}}}
 function user(i,now){stop();go(i,now)}
 function load(keep){stop();P=pts(r,d);$('s').max=P.length-1;table();chart();list();$('dir').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.d===d)});
  if(map){if(line)line.remove();line=L.layerGroup().addTo(map);var ll=P.map(function(x){return[x.la,x.lo]});L.polyline(ll,{color:'#fff',weight:9}).addTo(line);
@@ -214,7 +239,7 @@ if(window.L){map=L.map('br-map',{scrollWheelZoom:false});L.tileLayer('https://ti
 $('dir').onclick=function(e){var b=e.target.closest('button');if(b&&+b.dataset.d!==d){var n=P.length-1-k;d=+b.dataset.d;load(n===P.length-1?0:n)}};
 $('routes').onclick=function(e){var b=e.target.closest('button');if(b){r=+b.dataset.r;load()}};
 $('s').oninput=function(){user(+this.value)};$('prev').onclick=function(){user(k-STEP,true)};$('next').onclick=function(){user(k+STEP,true)};
-$('play').onclick=function(){if(playing)return stop();playing=true;this.textContent='Pause';go(k>=P.length-1?0:k+STEP,true)};
+$('play').onclick=function(){playing?stop():play()};
 $('sp').oninput=table;
 $('list').onclick=function(e){var b=e.target.closest('button');if(b){user(+b.dataset.i,true);$('view').scrollIntoView({behavior:'smooth',block:'center'})}};
 var dr=false,c=$('chart');function at(e){var q=c.getBoundingClientRect(),s=(e.clientX-q.left-Lm)/(W-Lm-8);user(Math.round(s*(P.length-1)))}
