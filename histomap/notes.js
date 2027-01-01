@@ -102,7 +102,12 @@ window.HM_NOTES = {
   "Central Asia · Mongolia": ["1800s to today","The old homelands of the nomads, ruled or steered by Russia for more than a century.","Railways and rifles ended the military power of the steppe. Today the area is home to Mongolia and to Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan."],
   "Republic of China": ["1912–1949 on the mainland","China's first republic, which lived through warlords, invasion and civil war.","A revolution in 1911 ended more than 2,000 years of rule by emperors. The new republic tried to modernise a poor, divided country, and then Japan invaded."],
   "Modern Japan": ["1945 to today","A country that rose from ruins to become one of the richest in the world.","Defeat in 1945 left Japan's cities burned and its empire gone. Within about 25 years it was a leader in cars, cameras and electronics, and had given up war as a national right."],
-  "South Korea · ASEAN": ["1945 to today","Former colonies that became some of the fastest-growing economies on Earth.","South Korea went from one of the poorest countries to a maker of chips, ships and pop music in two generations. Southeast Asia's countries formed their own club, ASEAN, in 1967."]
+  "South Korea · ASEAN": ["1945 to today","Former colonies that became some of the fastest-growing economies on Earth.","South Korea went from one of the poorest countries to a maker of chips, ships and pop music in two generations. Southeast Asia's countries formed their own club, ASEAN, in 1967."],
+  "Haiti": ["1804–today","The first country founded by people who had freed themselves from slavery.","Enslaved people in the French colony of Saint-Domingue, then the richest sugar colony in the world, rose up in 1791. They beat French, Spanish and British armies and declared independence on 1 January 1804."],
+  "Spanish American Republics": ["1810–c. 1900","The new countries that broke away from Spain, from Mexico to Argentina.","Revolts began in 1810, after Napoleon had taken over Spain. By 1826 Spain had lost everything on the American mainland, and one empire became more than a dozen republics."],
+  "Empire of Brazil": ["1822–1889","A huge, fairly stable monarchy in a continent of republics.","Brazil left Portugal with little fighting, under the Portuguese king's own son. It stayed in one piece while Spanish America split up, and grew rich on coffee and slave labour."],
+  "Mexico": ["1821–today","From independence, through a great revolution, to one of the world's larger economies.","Mexico lost about half its land to the United States in 1848 and threw out a French-backed emperor in 1867. The revolution that began in 1910 remade the country."],
+  "Modern Latin America": ["c. 1945–today","Fast-growing cities, Cold War coups and a hard-won return to democracy.","Around 650 million people live between Mexico and the tip of Chile. Most countries were under military rule at some point in the Cold War, and most have been democracies since the 1980s."]
 };
 window.HM_REGIONS = {
   "Americas": "From the Olmec and Maya to the United States, the Americas developed separately until 1492.",
@@ -226,7 +231,7 @@ window.HM_MORE = {
     built: "The Aztecs built Tenochtitlan on an island, with causeways and farms on raised beds in the lake called chinampas; Mexico City stands on top of it. The Inca built Machu Picchu, mountain terraces and rope bridges, and kept records on knotted cords called quipu.",
     rise: "The Aztecs grew by war and tribute. The Inca offered neighbours a choice of joining or fighting, then moved people, food and armies along their roads. The Inca had no wheeled transport or iron tools.",
     fall: "Smallpox arrived with the Spanish and killed huge numbers. Enemies of the Aztecs, above all Tlaxcala, joined Cortés, and Tenochtitlan fell in 1521. The Inca had just been through a civil war when Pizarro came in 1532.",
-    see: ["Toltecs", "Maya", "Wari · Tiwanaku", "Spain · Habsburgs", 1492]
+    see: ["Toltecs", "Maya", "Wari · Tiwanaku", "Spain · Habsburgs", 1492,"Mexico"]
   },
   "British Empire": {
     rulers: [["Queen Victoria (1837–1901)", "gave her name to the age, and became Empress of India in 1876."], ["Benjamin Disraeli (prime minister 1868, 1874–1880)", "bought Britain a large share in the Suez Canal, the short route to India."], ["Clement Attlee (prime minister 1945–1951)", "oversaw independence for India, Pakistan, Burma and Ceylon."]],
@@ -303,7 +308,7 @@ window.HM_MORE = {
     built: "The first railway across the continent (1869), the Panama Canal (1914), the interstate highways, and the rockets that put people on the Moon in 1969. The internet grew out of a US government research network.",
     rise: "It had huge farmland, coal and oil, two oceans for protection, and millions of immigrants. Much of the land was taken from Native Americans, and enslaved people grew the cotton that drove early exports. The world wars wrecked its rivals but not its own factories.",
     now: "It is still the largest economy at market prices and the biggest military spender. China has closed much of the gap since 1980, and by some measures, which adjust for local prices, its economy is already larger.",
-    see: ["Colonial Americas", "British Empire", "USSR · Europe", "China", 1776, 1939, 1991, 2008]
+    see: ["Colonial Americas", "British Empire", "USSR · Europe", "China", 1776, 1939, 1991, 2008,"Mexico","Modern Latin America"]
   },
   "Carthage": {
     rulers: [["Dido (legend)", "a princess of Tyre said to have founded the city. There is no firm proof that she existed."], ["Hamilcar Barca (died c. 228 BC)", "fought Rome in Sicily, then built a new power base in Spain."], ["Hannibal (247–c. 183 BC)", "Hamilcar's son. He crossed the Alps in 218 BC and crushed a Roman army at Cannae, but could not take Rome itself."]],
@@ -352,7 +357,7 @@ window.HM_MORE = {
     built: "The Escorial palace and monastery near Madrid, and hundreds of cities in the Americas laid out around a central square. These years were also Spain's golden age of art and writing, with Cervantes, El Greco and Velázquez.",
     rise: "Lucky marriages brought the Habsburgs one crown after another. Conquest of the Aztec and Inca empires then opened up silver mines such as Potosí, worked largely by forced Native labour. Spain's infantry was the best in Europe for more than a century.",
     fall: "Spain fought the Dutch, the French, the English and the Ottomans, often at the same time. The crown failed to pay its debts again and again, and the flood of silver pushed up prices. By 1659 France had taken over as the leading power.",
-    see: ["Holy Roman Empire", "Aztec · Inca", "Colonial Americas", "France · Britain", 1492, 1517, 1648]
+    see: ["Holy Roman Empire", "Aztec · Inca", "Colonial Americas", "France · Britain", 1492, 1517, 1648,"Spanish American Republics"]
   },
   "France · Britain": {
     rulers: [["Louis XIV of France (1643–1715)", "the Sun King. He reigned for 72 years and drew the nobles to his court at Versailles."], ["William III and Mary II of England (from 1689)", "accepted a Bill of Rights that put Parliament above the crown."], ["William Pitt the Elder (in office 1756–1761)", "directed the war that won Canada and broke French power in India."], ["Napoleon Bonaparte (in power 1799–1815)", "took over after the Revolution, conquered much of Europe, and gave France a legal code still in use."]],
@@ -464,7 +469,7 @@ window.HM_MORE = {
     built: "Mexico City, built over the Aztec capital, and the silver city of Potosí in Bolivia, once among the largest cities in the Americas. Universities were founded in Lima and Mexico City in 1551. Sugar, tobacco and cotton plantations were built on slave labour.",
     rise: "Smallpox and other new diseases killed so many people that native states could not hold out. Silver from Mexico and Peru paid for Spain's wars and flowed as far as China. About 12.5 million Africans were forced onto slave ships, and most of the survivors were taken to Brazil and the Caribbean.",
     fall: "Colonists resented taxes and trade rules set in Europe. The American and French revolutions gave them ideas and examples. When Napoleon invaded Spain in 1808, its colonies began to govern themselves. By 1826 Spain held only Cuba and Puerto Rico in the Americas, and Brazil had left Portugal in 1822.",
-    see: ["Aztec · Inca", "Spain · Habsburgs", "France · Britain", "United States", 1492, 1776, 1789,"Kingdom of Kongo"]
+    see: ["Aztec · Inca", "Spain · Habsburgs", "France · Britain", "United States", 1492, 1776, 1789,"Kingdom of Kongo","Haiti","Spanish American Republics","Empire of Brazil"]
   },
   "Empire of Japan": {
     rulers: [["Emperor Meiji (1867–1912)", "the symbol of Japan's modernisation, which was run mostly by a small group of reformers."], ["Ito Hirobumi (first prime minister, 1885)", "led the writing of the 1889 constitution and was later the first Japanese resident-general in Korea."], ["Hideki Tojo (prime minister 1941–1944)", "the general in charge when Japan attacked Pearl Harbor. He was hanged for war crimes in 1948."], ["Emperor Hirohito (1926–1989)", "announced the surrender by radio in August 1945 and stayed on the throne as a symbol without power."]],
@@ -820,6 +825,46 @@ window.HM_MORE = {
     fall: "The path was hard. The Korean War of 1950–53 killed millions and left the peninsula divided. Vietnam was at war almost without a break until 1975. In Cambodia the Khmer Rouge caused the deaths of between 1.5 and 2 million people from 1975 to 1979. A financial crisis hit the whole region in 1997.",
     now: "ASEAN has 11 members, after Timor-Leste joined in 2025, and nearly 700 million people. South Korea is a wealthy democracy with one of the lowest birth rates in the world. North Korea remains poor, closed and armed with nuclear weapons.",
     see: ["Joseon Korea","Khmer","Majapahit","Modern Japan","China"]
+  },
+  "Haiti": {
+    people: [["Toussaint Louverture (c. 1743–1803)","a former slave who became the revolution's leading general. The French tricked him into capture and he died in a French prison."],["Jean-Jacques Dessalines (ruled 1804–1806)","won the last battle, declared independence and was murdered two years later."],["Henri Christophe (1807–1820)","ruled the north, and made himself king in 1811."],["Alexandre Pétion (1807–1818)","president in the south, who gave Simón Bolívar guns and shelter on condition that he free the slaves."],["Jean-Pierre Boyer (1818–1843)","reunited the country and ruled the whole island for about 20 years."]],
+    built: "The Citadelle Laferrière, a huge mountaintop fortress built to hold off a French return. It is now a UNESCO World Heritage Site, together with the ruins of Christophe's palace, Sans-Souci.",
+    rise: "Enslaved people far outnumbered the planters, and the French Revolution split their masters into rival camps. France ended slavery in 1794, then Napoleon sent an army to take back control. Yellow fever and hard fighting destroyed it.",
+    fall: "In 1825 French warships forced Haiti to agree to pay 150 million francs for its freedom, later cut to 90 million. Loans taken out to pay it were not cleared until 1947. Slave-owning countries kept their distance, and the United States did not recognise Haiti until 1862. American troops occupied it from 1915 to 1934, and the Duvalier family ruled by terror from 1957 to 1986.",
+    now: "Haiti is the poorest country in the Americas. An earthquake in 2010 killed a huge number of people, and since its president was murdered in 2021 armed gangs have taken over most of the capital.",
+    see: ["Colonial Americas","Spanish American Republics","France · Britain",1789]
+  },
+  "Spanish American Republics": {
+    people: [["Miguel Hidalgo (1753–1811)","the priest whose call to revolt in September 1810 began Mexico's war of independence."],["José de San Martín (1778–1850)","led an army over the Andes in 1817 to free Chile, then went on to Peru."],["Simón Bolívar (1783–1830)","freed much of the north and dreamed of one great union. Bolivia is named after him."],["Manuela Sáenz (1797–1856)","a revolutionary from Quito who served in the war and saved Bolívar from assassins in 1828."],["Juan Manuel de Rosas (1793–1877)","the strongman who dominated Argentina until 1852."]],
+    built: "New constitutions, flags and capitals. Most of the republics had ended slavery by the 1850s. Later in the century came railways and ports that carried wheat, beef, coffee, copper and guano, a fertiliser made from bird droppings, to Europe.",
+    rise: "American-born Spaniards were tired of being kept out of the top jobs and told whom to trade with. When Spain's king was locked up by Napoleon, they set up their own governments. The last big battle was Ayacucho in Peru in December 1824.",
+    fall: "The wars ruined mines and farms. Bolívar's union, Gran Colombia, broke up around 1830 into Colombia, Venezuela and Ecuador. Army leaders called caudillos fought for power, and borders were settled by force. Chile beat Peru and Bolivia in the War of the Pacific (1879–84), and Bolivia lost its coast. Land stayed in few hands, and Native people often lost what they had left.",
+    now: "These countries became today's Spanish-speaking republics. Cuba and Puerto Rico stayed Spanish until 1898.",
+    see: ["Colonial Americas","Spain · Habsburgs","Haiti","Empire of Brazil","Mexico","Modern Latin America",1776,1789]
+  },
+  "Empire of Brazil": {
+    rulers: [["Pedro I (1822–1831)","the Portuguese prince who declared Brazil independent on 7 September 1822, then gave up the throne to his five-year-old son."],["Pedro II (1831–1889)","took power in 1840 at 14 and ruled for almost half a century. He loved science and books, and was widely respected."],["Princess Isabel (1846–1921)","signed the Golden Law, which ended slavery, while her father was abroad in 1888."]],
+    built: "Railways, telegraph lines and steamship routes, and the coffee ports that served them. Pedro II's summer palace gave the mountain town of Petrópolis its name.",
+    rise: "The Portuguese royal court fled from Napoleon to Rio de Janeiro in 1808 and brought a working government with it. A king everyone could accept helped hold the vast country together. Coffee became its great export.",
+    fall: "From 1864 to 1870 Brazil, Argentina and Uruguay fought Paraguay, in the deadliest war between countries in Latin American history. Paraguay was ruined, and Brazil was left with debts and a restless army. Brazil was the last country in the Americas to end slavery, in 1888, and the planters turned against the crown. Officers overthrew Pedro II the next year, and he died in exile in Paris.",
+    now: "Brazil is a republic, the largest country in Latin America and its biggest economy. It has one of the largest populations of African descent in the world.",
+    see: ["Colonial Americas","Spanish American Republics","Modern Latin America"]
+  },
+  "Mexico": {
+    people: [["Benito Juárez (president 1858–1872)","a Zapotec lawyer who cut the power of the church and army and defeated the emperor Maximilian."],["Porfirio Díaz (1876–1911)","ruled for most of 35 years. He brought railways and foreign money, and allowed no real opposition."],["Emiliano Zapata (1879–1919)","led farmers in the south who wanted their land back."],["Pancho Villa (1878–1923)","commanded the revolution's most famous army in the north."],["Lázaro Cárdenas (1934–1940)","gave land to hundreds of thousands of farming families and took over the foreign oil companies in 1938."]],
+    built: "The constitution of 1917, one of the first anywhere to promise workers' rights and land reform. Diego Rivera and other painters covered public buildings with giant murals of Mexico's history.",
+    rise: "Under Díaz the economy grew, but a few families and foreign companies owned much of the land. In 1910 Francisco Madero called for an uprising against a rigged election, and the whole country caught fire. After about ten years of war, one party brought order and then held the presidency from 1929 to 2000.",
+    fall: "The early republic was weak and often bankrupt. The revolution cost around a million lives, through fighting, hunger and disease. In 1968 soldiers shot protesting students in Mexico City, and in 1982 the country ran out of money to pay its debts. Since 2006 the fight with and between drug cartels has killed hundreds of thousands.",
+    now: "Mexico has more Spanish speakers than any other country, and its factories are closely tied to the United States. In 2024 it elected its first woman president, Claudia Sheinbaum.",
+    see: ["Aztec · Inca","Spanish American Republics","United States","Modern Latin America"]
+  },
+  "Modern Latin America": {
+    people: [["Juan and Eva Perón","won over Argentina's workers in the 1940s with higher wages and welfare, and still divide opinion there."],["Fidel Castro (ruled Cuba 1959–2008)","led a revolution, sided with the Soviet Union and built a one-party communist state."],["Salvador Allende and Augusto Pinochet","Chile's elected socialist president, and the general who overthrew him in 1973 and ruled until 1990."],["Gabriel García Márquez","the Colombian novelist who won the Nobel Prize in 1982."],["Luiz Inácio Lula da Silva","a former metalworker, first elected president of Brazil in 2002."]],
+    built: "Brasília, a brand-new capital opened in 1960, and the Itaipu dam between Brazil and Paraguay, one of the biggest producers of electricity in the world. Panama has run its own canal since the end of 1999.",
+    rise: "Governments built up local industry, and people poured into the cities. Salsa, bossa nova, football and a boom in novels won fans everywhere. In the 2000s China's demand for soy, copper and oil brought good years, and poverty fell.",
+    fall: "Washington feared more Cubas, and backed coups or military governments in countries such as Guatemala and Chile. In Argentina the generals killed or 'disappeared' between 13,000 and 30,000 people from 1976 to 1983. The debt crisis that began in 1982 cost the region a decade of growth. Venezuela's economy collapsed in the 2010s, and more than 7 million people left.",
+    now: "It is one of the most unequal regions in the world, and drug gangs are a serious problem in many countries. It is also a major source of food, copper and lithium, and home to most of the Amazon rainforest.",
+    see: ["Spanish American Republics","Empire of Brazil","Mexico","United States","USSR · Europe",1991]
   }
 };
 
