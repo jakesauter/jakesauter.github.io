@@ -1,5 +1,45 @@
 [
  {
+  "added": "2027-01-01",
+  "posted": "2026-12-23",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541607616876130304/",
+  "title": "Protecting patient privacy in clinical foundation models: a framework for judging leak risk (Science)",
+  "author": "Sana Tonekaboni",
+  "cat": "ml",
+  "why": "Models trained on de-identified patient records can still reveal sensitive details; the authors rate the risk by how much an attacker must already know and how sensitive the leaked information is. Relevant to any AI tool built on patient data. Summary from the post and press coverage, not the full paper.",
+  "src": "feed"
+ },
+ {
+  "added": "2027-01-01",
+  "posted": "2027-01-01",
+  "url": "https://www.linkedin.com/posts/why-biologists-sense-an-ai-reckoning-ahead-share-7544735365476122624-Kq8g/",
+  "title": "Why biologists are split over Anthropic paying labs to test Claude's conjectures (MIT Technology Review)",
+  "author": "MIT Technology Review",
+  "cat": "agents",
+  "why": "Follow-up to the Claude Conjectures release: with government funding falling, labs must choose between chasing grants for their own ideas and taking company money to test an AI's. Some also worry about their work feeding the model. Summary from article excerpts.",
+  "src": "feed"
+ },
+ {
+  "added": "2027-01-01",
+  "posted": "2026-12-31",
+  "url": "https://www.linkedin.com/posts/mitchelloharawild_rstats-ggplot2-dataviz-ugcPost-7544353503301808128-VLDr/",
+  "title": "gginteractive: interactive graphics built into ggplot2's grammar (preview, no code yet)",
+  "author": "Mitchell O'Hara-Wild",
+  "cat": "tools",
+  "why": "Brush points and the statistics recompute, turn a parameter such as histogram binwidth into a slider, and link plots through patchwork; could suit exploratory plots in R and Shiny. The author says it is too early to share the code, so this is one to watch in 2027.",
+  "src": "feed"
+ },
+ {
+  "added": "2027-01-01",
+  "posted": "2027-01-01",
+  "url": "https://www.linkedin.com/posts/dror-berel_rstats-machinelearning-mlr3-share-7544629122770272256-RIx8/",
+  "title": "preprocessbridge: use tidymodels recipe steps inside mlr3 pipelines (R proof of concept)",
+  "author": "Dror Berel",
+  "cat": "tools",
+  "why": "Wraps recipes steps so they chain with mlr3 operators while fitting only on training rows, which guards against data leakage. So far it is a worked example on the penguins data, not a finished package.",
+  "src": "feed"
+ },
+ {
   "added": "2026-12-31",
   "posted": "2026-12-31",
   "url": "https://www.linkedin.com/posts/chong-li-ph-d-21a946140_pleased-to-share-our-latest-publication-in-share-7544528412946886657-MKlO/",
