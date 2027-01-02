@@ -1,5 +1,25 @@
 [
  {
+  "added": "2027-01-02",
+  "posted": "2027-01-01",
+  "url": "https://www.linkedin.com/posts/swarajbasu_bioinformatics-computationalbiology-opensource-share-7544665846665826304-3KNb/",
+  "title": "scikit-bio: tested Python building blocks for omics statistics (Nature Methods)",
+  "author": "Swaraj Basu",
+  "cat": "tools",
+  "why": "Free library with ready-made PERMANOVA, PCoA, diversity measures, compositional transforms (CLR) and ANCOM, which also suit cell-type proportion data. The post argues AI agents should call shared, tested code like this instead of rewriting the statistics for each project. The paper itself is from December 2025.",
+  "src": "feed"
+ },
+ {
+  "added": "2027-01-02",
+  "posted": "2026-12-21",
+  "url": "https://www.linkedin.com/posts/improving-yield-2-and-affinity-10-on-a-share-7540790729321897984-DXvn/",
+  "title": "A weak AI model still improved an antibody fragment: 2x yield, 10x tighter binding (Cradle and Twist)",
+  "author": "Cradle",
+  "cat": "ai-drug",
+  "why": "Predictions for the second 96-variant plate mostly missed Cradle's own accuracy cutoff (yield correlation only 0.27), yet the best designs beat the first round on both yield and binding. A useful reminder to judge design pipelines by lab results, not model scores alone. Company case study, target not named, no peer review.",
+  "src": "feed"
+ },
+ {
   "added": "2027-01-01",
   "posted": "2027-01-01",
   "url": "https://www.linkedin.com/posts/researchers-uncover-two-part-mechanism-that-share-7544920400955301888-O_k6/",
