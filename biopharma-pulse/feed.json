@@ -1,6 +1,16 @@
 [
  {
   "added": "2027-01-01",
+  "posted": "2027-01-01",
+  "url": "https://www.linkedin.com/posts/researchers-uncover-two-part-mechanism-that-share-7544920400955301888-O_k6/",
+  "title": "Virus-infected cells shut down protein production, and TNF then pushes them to self-destruct",
+  "author": "Harvard Medical School",
+  "cat": "general",
+  "why": "Infected cells mostly cannot make interferon or other antiviral proteins; instead, the loss of a short-lived survival protein (c-FLIP) plus TNF from immune cells triggers fast cell death that limits spread. Useful when reading cytokine panels and cell-death assays. Summary from the post and what appears to be the same lab's 2024 preprint abstract, not the final paper.",
+  "src": "feed"
+ },
+ {
+  "added": "2027-01-01",
   "posted": "2026-12-27",
   "url": "https://www.linkedin.com/posts/rosanaferrero_agent-skills-overview-agent-skills-share-7542847413498060800-s4nY/",
   "title": "dataviz-skills: free skills that teach AI assistants to make better charts in ggplot2, matplotlib and D3",
