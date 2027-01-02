@@ -16,6 +16,7 @@
  .navigation .nav-more:hover .nav-sub,.navigation .nav-more:focus-within .nav-sub{display:block}
  .navigation .nav-sub a{display:block;line-height:3.8rem;padding:0 1.8rem;margin:0;white-space:nowrap}
  .navigation .nav-sub a:hover{background:#f3f7fc}
+ .navigation .nav-more:hover .nav-sub,.navigation .nav-more:focus-within .nav-sub{display:grid;grid-template-columns:auto auto}
 }
 @media only screen and (max-width:768px){
  .navigation .navigation-list{display:grid;grid-template-columns:1fr 1fr;padding:.4rem 1rem 1rem}
